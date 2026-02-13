@@ -1,0 +1,191 @@
+[
+  {
+    "id": 1,
+    "front": "mitigate risks",
+    "back": "To make a risk or problem less severe, serious, or painful. လျော့ပါးစေသည်။ သက်သာစေသည်။",
+    "category": "review",
+    "lastReviewed": 1765363619148,
+    "nextReview": 1765363629152,
+    "interval": "again"
+  },
+  {
+    "id": 2,
+    "front": "allocate resources",
+    "back": "To distribute resources (such as money or personnel) for a particular purpose.",
+    "category": "review",
+    "lastReviewed": 1765366692514,
+    "nextReview": 1765366702515,
+    "interval": "again"
+  },
+  {
+    "id": 3,
+    "front": "proactive approach",
+    "back": "Creating or controlling a situation by causing something to happen rather than responding to it after it has happened.",
+    "category": "review",
+    "lastReviewed": 1765368287255,
+    "nextReview": 1765368297255,
+    "interval": "again"
+  },
+  {
+    "id": 4,
+    "front": "core competency",
+    "back": "A fundamental distinctive strength of a company or individual.",
+    "category": "review",
+    "lastReviewed": 1765368706613,
+    "nextReview": 1765368716613,
+    "interval": "again"
+  },
+  {
+    "id": 5,
+    "front": "synergy",
+    "back": "The interaction or cooperation of two or more organizations, substances, or other agents to produce a combined effect greater than the sum of their separate effects.",
+    "category": "review",
+    "lastReviewed": 1765371527273,
+    "nextReview": 1765371537274,
+    "interval": "again"
+  },
+  {
+    "id": 6,
+    "front": "numerous challenges",
+    "back": "Many difficult problems; a large number of obstacles.",
+    "category": "review",
+    "lastReviewed": 1765368708473,
+    "nextReview": 1765368718473,
+    "interval": "again"
+  },
+  {
+    "id": 7,
+    "front": "offer support",
+    "back": "To provide help, assistance, or encouragement.",
+    "category": "review",
+    "lastReviewed": 1766558139876,
+    "nextReview": 1766558149877,
+    "interval": "again"
+  },
+  {
+    "id": 8,
+    "front": "neither the time nor the knowledge",
+    "back": "Lacking both the opportunity (time) and the expertise (knowledge) to do something.",
+    "category": "review",
+    "lastReviewed": 1765368871511,
+    "nextReview": 1765368881511,
+    "interval": "again"
+  },
+  {
+    "id": 9,
+    "front": "expensive",
+    "back": "Costing a lot of money; high-priced.",
+    "category": "review",
+    "lastReviewed": 1765371532704,
+    "nextReview": 1765371542704,
+    "interval": "again"
+  },
+  {
+    "id": 10,
+    "front": "long waiting lists",
+    "back": "A long queue of people waiting for a service or appointment.",
+    "category": "review",
+    "lastReviewed": 1765368875879,
+    "nextReview": 1765368885879,
+    "interval": "again"
+  },
+  {
+    "id": 11,
+    "front": "remote areas",
+    "back": "Places located far away from major population centers; isolated regions.",
+    "category": "review",
+    "lastReviewed": 1770981803858,
+    "nextReview": 1770981813858,
+    "interval": "again"
+  },
+  {
+    "id": 12,
+    "front": "predicament",
+    "back": "A difficult, unpleasant, or embarrassing situation.",
+    "category": "review",
+    "lastReviewed": 1765368885128,
+    "nextReview": 1765368895128,
+    "interval": "again"
+  },
+  {
+    "id": 13,
+    "front": "meeting a need",
+    "back": "Successfully fulfilling a requirement or demand.",
+    "category": "review",
+    "lastReviewed": 1765371534304,
+    "nextReview": 1765371544304,
+    "interval": "again"
+  },
+  {
+    "id": 14,
+    "front": "speaks for itself",
+    "back": "Is clearly evident and requires no further explanation.",
+    "category": "review",
+    "lastReviewed": 1765368913984,
+    "nextReview": 1765368923984,
+    "interval": "again"
+  },
+  {
+    "id": 15,
+    "front": "secured some funding",
+    "back": "Successfully obtained money or financial backing for a project.",
+    "category": "new",
+    "lastReviewed": 0,
+    "nextReview": 0,
+    "interval": "new"
+  },
+  {
+    "id": 16,
+    "front": "mitigate risks",
+    "back": "To make a risk or problem less severe, serious, or painful.",
+    "category": "review",
+    "lastReviewed": 1765368933992,
+    "nextReview": 1765368943992,
+    "interval": "again"
+  },
+  {
+    "id": 17,
+    "front": "allocate resources",
+    "back": "To distribute resources (such as money or personnel) for a particular purpose.",
+    "category": "review",
+    "lastReviewed": 1770981809250,
+    "nextReview": 1770981819250,
+    "interval": "again"
+  },
+  {
+    "id": 18,
+    "front": "proactive approach",
+    "back": "Creating or controlling a situation by causing something to happen rather than responding to it after it has happened.",
+    "category": "new",
+    "lastReviewed": 0,
+    "nextReview": 0,
+    "interval": "new"
+  },
+  {
+    "id": 19,
+    "front": "core competency",
+    "back": "A fundamental distinctive strength of a company or individual.",
+    "category": "new",
+    "lastReviewed": 0,
+    "nextReview": 0,
+    "interval": "new"
+  },
+  {
+    "id": 20,
+    "front": "synergy",
+    "back": "The interaction or cooperation of two or more organizations, substances, or other agents to produce a combined effect greater than the sum of their separate effects.",
+    "category": "new",
+    "lastReviewed": 0,
+    "nextReview": 0,
+    "interval": "new"
+  },
+  {
+    "id": 21,
+    "front": "sample",
+    "back": "sample sample",
+    "category": "new",
+    "lastReviewed": 0,
+    "nextReview": 0,
+    "interval": "new"
+  }
+]

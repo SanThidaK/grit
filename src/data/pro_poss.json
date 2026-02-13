@@ -1,0 +1,176 @@
+{
+  "pronouns_possessives": [
+    {
+      "word": "ich",
+      "forms": [
+        {
+          "ipa": "/ɪç/",
+          "meaning": "I",
+          "example": "Ich bin müde."
+        }
+      ]
+    },
+    {
+      "word": "du",
+      "forms": [
+        {
+          "ipa": "/duː/",
+          "meaning": "you (singular informal)",
+          "example": "Du bist mein Freund."
+        }
+      ]
+    },
+    {
+      "word": "er",
+      "forms": [
+        {
+          "ipa": "/eːɐ̯/",
+          "meaning": "he",
+          "example": "Er spielt Fußball."
+        }
+      ]
+    },
+    {
+      "word": "sie",
+      "forms": [
+        {
+          "ipa": "/ziː/",
+          "meaning": "she / they / you (formal)",
+          "example": "Sie ist meine Lehrerin."
+        }
+      ]
+    },
+    {
+      "word": "es",
+      "forms": [
+        {
+          "ipa": "/ɛs/",
+          "meaning": "it",
+          "example": "Es regnet heute."
+        }
+      ]
+    },
+    {
+      "word": "wir",
+      "forms": [
+        {
+          "ipa": "/viːɐ̯/",
+          "meaning": "we",
+          "example": "Wir gehen ins Kino."
+        }
+      ]
+    },
+    {
+      "word": "ihr",
+      "forms": [
+        {
+          "ipa": "/iːɐ̯/",
+          "meaning": "you (plural informal)",
+          "example": "Ihr seid meine Freunde."
+        }
+      ]
+    },
+    {
+      "word": "mein",
+      "forms": [
+        {
+          "ipa": "/maɪn/",
+          "meaning": "my (masculine/neuter)",
+          "example": "Das ist mein Buch."
+        },
+        {
+          "ipa": "/ˈmaɪnə/",
+          "meaning": "my (feminine/plural)",
+          "example": "Das ist meine Tasche."
+        }
+      ]
+    },
+    {
+      "word": "dein",
+      "forms": [
+        {
+          "ipa": "/daɪn/",
+          "meaning": "your (singular informal, masc./neut.)",
+          "example": "Das ist dein Hund."
+        },
+        {
+          "ipa": "/ˈdaɪnə/",
+          "meaning": "your (singular informal, fem./pl.)",
+          "example": "Das ist deine Katze."
+        }
+      ]
+    },
+    {
+      "word": "sein",
+      "forms": [
+        {
+          "ipa": "/zaɪn/",
+          "meaning": "his / its (masc./neut.)",
+          "example": "Das ist sein Auto."
+        },
+        {
+          "ipa": "/ˈzaɪnə/",
+          "meaning": "his / its (fem./pl.)",
+          "example": "Das ist seine Mutter."
+        }
+      ]
+    },
+    {
+      "word": "ihr",
+      "forms": [
+        {
+          "ipa": "/iːɐ̯/",
+          "meaning": "her / their / your (formal)",
+          "example": "Das ist ihr Haus."
+        },
+        {
+          "ipa": "/ˈiːɐ̯ə/",
+          "meaning": "her / their / your (formal, fem./pl.)",
+          "example": "Das sind ihre Kinder."
+        }
+      ]
+    },
+    {
+      "word": "unser",
+      "forms": [
+        {
+          "ipa": "/ˈʊnzɐ/",
+          "meaning": "our (masc./neut.)",
+          "example": "Das ist unser Lehrer."
+        },
+        {
+          "ipa": "/ˈʊnzəʁə/",
+          "meaning": "our (fem./pl.)",
+          "example": "Das sind unsere Freunde."
+        }
+      ]
+    },
+    {
+      "word": "euer",
+      "forms": [
+        {
+          "ipa": "/ˈɔɪɐ/",
+          "meaning": "your (plural informal, masc./neut.)",
+          "example": "Das ist euer Hund."
+        },
+        {
+          "ipa": "/ˈɔɪɐə/",
+          "meaning": "your (plural informal, fem./pl.)",
+          "example": "Das sind eure Bücher."
+        }
+      ]
+    },
+    {
+      "word": "mich",
+      "type": "pronoun",
+      "forms": [
+        {
+          "form": "mich",
+          "ipa": "/mɪç/",
+          "meaning": "me (accusative singular)",
+          "example": "Er sieht mich."
+        }
+      ]
+    }
+  ]
+}

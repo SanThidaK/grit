@@ -1,0 +1,170 @@
+{
+  "wh_words": [
+    {
+      "word": "wer",
+      "forms": [
+        {
+          "ipa": "/veːɐ̯/",
+          "meaning": "who",
+          "example": "Wer ist dein Lehrer?"
+        }
+      ]
+    },
+    {
+      "word": "was",
+      "forms": [
+        {
+          "ipa": "/vas/",
+          "meaning": "what",
+          "example": "Was machst du?"
+        }
+      ]
+    },
+    {
+      "word": "wo",
+      "forms": [
+        {
+          "ipa": "/voː/",
+          "meaning": "where",
+          "example": "Wo wohnst du?"
+        }
+      ]
+    },
+    {
+      "word": "woher",
+      "forms": [
+        {
+          "ipa": "/voːˈheːɐ̯/",
+          "meaning": "from where",
+          "example": "Woher kommst du?"
+        }
+      ]
+    },
+    {
+      "word": "wohin",
+      "forms": [
+        {
+          "ipa": "/voːˈhɪn/",
+          "meaning": "to where",
+          "example": "Wohin gehst du?"
+        }
+      ]
+    },
+    {
+      "word": "wann",
+      "forms": [
+        {
+          "ipa": "/van/",
+          "meaning": "when",
+          "example": "Wann beginnt der Film?"
+        }
+      ]
+    },
+    {
+      "word": "warum",
+      "forms": [
+        {
+          "ipa": "/vaˈʁʊm/",
+          "meaning": "why",
+          "example": "Warum lernst du Deutsch?"
+        }
+      ]
+    },
+    {
+      "word": "wie",
+      "forms": [
+        {
+          "ipa": "/viː/",
+          "meaning": "how",
+          "example": "Wie geht es dir?"
+        }
+      ]
+    },
+    {
+      "word": "welcher",
+      "forms": [
+        {
+          "ipa": "/ˈvɛlçɐ/",
+          "meaning": "which (masculine)",
+          "example": "Welcher Tag ist heute?"
+        }
+      ]
+    },
+    {
+      "word": "welche",
+      "forms": [
+        {
+          "ipa": "/ˈvɛlçə/",
+          "meaning": "which (feminine/plural)",
+          "example": "Welche Farbe magst du?"
+        }
+      ]
+    },
+    {
+      "word": "welches",
+      "forms": [
+        {
+          "ipa": "/ˈvɛlçəs/",
+          "meaning": "which (neuter)",
+          "example": "Welches Buch liest du?"
+        }
+      ]
+    },
+    {
+      "word": "wie viel",
+      "forms": [
+        {
+          "ipa": "/viː fiːl/",
+          "meaning": "how much",
+          "example": "Wie viel kostet das?"
+        }
+      ]
+    },
+    {
+      "word": "wie viele",
+      "forms": [
+        {
+          "ipa": "/viː ˈfiːlə/",
+          "meaning": "how many",
+          "example": "Wie viele Bücher hast du?"
+        }
+      ]
+    },
+    {
+      "word": "wer",
+      "type": "question",
+      "forms": [
+        {
+          "form": "wer",
+          "ipa": "/veːɐ̯/",
+          "meaning": "who",
+          "example": "Wer kommt heute?"
+        }
+      ]
+    },
+    {
+      "word": "wann",
+      "type": "question",
+      "forms": [
+        {
+          "form": "wann",
+          "ipa": "/van/",
+          "meaning": "when",
+          "example": "Wann beginnt das Konzert?"
+        }
+      ]
+    },
+    {
+      "word": "warum",
+      "type": "question",
+      "forms": [
+        {
+          "form": "warum",
+          "ipa": "/vaˈʁʊm/",
+          "meaning": "why",
+          "example": "Warum lernst du Deutsch?"
+        }
+      ]
+    }
+  ]
+}

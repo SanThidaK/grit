@@ -1,0 +1,970 @@
+{
+  "adjectives": [
+    {
+      "word": "gut",
+      "forms": [
+        {
+          "ipa": "/ɡuːt/",
+          "meaning": "good",
+          "example": "Das Essen ist gut."
+        },
+        {
+          "ipa": "/ˈbɛsɐ/",
+          "meaning": "better",
+          "example": "Das neue Restaurant ist besser."
+        },
+        {
+          "ipa": "/am ˈbɛstən/",
+          "meaning": "best",
+          "example": "Dieses Gericht ist am besten."
+        }
+      ]
+    },
+    {
+      "word": "groß",
+      "forms": [
+        {
+          "ipa": "/ɡʁoːs/",
+          "meaning": "big, tall",
+          "example": "Das Haus ist groß."
+        },
+        {
+          "ipa": "/ˈɡʁøːsɐ/",
+          "meaning": "bigger",
+          "example": "Das Gebäude ist größer."
+        },
+        {
+          "ipa": "/am ˈɡʁøːstən/",
+          "meaning": "biggest",
+          "example": "Das ist am größten."
+        }
+      ]
+    },
+    {
+      "word": "klug",
+      "forms": [
+        {
+          "ipa": "/kluːk/",
+          "meaning": "smart, clever",
+          "example": "Sie ist klug."
+        },
+        {
+          "ipa": "/ˈklyːɡɐ/",
+          "meaning": "smarter",
+          "example": "Er ist klüger als ich."
+        },
+        {
+          "ipa": "/am ˈklyːɡstən/",
+          "meaning": "smartest",
+          "example": "Das Kind ist am klügsten."
+        }
+      ]
+    },
+    {
+      "word": "nett",
+      "forms": [
+        {
+          "ipa": "/nɛt/",
+          "meaning": "nice, kind",
+          "example": "Der Lehrer ist nett."
+        },
+        {
+          "ipa": "/ˈnɛtɐ/",
+          "meaning": "nicer",
+          "example": "Sie ist netter als ihr Bruder."
+        },
+        {
+          "ipa": "/am ˈnɛtstən/",
+          "meaning": "nicest",
+          "example": "Das Mädchen ist am nettesten."
+        }
+      ]
+    },
+    {
+      "word": "jung",
+      "forms": [
+        {
+          "ipa": "/jʊŋ/",
+          "meaning": "young",
+          "example": "Der Junge ist jung."
+        },
+        {
+          "ipa": "/ˈjʏŋɐ/",
+          "meaning": "younger",
+          "example": "Meine Schwester ist jünger."
+        },
+        {
+          "ipa": "/am ˈjʏŋstən/",
+          "meaning": "youngest",
+          "example": "Er ist am jüngsten."
+        }
+      ]
+    },
+    {
+      "word": "lecker",
+      "forms": [
+        {
+          "ipa": "/ˈlɛkɐ/",
+          "meaning": "tasty, delicious",
+          "example": "Die Pizza ist lecker."
+        },
+        {
+          "ipa": "/ˈlɛkɐɐ/",
+          "meaning": "tastier",
+          "example": "Das Essen ist leckerer."
+        },
+        {
+          "ipa": "/am ˈlɛkɐstən/",
+          "meaning": "tastiest",
+          "example": "Das Gericht ist am leckersten."
+        }
+      ]
+    },
+    {
+      "word": "heiß",
+      "forms": [
+        {
+          "ipa": "/haɪs/",
+          "meaning": "hot",
+          "example": "Der Kaffee ist heiß."
+        },
+        {
+          "ipa": "/ˈhaɪsɐ/",
+          "meaning": "hotter",
+          "example": "Der Sommer ist heißer als der Frühling."
+        },
+        {
+          "ipa": "/am ˈhaɪstən/",
+          "meaning": "hottest",
+          "example": "Dieser Tag ist am heißesten."
+        }
+      ]
+    },
+    {
+      "word": "kalt",
+      "forms": [
+        {
+          "ipa": "/kalt/",
+          "meaning": "cold",
+          "example": "Das Wasser ist kalt."
+        },
+        {
+          "ipa": "/ˈkɛltɐ/",
+          "meaning": "colder",
+          "example": "Der Winter ist kälter."
+        },
+        {
+          "ipa": "/am ˈkɛltstən/",
+          "meaning": "coldest",
+          "example": "Der Januar ist am kältesten."
+        }
+      ]
+    },
+    {
+      "word": "klein",
+      "forms": [
+        {
+          "ipa": "/klaɪn/",
+          "meaning": "small, little",
+          "example": "Das Kind ist klein."
+        },
+        {
+          "ipa": "/ˈklaɪnɐ/",
+          "meaning": "smaller",
+          "example": "Das Haus ist kleiner."
+        },
+        {
+          "ipa": "/am ˈklaɪnstən/",
+          "meaning": "smallest",
+          "example": "Das Dorf ist am kleinsten."
+        }
+      ]
+    },
+    {
+      "word": "wunderbar",
+      "forms": [
+        {
+          "ipa": "/ˈvʊndɐˌbaːɐ̯/",
+          "meaning": "wonderful",
+          "example": "Das Konzert war wunderbar."
+        },
+        {
+          "ipa": "/ˈvʊndɐbaːɐ̯ɐ/",
+          "meaning": "more wonderful",
+          "example": "Das war wunderbarer."
+        },
+        {
+          "ipa": "/am ˈvʊndɐbaːɐ̯stən/",
+          "meaning": "most wonderful",
+          "example": "Es war am wunderbarsten."
+        }
+      ]
+    },
+    {
+      "word": "teuer",
+      "forms": [
+        {
+          "ipa": "/ˈtɔɪɐ/",
+          "meaning": "expensive",
+          "example": "Das Auto ist teuer."
+        },
+        {
+          "ipa": "/ˈtɔɪɐɐ/",
+          "meaning": "more expensive",
+          "example": "Das Handy ist teurer."
+        },
+        {
+          "ipa": "/am ˈtɔɪɐstən/",
+          "meaning": "most expensive",
+          "example": "Dieses Haus ist am teuersten."
+        }
+      ]
+    },
+    {
+      "word": "aufregend",
+      "forms": [
+        {
+          "ipa": "/ˈaʊfʁeːɡn̩t/",
+          "meaning": "exciting",
+          "example": "Der Film war aufregend."
+        },
+        {
+          "ipa": "/ˈaʊfʁeːɡndɐ/",
+          "meaning": "more exciting",
+          "example": "Das Spiel war aufregender."
+        },
+        {
+          "ipa": "/am ˈaʊfʁeːɡndstən/",
+          "meaning": "most exciting",
+          "example": "Das Abenteuer war am aufregendsten."
+        }
+      ]
+    },
+    {
+      "word": "aufgeregt",
+      "forms": [
+        {
+          "ipa": "/ˈaʊfɡəʁeːkt/",
+          "meaning": "excited / agitated",
+          "example": "Vor der Reise bin ich aufgeregt."
+        },
+        {
+          "ipa": "/ˈaʊfɡəʁeːktɐ/",
+          "meaning": "more excited",
+          "example": "Die Kinder sind heute aufgeregter als gestern."
+        },
+        {
+          "ipa": "/am ˈaʊfɡəʁeːktstən/",
+          "meaning": "most excited",
+          "example": "Sie ist am aufgeregtesten vor dem Konzert."
+        }
+      ]
+    },
+    {
+      "word": "laut",
+      "forms": [
+        {
+          "ipa": "/laʊt/",
+          "meaning": "loud",
+          "example": "Die Musik ist laut."
+        },
+        {
+          "ipa": "/ˈlaʊtɐ/",
+          "meaning": "louder",
+          "example": "Die Musik ist lauter."
+        },
+        {
+          "ipa": "/am ˈlaʊtstən/",
+          "meaning": "loudest",
+          "example": "Das Konzert war am lautesten."
+        }
+      ]
+    },
+    {
+      "word": "stressig",
+      "forms": [
+        {
+          "ipa": "/ˈʃtʁɛsɪç/",
+          "meaning": "stressful",
+          "example": "Die Arbeit ist stressig."
+        },
+        {
+          "ipa": "/ˈʃtʁɛsɪɡɐ/",
+          "meaning": "more stressful",
+          "example": "Die Prüfung war stressiger."
+        },
+        {
+          "ipa": "/am ˈʃtʁɛsɪgstən/",
+          "meaning": "most stressful",
+          "example": "Das Jahr war am stressigsten."
+        }
+      ]
+    },
+    {
+      "word": "cool",
+      "forms": [
+        {
+          "ipa": "/kuːl/",
+          "meaning": "cool",
+          "example": "Das ist eine coole Idee."
+        },
+        {
+          "ipa": "/ˈkuːlɐ/",
+          "meaning": "cooler",
+          "example": "Das war cooler."
+        },
+        {
+          "ipa": "/am ˈkuːlstən/",
+          "meaning": "coolest",
+          "example": "Das Konzert war am coolsten."
+        }
+      ]
+    },
+    {
+      "word": "elegant",
+      "forms": [
+        {
+          "ipa": "/eleˈɡant/",
+          "meaning": "elegant",
+          "example": "Das Kleid ist elegant."
+        },
+        {
+          "ipa": "/eleˈɡantɐ/",
+          "meaning": "more elegant",
+          "example": "Das Kleid ist eleganter."
+        },
+        {
+          "ipa": "/am eleˈɡantstən/",
+          "meaning": "most elegant",
+          "example": "Das Kleid ist am elegantesten."
+        }
+      ]
+    },
+    {
+      "word": "billig",
+      "forms": [
+        {
+          "ipa": "/ˈbɪlɪç/",
+          "meaning": "cheap",
+          "example": "Das Handy war billig."
+        },
+        {
+          "ipa": "/ˈbɪlɪɡɐ/",
+          "meaning": "cheaper",
+          "example": "Das Produkt ist billiger."
+        },
+        {
+          "ipa": "/am ˈbɪlɪgstən/",
+          "meaning": "cheapest",
+          "example": "Dieses Angebot ist am billigsten."
+        }
+      ]
+    },
+    {
+      "word": "neu",
+      "forms": [
+        {
+          "ipa": "/nɔʏ/",
+          "meaning": "new",
+          "example": "Das Buch ist neu."
+        },
+        {
+          "ipa": "/ˈnɔʏɐ/",
+          "meaning": "newer",
+          "example": "Das Modell ist neuer."
+        },
+        {
+          "ipa": "/am ˈnɔʏəstən/",
+          "meaning": "newest",
+          "example": "Dieses Handy ist am neuesten."
+        }
+      ]
+    },
+    {
+      "word": "alt",
+      "forms": [
+        {
+          "ipa": "/alt/",
+          "meaning": "old",
+          "example": "Der Mann ist alt."
+        },
+        {
+          "ipa": "/ˈɛltɐ/",
+          "meaning": "older",
+          "example": "Mein Bruder ist älter."
+        },
+        {
+          "ipa": "/am ˈɛltstən/",
+          "meaning": "oldest",
+          "example": "Er ist am ältesten."
+        }
+      ]
+    },
+    {
+      "word": "rot",
+      "forms": [
+        {
+          "ipa": "/ʁoːt/",
+          "meaning": "red",
+          "example": "Das Auto ist rot."
+        },
+        {
+          "ipa": "/ʁoːtɐ/",
+          "meaning": "redder",
+          "example": "Der Apfel ist roter."
+        },
+        {
+          "ipa": "/am ˈʁoːtstən/",
+          "meaning": "reddest",
+          "example": "Das Kleid ist am rotesten."
+        }
+      ]
+    },
+    {
+      "word": "schwarz",
+      "forms": [
+        {
+          "ipa": "/ʃvaʁts/",
+          "meaning": "black",
+          "example": "Der Hund ist schwarz."
+        },
+        {
+          "ipa": "/ʃvaʁtsɐ/",
+          "meaning": "blacker",
+          "example": "Der Himmel wird schwärzer."
+        },
+        {
+          "ipa": "/am ˈʃvɛʁt͡səstən/",
+          "meaning": "blackest",
+          "example": "Die Nacht ist am schwärzesten."
+        }
+      ]
+    },
+    {
+      "word": "sonnig",
+      "forms": [
+        {
+          "ipa": "/ˈzɔnɪç/",
+          "meaning": "sunny",
+          "example": "Es ist sonnig."
+        },
+        {
+          "ipa": "/ˈzɔnɪɡɐ/",
+          "meaning": "sunnier",
+          "example": "Heute ist es sonniger."
+        },
+        {
+          "ipa": "/am ˈzɔnɪgstən/",
+          "meaning": "sunniest",
+          "example": "Der Tag ist am sonnigsten."
+        }
+      ]
+    },
+    {
+      "word": "wolkig",
+      "forms": [
+        {
+          "ipa": "/ˈvɔlkɪç/",
+          "meaning": "cloudy",
+          "example": "Es ist wolkig."
+        },
+        {
+          "ipa": "/ˈvɔlkɪɡɐ/",
+          "meaning": "cloudier",
+          "example": "Der Himmel ist wolkiger."
+        },
+        {
+          "ipa": "/am ˈvɔlkɪgstən/",
+          "meaning": "cloudiest",
+          "example": "Heute ist es am wolkigsten."
+        }
+      ]
+    },
+    {
+      "word": "bewölkt",
+      "forms": [
+        {
+          "ipa": "/bəˈvœlkt/",
+          "meaning": "overcast, cloudy",
+          "example": "Es ist heute bewölkt."
+        },
+        {
+          "ipa": "/bəˈvœlktɐ/",
+          "meaning": "more overcast",
+          "example": "Der Himmel ist bewölkter als gestern."
+        },
+        {
+          "ipa": "/am bəˈvœlkstən/",
+          "meaning": "most overcast",
+          "example": "Der Tag ist am bewölktsten."
+        }
+      ]
+    },
+    {
+      "word": "verschneit",
+      "forms": [
+        {
+          "ipa": "/fɛɐ̯ˈʃnaɪt/",
+          "meaning": "snowy",
+          "example": "Die Straße ist verschneit."
+        }
+      ]
+    },
+    {
+      "word": "neblig",
+      "forms": [
+        {
+          "ipa": "/ˈneːblɪç/",
+          "meaning": "foggy",
+          "example": "Es ist neblig."
+        }
+      ]
+    },
+    {
+      "word": "warm",
+      "forms": [
+        {
+          "ipa": "/vaʁm/",
+          "meaning": "warm",
+          "example": "Es ist warm."
+        },
+        {
+          "ipa": "/vaʁmɐ/",
+          "meaning": "warmer",
+          "example": "Heute ist es wärmer."
+        },
+        {
+          "ipa": "/am ˈvɛʁmstən/",
+          "meaning": "warmest",
+          "example": "Der Sommer ist am wärmsten."
+        }
+      ]
+    },
+    {
+      "word": "stark",
+      "forms": [
+        {
+          "ipa": "/ʃtaʁk/",
+          "meaning": "strong",
+          "example": "Der Wind ist stark."
+        },
+        {
+          "ipa": "/ʃtɛʁkɐ/",
+          "meaning": "stronger",
+          "example": "Der Wind wird stärker."
+        },
+        {
+          "ipa": "/am ˈʃtɛʁkstən/",
+          "meaning": "strongest",
+          "example": "Der Sturm ist am stärksten."
+        }
+      ]
+    },
+    {
+      "word": "windig",
+      "forms": [
+        {
+          "ipa": "/ˈvɪndɪç/",
+          "meaning": "windy",
+          "example": "Heute ist es sehr windig."
+        },
+        {
+          "ipa": "/ˈvɪndɪɡɐ/",
+          "meaning": "windier",
+          "example": "Der Herbst ist windiger als der Sommer."
+        },
+        {
+          "ipa": "/am ˈvɪndɪɡstən/",
+          "meaning": "windiest",
+          "example": "Im Winter ist es am windigsten."
+        }
+      ]
+    },
+    {
+      "word": "schlecht",
+      "forms": [
+        {
+          "ipa": "/ʃlɛçt/",
+          "meaning": "bad",
+          "example": "Das Wetter ist schlecht."
+        },
+        {
+          "ipa": "/ʃlɛçtɐ/",
+          "meaning": "worse",
+          "example": "Heute ist es schlechter."
+        },
+        {
+          "ipa": "/am ˈʃlɛçtstən/",
+          "meaning": "worst",
+          "example": "Der Winter ist am schlechtesten."
+        }
+      ]
+    },
+    {
+      "word": "fantastisch",
+      "forms": [
+        {
+          "ipa": "/fanˈtastɪʃ/",
+          "meaning": "fantastic",
+          "example": "Das Essen war fantastisch."
+        },
+        {
+          "ipa": "/fanˈtastɪʃɐ/",
+          "meaning": "more fantastic",
+          "example": "Der Film war noch fantastischer."
+        },
+        {
+          "ipa": "/am fanˈtastɪʃstən/",
+          "meaning": "most fantastic",
+          "example": "Das Konzert war am fantastischsten."
+        }
+      ]
+    },
+    {
+      "word": "dunkel",
+      "forms": [
+        {
+          "ipa": "/ˈdʊŋkl̩/",
+          "meaning": "dark",
+          "example": "Das Zimmer ist dunkel."
+        },
+        {
+          "ipa": "/ˈdʊŋklɐ/",
+          "meaning": "darker",
+          "example": "Der Keller ist dunkler."
+        },
+        {
+          "ipa": "/am ˈdʊŋklstən/",
+          "meaning": "darkest",
+          "example": "Die Nacht ist am dunkelsten."
+        }
+      ]
+    },
+    {
+      "word": "hell",
+      "forms": [
+        {
+          "ipa": "/hɛl/",
+          "meaning": "bright",
+          "example": "Der Raum ist hell."
+        },
+        {
+          "ipa": "/ˈhɛlɐ/",
+          "meaning": "brighter",
+          "example": "Das Licht ist heller."
+        },
+        {
+          "ipa": "/am ˈhɛlsten/",
+          "meaning": "brightest",
+          "example": "Die Sonne ist am hellsten am Mittag."
+        }
+      ]
+    },
+    {
+      "word": "sauber",
+      "forms": [
+        {
+          "ipa": "/ˈzaʊbɐ/",
+          "meaning": "clean",
+          "example": "Die Wohnung ist sauber."
+        },
+        {
+          "ipa": "/ˈzaʊbɐɐ/",
+          "meaning": "cleaner",
+          "example": "Das Bad ist sauberer als die Küche."
+        },
+        {
+          "ipa": "/am ˈzaʊbɐstən/",
+          "meaning": "cleanest",
+          "example": "Das Hotelzimmer ist am saubersten."
+        }
+      ]
+    },
+    {
+      "word": "bequem",
+      "forms": [
+        {
+          "ipa": "/bəˈkveːm/",
+          "meaning": "comfortable",
+          "example": "Der Stuhl ist bequem."
+        },
+        {
+          "ipa": "/bəˈkveːmɐ/",
+          "meaning": "more comfortable",
+          "example": "Das Sofa ist bequemer als der Stuhl."
+        },
+        {
+          "ipa": "/am bəˈkveːmstən/",
+          "meaning": "most comfortable",
+          "example": "Das Bett ist am bequemsten."
+        }
+      ]
+    },
+    {
+      "word": "hässlich",
+      "forms": [
+        {
+          "ipa": "/ˈhɛslɪç/",
+          "meaning": "ugly",
+          "example": "Das Bild ist hässlich."
+        },
+        {
+          "ipa": "/ˈhɛslɪçɐ/",
+          "meaning": "uglier",
+          "example": "Das alte Haus ist hässlicher."
+        },
+        {
+          "ipa": "/am ˈhɛslɪçstən/",
+          "meaning": "ugliest",
+          "example": "Dieses Gebäude ist am hässlichsten."
+        }
+      ]
+    },
+    {
+      "word": "modern",
+      "forms": [
+        {
+          "ipa": "/moˈdɛrn/",
+          "meaning": "modern",
+          "example": "Die Wohnung ist modern."
+        },
+        {
+          "ipa": "/moˈdɛrnɐ/",
+          "meaning": "more modern",
+          "example": "Das neue Gebäude ist moderner."
+        },
+        {
+          "ipa": "/am moˈdɛrnstən/",
+          "meaning": "most modern",
+          "example": "Dieses Haus ist am modernsten."
+        }
+      ]
+    },
+    {
+      "word": "geöffnet",
+      "forms": [
+        {
+          "ipa": "/ɡəˈœfnət/",
+          "meaning": "open",
+          "example": "Das Geschäft ist geöffnet."
+        },
+        {
+          "ipa": "/ˈœfnɐɐ/",
+          "meaning": "more open",
+          "example": "Die Tür ist geöffneter als das Fenster."
+        },
+        {
+          "ipa": "/am ˈœfnɐstən/",
+          "meaning": "most open",
+          "example": "Das Tor ist am geöffnetsten."
+        }
+      ]
+    },
+    {
+      "word": "schade",
+      "forms": [
+        {
+          "ipa": "/ˈʃaːdə/",
+          "meaning": "a pity",
+          "example": "Schade, ich habe keine Zeit."
+        },
+        {
+          "ipa": "/ˈʃaːdɐ/",
+          "meaning": "more of a pity",
+          "example": "Es ist noch schader, dass er nicht kommt."
+        },
+        {
+          "ipa": "/am ˈʃaːdstən/",
+          "meaning": "most pity",
+          "example": "Das ist am schadesten für uns."
+        }
+      ]
+    },
+    {
+      "word": "schick",
+      "forms": [
+        {
+          "ipa": "/ʃɪk/",
+          "meaning": "stylish",
+          "example": "Das Kleid ist schick."
+        },
+        {
+          "ipa": "/ˈʃɪkɐ/",
+          "meaning": "more stylish",
+          "example": "Der Anzug ist schicker als die Hose."
+        },
+        {
+          "ipa": "/am ˈʃɪkstən/",
+          "meaning": "most stylish",
+          "example": "Dieses Outfit ist am schicksten."
+        }
+      ]
+    },
+    {
+      "word": "nervös",
+      "forms": [
+        {
+          "ipa": "/nɛʁˈvøːs/",
+          "meaning": "nervous",
+          "example": "Vor der Prüfung bin ich nervös."
+        },
+        {
+          "ipa": "/nɛʁˈvøːzɐ/",
+          "meaning": "more nervous",
+          "example": "Er ist heute nervöser als gestern."
+        },
+        {
+          "ipa": "/am nɛʁˈvøːzəstən/",
+          "meaning": "most nervous",
+          "example": "Sie ist am nervösesten vor dem Auftritt."
+        }
+      ]
+    },
+    {
+      "word": "spät",
+      "type": "adjective/adverb",
+      "forms": [
+        {
+          "ipa": "/ʃpɛːt/",
+          "meaning": "late",
+          "example": "Der Zug kommt spät."
+        },
+        {
+          "ipa": "/ˈʃpɛːtɐ/",
+          "meaning": "later",
+          "example": "Heute komme ich später nach Hause."
+        },
+        {
+          "ipa": "/am ˈʃpɛːtstən/",
+          "meaning": "latest",
+          "example": "Er kam am spätesten von allen."
+        }
+      ]
+    },
+    {
+      "word": "frei",
+      "forms": [
+        {
+          "ipa": "/fʁaɪ̯/",
+          "meaning": "free",
+          "example": "Der Platz ist frei."
+        },
+        {
+          "ipa": "/ˈfʁaɪ̯əɐ̯/",
+          "meaning": "freer",
+          "example": "Heute bin ich freier als gestern."
+        },
+        {
+          "ipa": "/am ˈfʁaɪ̯əstən/",
+          "meaning": "freest",
+          "example": "Im Urlaub bin ich am freiesten."
+        }
+      ]
+    },
+    {
+      "word": "italienisch",
+      "forms": [
+        {
+          "ipa": "/ɪtaˈli̯eːnɪʃ/",
+          "meaning": "Italian",
+          "example": "Das Restaurant ist italienisch."
+        },
+        {
+          "ipa": "/ɪtaˈli̯eːnɪʃɐ/",
+          "meaning": "more Italian",
+          "example": "Die Pasta ist italienischer als die Pizza."
+        },
+        {
+          "ipa": "/am ɪtaˈli̯eːnɪʃstən/",
+          "meaning": "most Italian",
+          "example": "Dieses Gericht ist am italienischsten."
+        }
+      ]
+    },
+    {
+      "word": "griechisch",
+      "forms": [
+        {
+          "ipa": "/ˈɡʁiːçɪʃ/",
+          "meaning": "Greek",
+          "example": "Das Essen ist griechisch."
+        },
+        {
+          "ipa": "/ˈɡʁiːçɪʃɐ/",
+          "meaning": "more Greek",
+          "example": "Der Salat ist griechischer als die Suppe."
+        },
+        {
+          "ipa": "/am ˈɡʁiːçɪʃstən/",
+          "meaning": "most Greek",
+          "example": "Dieses Gericht ist am griechischsten."
+        }
+      ]
+    },
+    {
+      "word": "lieber",
+      "type": "adjective/adverb",
+      "forms": [
+        {
+          "ipa": "/ˈliːbɐ/",
+          "meaning": "rather / preferably",
+          "example": "Ich trinke lieber Wasser als Cola./ Ich möchte lieber zu Hause bleiben./ Ich möchte lieber eine Apfelschorle trinken."
+        },
+        {
+          "ipa": "/ˈliːbɐɐ̯/",
+          "meaning": "more preferable",
+          "example": "Dieses Restaurant ist mir lieber als das andere."
+        },
+        {
+          "ipa": "/am ˈliːbstən/",
+          "meaning": "most preferable",
+          "example": "Am liebsten esse ich Pizza."
+        }
+      ]
+    },
+    {
+      "word": "süß",
+      "forms": [
+        {
+          "ipa": "/zyːs/",
+          "meaning": "sweet",
+          "example": "Der Kuchen ist süß."
+        },
+        {
+          "ipa": "/ˈzyːsɐ/",
+          "meaning": "sweeter",
+          "example": "Die Schokolade ist süßer als der Keks."
+        },
+        {
+          "ipa": "/am ˈzyːstən/",
+          "meaning": "sweetest",
+          "example": "Das Eis ist am süßesten."
+        }
+      ]
+    },
+    {
+      "word": "getrennt",
+      "type": "adverb/adjective",
+      "forms": [
+        {
+          "form": "getrennt",
+          "ipa": "/ɡəˈtʁɛnt/",
+          "meaning": "separate / separately",
+          "example": "Wir bezahlen getrennt."
+        }
+      ]
+    },
+    {
+      "word": "bar",
+      "type": "adverb/adjective",
+      "forms": [
+        {
+          "form": "bar",
+          "ipa": "/baːɐ̯/",
+          "meaning": "cash / in cash",
+          "example": "Ich zahle bar."
+        }
+      ]
+    }
+  ]
+}

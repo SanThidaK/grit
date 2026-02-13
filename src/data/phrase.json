@@ -1,0 +1,188 @@
+{
+  "phrases": [
+    {
+      "word": "Hallo",
+      "forms": [
+        {
+          "ipa": "/ˈhaːloː/",
+          "meaning": "hello",
+          "example": "Hallo, wie geht es dir?"
+        }
+      ]
+    },
+    {
+      "word": "Guten Tag",
+      "forms": [
+        {
+          "ipa": "/ˈɡuːtn̩ taːk/",
+          "meaning": "good day",
+          "example": "Guten Tag, Herr Müller."
+        }
+      ]
+    },
+    {
+      "word": "Guten Morgen",
+      "forms": [
+        {
+          "ipa": "/ˈɡuːtn̩ ˈmɔʁɡn̩/",
+          "meaning": "good morning",
+          "example": "Guten Morgen, Frau Schmidt."
+        }
+      ]
+    },
+    {
+      "word": "Guten Abend",
+      "forms": [
+        {
+          "ipa": "/ˈɡuːtn̩ ˈaːbn̩t/",
+          "meaning": "good evening",
+          "example": "Guten Abend, meine Damen und Herren."
+        }
+      ]
+    },
+    {
+      "word": "Bis später",
+      "type": "phrase",
+      "forms": [
+        {
+          "form": "Bis später",
+          "ipa": "/bɪs ˈʃpɛːtɐ/",
+          "meaning": "see you later",
+          "example": "Okay, bis später im Park."
+        }
+      ]
+    },
+    {
+      "word": "Bis bald",
+      "type": "phrase",
+      "forms": [
+        {
+          "form": "Bis bald",
+          "ipa": "/bɪs balt/",
+          "meaning": "see you soon",
+          "example": "Danke für deinen Besuch, bis bald!"
+        }
+      ]
+    },
+    {
+      "word": "Wie geht's?",
+      "type": "question",
+      "forms": [
+        {
+          "form": "Wie geht's?",
+          "ipa": "/viː ɡeːts/",
+          "meaning": "how are you?",
+          "example": "Hallo, wie geht's dir heute?"
+        }
+      ]
+    },
+    {
+      "word": "Tschüss",
+      "forms": [
+        {
+          "ipa": "/tʃʏs/",
+          "meaning": "bye",
+          "example": "Tschüss, bis morgen!"
+        }
+      ]
+    },
+    {
+      "word": "Auf Wiedersehen",
+      "forms": [
+        {
+          "ipa": "/aʊf ˈviːdɐˌzeːən/",
+          "meaning": "goodbye",
+          "example": "Auf Wiedersehen, bis bald."
+        }
+      ]
+    },
+    {
+      "word": "Entschuldigung",
+      "forms": [
+        {
+          "ipa": "/ɛntˈʃʊldɪɡʊŋ/",
+          "meaning": "excuse me / sorry",
+          "example": "Entschuldigung, wo ist die Toilette?"
+        }
+      ]
+    },
+    {
+      "word": "Bitte",
+      "forms": [
+        {
+          "ipa": "/ˈbɪtə/",
+          "meaning": "please / you're welcome",
+          "example": "Danke! – Bitte!"
+        }
+      ]
+    },
+    {
+      "word": "Danke",
+      "forms": [
+        {
+          "ipa": "/ˈdaŋkə/",
+          "meaning": "thank you",
+          "example": "Danke für deine Hilfe."
+        }
+      ]
+    },
+    {
+      "word": "Willkommen",
+      "forms": [
+        {
+          "ipa": "/vɪlˈkɔmən/",
+          "meaning": "welcome",
+          "example": "Willkommen in Deutschland!"
+        }
+      ]
+    },
+    {
+      "word": "heute Nachmittag",
+      "type": "phrase",
+      "forms": [
+        {
+          "form": "heute Nachmittag",
+          "ipa": "/ˈhɔɪ̯tə ˈnaχmɪtaːk/",
+          "meaning": "this afternoon",
+          "example": "Heute Nachmittag habe ich Zeit."
+        }
+      ]
+    },
+    {
+      "word": "ich freue mich",
+      "type": "phrase",
+      "forms": [
+        {
+          "form": "ich freue mich",
+          "ipa": "/ˈfʁɔɪə mɪç/",
+          "meaning": "I’m glad / I’m looking forward",
+          "example": "Ich freue mich auf das Wochenende."
+        }
+      ]
+    },
+    {
+      "word": "ins Schwimmbad gehen",
+      "type": "phrase",
+      "forms": [
+        {
+          "form": "ins Schwimmbad gehen",
+          "ipa": "/ɪns ˈʃvɪmbaːt ˈɡeːən/",
+          "meaning": "to go to the swimming pool",
+          "example": "Wir wollen ins Schwimmbad gehen."
+        }
+      ]
+    },
+    {
+      "word": "am Wochenende",
+      "type": "phrase",
+      "forms": [
+        {
+          "form": "am Wochenende",
+          "ipa": "/am ˈvɔxənˌɛndə/",
+          "meaning": "on the weekend",
+          "example": "Am Wochenende besuche ich Freunde."
+        }
+      ]
+    }
+  ]
+}

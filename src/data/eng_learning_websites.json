@@ -1,0 +1,37 @@
+[
+  {
+    "id": 0,
+    "name": "Elllo",
+    "href": "https://elllo.org/levels/views/B2-views.html"
+  },
+  {
+    "id": 1,
+    "name": "BBC Learning English - 6 Minute English",
+    "href": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english"
+  },
+  {
+    "id": 2,
+    "name": "British Council Podcasts",
+    "href": "https://learnenglish.britishcouncil.org/general-english/audio-series/podcasts/podcasts-series-1/episode-01"
+  },
+  {
+    "id": 3,
+    "name": "TED Talks",
+    "href": "https://www.ted.com/talks"
+  },
+  {
+    "id": 4,
+    "name": "Plain English",
+    "href": "https://plainenglish.com/all-transcripts/"
+  },
+  {
+    "id": 5,
+    "name": "VOA Learning English",
+    "href": "https://learningenglish.voanews.com/z/3612"
+  },
+  {
+    "id": 6,
+    "name": "NPR Health Shots",
+    "href": "https://www.npr.org/sections/health-shots/2023/11/17/1206948165/podcast-episodes-with-transcripts"
+  }
+]

@@ -1,0 +1,3214 @@
+{
+  "verbs": [
+    {
+      "word": "sein",
+      "forms": [
+        {
+          "ipa": "/bɪn/",
+          "meaning": "am",
+          "example": "Ich bin müde."
+        },
+        {
+          "ipa": "/bɪst/",
+          "meaning": "are (singular informal)",
+          "example": "Du bist mein Freund."
+        },
+        {
+          "ipa": "/ɪst/",
+          "meaning": "is",
+          "example": "Er ist Lehrer."
+        },
+        {
+          "ipa": "/zɪnt/",
+          "meaning": "are (plural)",
+          "example": "Wir sind glücklich."
+        }
+      ]
+    },
+    {
+      "word": "haben",
+      "forms": [
+        {
+          "ipa": "/ˈhaːbə/",
+          "meaning": "have (ich)",
+          "example": "Ich habe ein Buch."
+        },
+        {
+          "ipa": "/hast/",
+          "meaning": "have (du)",
+          "example": "Du hast recht."
+        },
+        {
+          "ipa": "/hat/",
+          "meaning": "has (er/sie/es)",
+          "example": "Sie hat Hunger."
+        },
+        {
+          "ipa": "/ˈhaːbən/",
+          "meaning": "have (wir/sie)",
+          "example": "Wir haben Zeit."
+        }
+      ]
+    },
+    {
+      "word": "kommen",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich komme",
+            "ipa": "/ˈkɔmə/",
+            "meaning": "I come",
+            "example": "Ich komme sofort."
+          },
+          {
+            "form": "du kommst",
+            "ipa": "/kɔmst/",
+            "meaning": "you come",
+            "example": "Du kommst später."
+          },
+          {
+            "form": "er/sie/es kommt",
+            "ipa": "/kɔmt/",
+            "meaning": "he/she/it comes",
+            "example": "Er kommt nach Hause."
+          },
+          {
+            "form": "wir kommen",
+            "ipa": "/ˈkɔmən/",
+            "meaning": "we come",
+            "example": "Wir kommen zusammen."
+          },
+          {
+            "form": "ihr kommt",
+            "ipa": "/kɔmt/",
+            "meaning": "you (pl.) come",
+            "example": "Ihr kommt mit."
+          },
+          {
+            "form": "sie/Sie kommen",
+            "ipa": "/ˈkɔmən/",
+            "meaning": "they/you (formal) come",
+            "example": "Sie kommen morgen."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich kam",
+            "ipa": "/kaːm/",
+            "meaning": "I came",
+            "example": "Ich kam gestern spät."
+          },
+          {
+            "form": "du kamst",
+            "ipa": "/kaːmst/",
+            "meaning": "you came",
+            "example": "Du kamst früh."
+          },
+          {
+            "form": "er/sie/es kam",
+            "ipa": "/kaːm/",
+            "meaning": "he/she/it came",
+            "example": "Er kam zu spät."
+          },
+          {
+            "form": "wir kamen",
+            "ipa": "/ˈkaːmən/",
+            "meaning": "we came",
+            "example": "Wir kamen zusammen."
+          },
+          {
+            "form": "ihr kamt",
+            "ipa": "/kaːmt/",
+            "meaning": "you (pl.) came",
+            "example": "Ihr kamt pünktlich."
+          },
+          {
+            "form": "sie/Sie kamen",
+            "ipa": "/ˈkaːmən/",
+            "example": "Sie kamen gestern an."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich bin gekommen",
+            "ipa": "/ɡəˈkɔmən/",
+            "meaning": "I have come",
+            "example": "Ich bin früh gekommen."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde kommen",
+            "ipa": "/ˈvʏʁdə kɔmən/",
+            "meaning": "I would come",
+            "example": "Ich würde kommen, wenn ich könnte."
+          }
+        ]
+      }
+    },
+    {
+      "word": "laufen",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich laufe",
+            "ipa": "/ˈlaʊfə/",
+            "meaning": "I run",
+            "example": "Ich laufe schnell."
+          },
+          {
+            "form": "du läufst",
+            "ipa": "/lɔʏfst/",
+            "meaning": "you run",
+            "example": "Du läufst jeden Morgen."
+          },
+          {
+            "form": "er/sie/es läuft",
+            "ipa": "/lɔʏft/",
+            "meaning": "he/she/it runs",
+            "example": "Er läuft zur Arbeit."
+          },
+          {
+            "form": "wir laufen",
+            "ipa": "/ˈlaʊfən/",
+            "meaning": "we run",
+            "example": "Wir laufen zusammen."
+          },
+          {
+            "form": "ihr lauft",
+            "ipa": "/laʊft/",
+            "meaning": "you (pl.) run",
+            "example": "Ihr lauft schnell."
+          },
+          {
+            "form": "sie/Sie laufen",
+            "ipa": "/ˈlaʊfən/",
+            "meaning": "they/you (formal) run",
+            "example": "Sie laufen oft."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich lief",
+            "ipa": "/liːf/",
+            "meaning": "I ran",
+            "example": "Ich lief nach Hause."
+          },
+          {
+            "form": "du liefst",
+            "ipa": "/liːfst/",
+            "meaning": "you ran",
+            "example": "Du liefst schnell."
+          },
+          {
+            "form": "er/sie/es lief",
+            "ipa": "/liːf/",
+            "meaning": "he/she/it ran",
+            "example": "Er lief zur Schule."
+          },
+          {
+            "form": "wir liefen",
+            "ipa": "/ˈliːfən/",
+            "meaning": "we ran",
+            "example": "Wir liefen zusammen."
+          },
+          {
+            "form": "ihr lieft",
+            "ipa": "/liːft/",
+            "meaning": "you (pl.) ran",
+            "example": "Ihr lieft weit."
+          },
+          {
+            "form": "sie/Sie liefen",
+            "ipa": "/ˈliːfən/",
+            "meaning": "they/you (formal) ran",
+            "example": "Sie liefen schnell."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich bin gelaufen",
+            "ipa": "/ɡəˈlaʊfən/",
+            "meaning": "I have run",
+            "example": "Ich bin weit gelaufen."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde laufen",
+            "ipa": "/ˈvʏʁdə laʊfən/",
+            "meaning": "I would run",
+            "example": "Ich würde laufen, wenn es nicht regnete."
+          }
+        ]
+      }
+    },
+    {
+      "word": "sehen",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich sehe",
+            "ipa": "/ˈzeːə/",
+            "meaning": "I see",
+            "example": "Ich sehe dich."
+          },
+          {
+            "form": "du siehst",
+            "ipa": "/ziːst/",
+            "meaning": "you see",
+            "example": "Du siehst gut."
+          },
+          {
+            "form": "er/sie/es sieht",
+            "ipa": "/ziːt/",
+            "meaning": "he/she/it sees",
+            "example": "Er sieht den Hund."
+          },
+          {
+            "form": "wir sehen",
+            "ipa": "/ˈzeːən/",
+            "meaning": "we see",
+            "example": "Wir sehen den Film."
+          },
+          {
+            "form": "ihr seht",
+            "ipa": "/zeːt/",
+            "meaning": "you (pl.) see",
+            "example": "Ihr seht das Auto."
+          },
+          {
+            "form": "sie/Sie sehen",
+            "ipa": "/ˈzeːən/",
+            "meaning": "they/you (formal) see",
+            "example": "Sie sehen alles."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich sah",
+            "ipa": "/zaː/",
+            "meaning": "I saw",
+            "example": "Ich sah den Vogel."
+          },
+          {
+            "form": "du sahst",
+            "ipa": "/zaːst/",
+            "meaning": "you saw",
+            "example": "Du sahst ihn gestern."
+          },
+          {
+            "form": "er/sie/es sah",
+            "ipa": "/zaː/",
+            "meaning": "he/she/it saw",
+            "example": "Er sah den Film."
+          },
+          {
+            "form": "wir sahen",
+            "ipa": "/ˈzaːən/",
+            "meaning": "we saw",
+            "example": "Wir sahen das Haus."
+          },
+          {
+            "form": "ihr saht",
+            "ipa": "/zaːt/",
+            "meaning": "you (pl.) saw",
+            "example": "Ihr saht alles."
+          },
+          {
+            "form": "sie/Sie sahen",
+            "ipa": "/ˈzaːən/",
+            "meaning": "they/you (formal) saw",
+            "example": "Sie sahen den Unfall."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich habe gesehen",
+            "ipa": "/ɡəˈzeːən/",
+            "meaning": "I have seen",
+            "example": "Ich habe das gesehen."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde sehen",
+            "ipa": "/ˈvʏʁdə zeːən/",
+            "meaning": "I would see",
+            "example": "Ich würde es sehen, wenn es da wäre."
+          }
+        ]
+      }
+    },
+    {
+      "word": "spielen",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich spiele",
+            "ipa": "/ˈʃpiːlə/",
+            "meaning": "I play",
+            "example": "Ich spiele Fußball."
+          },
+          {
+            "form": "du spielst",
+            "ipa": "/ʃpiːlst/",
+            "meaning": "you play",
+            "example": "Du spielst gut."
+          },
+          {
+            "form": "er/sie/es spielt",
+            "ipa": "/ʃpiːlt/",
+            "meaning": "he/she/it plays",
+            "example": "Er spielt Gitarre."
+          },
+          {
+            "form": "wir spielen",
+            "ipa": "/ˈʃpiːlən/",
+            "meaning": "we play",
+            "example": "Wir spielen zusammen."
+          },
+          {
+            "form": "ihr spielt",
+            "ipa": "/ʃpiːlt/",
+            "meaning": "you (pl.) play",
+            "example": "Ihr spielt laut."
+          },
+          {
+            "form": "sie/Sie spielen",
+            "ipa": "/ˈʃpiːlən/",
+            "meaning": "they/you (formal) play",
+            "example": "Sie spielen Karten."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich spielte",
+            "ipa": "/ˈʃpiːltə/",
+            "meaning": "I played",
+            "example": "Ich spielte gestern."
+          },
+          {
+            "form": "du spieltest",
+            "ipa": "/ˈʃpiːltɛst/",
+            "meaning": "you played",
+            "example": "Du spieltest gut."
+          },
+          {
+            "form": "er/sie/es spielte",
+            "ipa": "/ˈʃpiːltə/",
+            "meaning": "he/she/it played",
+            "example": "Er spielte Klavier."
+          },
+          {
+            "form": "wir spielten",
+            "ipa": "/ˈʃpiːltən/",
+            "meaning": "we played",
+            "example": "Wir spielten zusammen."
+          },
+          {
+            "form": "ihr spieltet",
+            "ipa": "/ˈʃpiːltət/",
+            "meaning": "you (pl.) played",
+            "example": "Ihr spieltet draußen."
+          },
+          {
+            "form": "sie/Sie spielten",
+            "ipa": "/ˈʃpiːltən/",
+            "meaning": "they/you (formal) played",
+            "example": "Sie spielten Karten."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich habe gespielt",
+            "ipa": "/ɡəˈʃpiːlt/",
+            "meaning": "I have played",
+            "example": "Ich habe lange gespielt."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde spielen",
+            "ipa": "/ˈvʏʁdə ʃpiːlən/",
+            "meaning": "I would play",
+            "example": "Ich würde spielen, wenn ich Zeit hätte."
+          }
+        ]
+      }
+    },
+    {
+      "word": "helfen",
+      "forms": [
+        {
+          "ipa": "/ˈhɛlfə/",
+          "meaning": "help (ich)",
+          "example": "Ich helfe dir."
+        },
+        {
+          "ipa": "/hɪlfst/",
+          "meaning": "help (du)",
+          "example": "Du hilfst deiner Mutter."
+        },
+        {
+          "ipa": "/hɪlft/",
+          "meaning": "helps (er/sie/es)",
+          "example": "Er hilft dem Kind."
+        },
+        {
+          "ipa": "/ˈhɛlfən/",
+          "meaning": "help (wir/sie)",
+          "example": "Wir helfen den Nachbarn."
+        },
+        {
+          "ipa": "/half/",
+          "meaning": "helped (past)",
+          "example": "Sie half ihm gestern."
+        },
+        {
+          "ipa": "/ˈɡəˈhɔlfən/",
+          "meaning": "has helped (perfect)",
+          "example": "Wir haben den Leuten geholfen."
+        }
+      ]
+    },
+    {
+      "word": "leben",
+      "forms": [
+        {
+          "ipa": "/ˈleːbə/",
+          "meaning": "live (ich)",
+          "example": "Ich lebe in Berlin."
+        },
+        {
+          "ipa": "/lebst/",
+          "meaning": "live (du)",
+          "example": "Du lebst gesund."
+        },
+        {
+          "ipa": "/leːpt/",
+          "meaning": "lives (er/sie/es)",
+          "example": "Er lebt in München."
+        },
+        {
+          "ipa": "/ˈleːbən/",
+          "meaning": "live (wir/sie)",
+          "example": "Wir leben zusammen."
+        },
+        {
+          "ipa": "/ˈleːbtə/",
+          "meaning": "lived (past)",
+          "example": "Sie lebte in Wien."
+        },
+        {
+          "ipa": "/ˈɡəˈleːbt/",
+          "meaning": "has lived (perfect)",
+          "example": "Wir haben lange dort gelebt."
+        }
+      ]
+    },
+    {
+      "word": "sprechen",
+      "forms": [
+        {
+          "ipa": "/ˈʃpʁɛçə/",
+          "meaning": "speak (ich)",
+          "example": "Ich spreche Deutsch."
+        },
+        {
+          "ipa": "/ʃpʁɪçst/",
+          "meaning": "speak (du)",
+          "example": "Du sprichst schnell."
+        },
+        {
+          "ipa": "/ʃpʁɪçt/",
+          "meaning": "speaks (er/sie/es)",
+          "example": "Er spricht Englisch."
+        },
+        {
+          "ipa": "/ˈʃpʁɛçən/",
+          "meaning": "speak (wir/sie)",
+          "example": "Wir sprechen über das Buch."
+        },
+        {
+          "ipa": "/ʃpʁaːx/",
+          "meaning": "spoke (past)",
+          "example": "Sie sprach mit dem Lehrer."
+        },
+        {
+          "ipa": "/ˈɡəˈʃpʁɔxən/",
+          "meaning": "has spoken (perfect)",
+          "example": "Wir haben lange gesprochen."
+        }
+      ]
+    },
+    {
+      "word": "schwimmen",
+      "forms": [
+        {
+          "ipa": "/ˈʃvɪmə/",
+          "meaning": "swim (ich)",
+          "example": "Ich schwimme im See."
+        },
+        {
+          "ipa": "/ʃvɪmst/",
+          "meaning": "swim (du)",
+          "example": "Du schwimmst schnell."
+        },
+        {
+          "ipa": "/ʃvɪmt/",
+          "meaning": "swims (er/sie/es)",
+          "example": "Er schwimmt jeden Tag."
+        },
+        {
+          "ipa": "/ˈʃvɪmən/",
+          "meaning": "swim (wir/sie)",
+          "example": "Wir schwimmen im Meer."
+        },
+        {
+          "ipa": "/ʃvam/",
+          "meaning": "swam (past)",
+          "example": "Sie schwamm gestern im Fluss."
+        },
+        {
+          "ipa": "/ˈɡəˈʃvɔmən/",
+          "meaning": "has swum (perfect)",
+          "example": "Wir sind im Pool geschwommen."
+        }
+      ]
+    },
+    {
+      "word": "heißen",
+      "forms": [
+        {
+          "ipa": "/ˈhaɪsə/",
+          "meaning": "I am called",
+          "example": "Ich heiße San."
+        },
+        {
+          "ipa": "/haɪst/",
+          "meaning": "you are called",
+          "example": "Du heißt Maria."
+        },
+        {
+          "ipa": "/haɪst/",
+          "meaning": "he/she/it is called",
+          "example": "Er heißt Tom."
+        },
+        {
+          "ipa": "/ˈhaɪsən/",
+          "meaning": "we are called",
+          "example": "Wir heißen Müller."
+        },
+        {
+          "ipa": "/haɪst/",
+          "meaning": "you (pl.) are called",
+          "example": "Ihr heißt Schulz."
+        },
+        {
+          "ipa": "/ˈhaɪsən/",
+          "meaning": "they/you (formal) are called",
+          "example": "Sie heißen Schmidt."
+        }
+      ]
+    },
+    {
+      "word": "haben",
+      "forms": [
+        {
+          "ipa": "/ˈhaːbə/",
+          "meaning": "I have",
+          "example": "Ich habe Zeit."
+        },
+        {
+          "ipa": "/hast/",
+          "meaning": "you have",
+          "example": "Du hast Glück."
+        },
+        {
+          "ipa": "/hat/",
+          "meaning": "he/she/it has",
+          "example": "Er hat Hunger."
+        },
+        {
+          "ipa": "/ˈhaːbən/",
+          "meaning": "we have",
+          "example": "Wir haben ein Auto."
+        },
+        {
+          "ipa": "/habt/",
+          "meaning": "you (pl.) have",
+          "example": "Ihr habt Recht."
+        },
+        {
+          "ipa": "/ˈhaːbən/",
+          "meaning": "they/you (formal) have",
+          "example": "Sie haben Fragen."
+        }
+      ]
+    },
+    {
+      "word": "brauchen",
+      "forms": [
+        {
+          "ipa": "/ˈbʁaʊxə/",
+          "meaning": "I need",
+          "example": "Ich brauche Wasser."
+        },
+        {
+          "ipa": "/ˈbʁaʊxst/",
+          "meaning": "you need",
+          "example": "Du brauchst Hilfe."
+        },
+        {
+          "ipa": "/ˈbʁaʊxt/",
+          "meaning": "he/she/it needs",
+          "example": "Er braucht Ruhe."
+        },
+        {
+          "ipa": "/ˈbʁaʊxən/",
+          "meaning": "we need",
+          "example": "Wir brauchen Zeit."
+        },
+        {
+          "ipa": "/ˈbʁaʊxt/",
+          "meaning": "you (pl.) need",
+          "example": "Ihr braucht Geld."
+        },
+        {
+          "ipa": "/ˈbʁaʊxən/",
+          "meaning": "they/you (formal) need",
+          "example": "Sie brauchen Informationen."
+        }
+      ]
+    },
+    {
+      "word": "kaufen",
+      "forms": [
+        {
+          "ipa": "/ˈkaʊfə/",
+          "meaning": "I buy",
+          "example": "Ich kaufe Brot."
+        },
+        {
+          "ipa": "/kaʊfst/",
+          "meaning": "you buy",
+          "example": "Du kaufst ein Ticket."
+        },
+        {
+          "ipa": "/kaʊft/",
+          "meaning": "he/she/it buys",
+          "example": "Er kauft ein Auto."
+        },
+        {
+          "ipa": "/ˈkaʊfən/",
+          "meaning": "we buy",
+          "example": "Wir kaufen Gemüse."
+        },
+        {
+          "ipa": "/kaʊft/",
+          "meaning": "you (pl.) buy",
+          "example": "Ihr kauft Getränke."
+        },
+        {
+          "ipa": "/ˈkaʊfən/",
+          "meaning": "they/you (formal) buy",
+          "example": "Sie kaufen Kleidung."
+        }
+      ]
+    },
+    {
+      "word": "arbeiten",
+      "forms": [
+        {
+          "ipa": "/ˈaʁbaɪtə/",
+          "meaning": "I work",
+          "example": "Ich arbeite viel."
+        },
+        {
+          "ipa": "/ˈaʁbaɪtɛst/",
+          "meaning": "you work",
+          "example": "Du arbeitest heute."
+        },
+        {
+          "ipa": "/ˈaʁbaɪtɛt/",
+          "meaning": "he/she/it works",
+          "example": "Er arbeitet im Büro."
+        },
+        {
+          "ipa": "/ˈaʁbaɪtən/",
+          "meaning": "we work",
+          "example": "Wir arbeiten zusammen."
+        },
+        {
+          "ipa": "/ˈaʁbaɪtɛt/",
+          "meaning": "you (pl.) work",
+          "example": "Ihr arbeitet schnell."
+        },
+        {
+          "ipa": "/ˈaʁbaɪtən/",
+          "meaning": "they/you (formal) work",
+          "example": "Sie arbeiten hier."
+        }
+      ]
+    },
+    {
+      "word": "helfen",
+      "forms": [
+        {
+          "ipa": "/ˈhɛlfə/",
+          "meaning": "I help",
+          "example": "Ich helfe dir."
+        },
+        {
+          "ipa": "/hɪlfst/",
+          "meaning": "you help",
+          "example": "Du hilfst deinem Freund."
+        },
+        {
+          "ipa": "/hɪlft/",
+          "meaning": "he/she/it helps",
+          "example": "Er hilft seiner Mutter."
+        },
+        {
+          "ipa": "/ˈhɛlfən/",
+          "meaning": "we help",
+          "example": "Wir helfen den Kindern."
+        },
+        {
+          "ipa": "/hɛlft/",
+          "meaning": "you (pl.) help",
+          "example": "Ihr helft oft."
+        },
+        {
+          "ipa": "/ˈhɛlfən/",
+          "meaning": "they/you (formal) help",
+          "example": "Sie helfen allen."
+        }
+      ]
+    },
+    {
+      "word": "mögen",
+      "forms": [
+        {
+          "ipa": "/maːk/",
+          "meaning": "I like",
+          "example": "Ich mag Pizza."
+        },
+        {
+          "ipa": "/maːkst/",
+          "meaning": "you like",
+          "example": "Du magst Musik."
+        },
+        {
+          "ipa": "/maːk/",
+          "meaning": "he/she/it likes",
+          "example": "Er mag Katzen."
+        },
+        {
+          "ipa": "/ˈmøːɡən/",
+          "meaning": "we like",
+          "example": "Wir mögen Filme."
+        },
+        {
+          "ipa": "/møːkt/",
+          "meaning": "you (pl.) like",
+          "example": "Ihr mögt Kaffee."
+        },
+        {
+          "ipa": "/ˈmøːɡən/",
+          "meaning": "they/you (formal) like",
+          "example": "Sie mögen Sport."
+        }
+      ]
+    },
+    {
+      "word": "nehmen",
+      "forms": [
+        {
+          "ipa": "/ˈneːmə/",
+          "meaning": "I take",
+          "example": "Ich nehme den Bus."
+        },
+        {
+          "ipa": "/nɪmst/",
+          "meaning": "you take",
+          "example": "Du nimmst Wasser."
+        },
+        {
+          "ipa": "/nɪmt/",
+          "meaning": "he/she/it takes",
+          "example": "Er nimmt das Geld."
+        },
+        {
+          "ipa": "/ˈneːmən/",
+          "meaning": "we take",
+          "example": "Wir nehmen ein Taxi."
+        },
+        {
+          "ipa": "/neːmt/",
+          "meaning": "you (pl.) take",
+          "example": "Ihr nehmt die Bücher."
+        },
+        {
+          "ipa": "/ˈneːmən/",
+          "meaning": "they/you (formal) take",
+          "example": "Sie nehmen Platz."
+        }
+      ]
+    },
+    {
+      "word": "machen",
+      "forms": [
+        {
+          "ipa": "/ˈmaxə/",
+          "meaning": "I do/make",
+          "example": "Ich mache Kaffee."
+        },
+        {
+          "ipa": "/maxst/",
+          "meaning": "you do/make",
+          "example": "Du machst das gut."
+        },
+        {
+          "ipa": "/maxt/",
+          "meaning": "he/she/it does/makes",
+          "example": "Er macht Hausaufgaben."
+        },
+        {
+          "ipa": "/ˈmaxən/",
+          "meaning": "we do/make",
+          "example": "Wir machen Musik."
+        },
+        {
+          "ipa": "/maxt/",
+          "meaning": "you (pl.) do/make",
+          "example": "Ihr macht Fotos."
+        },
+        {
+          "ipa": "/ˈmaxən/",
+          "meaning": "they/you (formal) do/make",
+          "example": "Sie machen Fortschritte."
+        }
+      ]
+    },
+    {
+      "word": "wandern",
+      "forms": [
+        {
+          "form": "ich wandere",
+          "ipa": "/ˈvandɐʁə/",
+          "meaning": "I hike",
+          "example": "Ich wandere gern."
+        },
+        {
+          "form": "du wanderst",
+          "ipa": "/ˈvandɐʁst/",
+          "meaning": "you hike",
+          "example": "Du wanderst im Wald."
+        },
+        {
+          "form": "er/sie/es wandert",
+          "ipa": "/ˈvandɐʁt/",
+          "meaning": "he/she/it hikes",
+          "example": "Er wandert jeden Sonntag."
+        },
+        {
+          "form": "wir wandern",
+          "ipa": "/ˈvandɐʁn/",
+          "meaning": "we hike",
+          "example": "Wir wandern in den Bergen."
+        },
+        {
+          "form": "ihr wandert",
+          "ipa": "/ˈvandɐʁt/",
+          "meaning": "you (pl.) hike",
+          "example": "Ihr wandert zusammen."
+        },
+        {
+          "form": "sie/Sie wandern",
+          "ipa": "/ˈvandɐʁn/",
+          "meaning": "they/you (formal) hike",
+          "example": "Sie wandern oft."
+        }
+      ],
+      "tenses": {
+        "simple_past": [
+          {
+            "form": "ich wanderte",
+            "ipa": "/ˈvandɐtɛ/",
+            "example": "Ich wanderte gestern."
+          },
+          {
+            "form": "du wandertest",
+            "ipa": "/ˈvandɐtɛst/",
+            "example": "Du wandertest im Wald."
+          },
+          {
+            "form": "er/sie/es wanderte",
+            "ipa": "/ˈvandɐtɛ/",
+            "example": "Er wanderte lange."
+          },
+          {
+            "form": "wir wanderten",
+            "ipa": "/ˈvandɐtən/",
+            "example": "Wir wanderten in den Bergen."
+          },
+          {
+            "form": "ihr wandertet",
+            "ipa": "/ˈvandɐtət/",
+            "example": "Ihr wandertet zusammen."
+          },
+          {
+            "form": "sie/Sie wanderten",
+            "ipa": "/ˈvandɐtən/",
+            "example": "Sie wanderten oft."
+          }
+        ],
+        "present_perfect": [
+          {
+            "form": "ich bin gewandert",
+            "ipa": "/ɡəˈvandɐt/",
+            "example": "Ich bin viel gewandert."
+          }
+        ],
+        "subjunctive_ii": [
+          {
+            "form": "ich würde wandern",
+            "ipa": "/ˈvʏʁdə vandɐn/",
+            "example": "Ich würde wandern, wenn ich Zeit hätte."
+          },
+          {
+            "form": "du würdest wandern",
+            "ipa": "/ˈvʏʁdɛst vandɐn/",
+            "example": "Du würdest wandern, wenn es warm wäre."
+          },
+          {
+            "form": "er/sie/es würde wandern",
+            "ipa": "/ˈvʏʁdə vandɐn/",
+            "example": "Er würde wandern."
+          },
+          {
+            "form": "wir würden wandern",
+            "ipa": "/ˈvʏʁdən vandɐn/",
+            "example": "Wir würden wandern."
+          },
+          {
+            "form": "ihr würdet wandern",
+            "ipa": "/ˈvʏʁdət vandɐn/",
+            "example": "Ihr würdet wandern."
+          },
+          {
+            "form": "sie/Sie würden wandern",
+            "ipa": "/ˈvʏʁdən vandɐn/",
+            "example": "Sie würden wandern."
+          }
+        ]
+      }
+    },
+    {
+      "word": "regnen",
+      "forms": [
+        {
+          "form": "ich regne",
+          "ipa": "/ˈʁeːɡnə/",
+          "meaning": "I rain (rare)",
+          "example": "Ich regne – wird kaum benutzt."
+        },
+        {
+          "form": "du regnest",
+          "ipa": "/ˈʁeːɡnɛst/",
+          "meaning": "you rain",
+          "example": "Du sagst, du regnest nicht."
+        },
+        {
+          "form": "er/sie/es regnet",
+          "ipa": "/ˈʁeːɡnət/",
+          "meaning": "it rains",
+          "example": "Es regnet heute."
+        },
+        {
+          "form": "wir regnen",
+          "ipa": "/ˈʁeːɡnən/",
+          "meaning": "we rain",
+          "example": "Wir regnen – unüblich."
+        },
+        {
+          "form": "ihr regnet",
+          "ipa": "/ˈʁeːɡnət/",
+          "meaning": "you (pl.) rain",
+          "example": "Ihr regnet – unüblich."
+        },
+        {
+          "form": "sie/Sie regnen",
+          "ipa": "/ˈʁeːɡnən/",
+          "meaning": "they/you (formal) rain",
+          "example": "Sie regnen – unüblich."
+        }
+      ],
+      "tenses": {
+        "simple_past": [
+          {
+            "form": "ich regnete",
+            "ipa": "/ˈʁeːɡnətə/",
+            "example": "Ich regnete – selten benutzt."
+          },
+          {
+            "form": "du regnetest",
+            "ipa": "/ˈʁeːɡnətɛst/",
+            "example": "Du regnetest gestern."
+          },
+          {
+            "form": "er/sie/es regnete",
+            "ipa": "/ˈʁeːɡnətə/",
+            "example": "Es regnete gestern."
+          },
+          {
+            "form": "wir regneten",
+            "ipa": "/ˈʁeːɡnətən/",
+            "example": "Wir regneten den ganzen Tag."
+          },
+          {
+            "form": "ihr regnetet",
+            "ipa": "/ˈʁeːɡnətət/",
+            "example": "Ihr regnetet selten."
+          },
+          {
+            "form": "sie/Sie regneten",
+            "ipa": "/ˈʁeːɡnətən/",
+            "example": "Sie regneten früher oft."
+          }
+        ],
+        "present_perfect": [
+          {
+            "form": "es hat geregnet",
+            "ipa": "/ɡəˈʁeːɡnət/",
+            "example": "Es hat heute geregnet."
+          }
+        ],
+        "subjunctive_ii": [
+          {
+            "form": "es würde regnen",
+            "ipa": "/ˈvʏʁdə ʁeːɡnən/",
+            "example": "Es würde morgen regnen."
+          }
+        ]
+      }
+    },
+    {
+      "word": "schneien",
+      "forms": [
+        {
+          "form": "ich schneie",
+          "ipa": "/ˈʃnaɪə/",
+          "meaning": "I snow (rare)",
+          "example": "Ich schneie – wird kaum benutzt."
+        },
+        {
+          "form": "du schneist",
+          "ipa": "/ʃnaɪst/",
+          "meaning": "you snow",
+          "example": "Du sagst, es schneist später."
+        },
+        {
+          "form": "er/sie/es schneit",
+          "ipa": "/ʃnaɪt/",
+          "meaning": "it snows",
+          "example": "Es schneit heute."
+        },
+        {
+          "form": "wir schneien",
+          "ipa": "/ˈʃnaɪən/",
+          "meaning": "we snow",
+          "example": "Wir glauben, dass es morgen schneien wird."
+        },
+        {
+          "form": "ihr schneit",
+          "ipa": "/ʃnaɪt/",
+          "meaning": "you (pl.) snow",
+          "example": "Ihr sagt, es schneit draußen."
+        },
+        {
+          "form": "sie/Sie schneien",
+          "ipa": "/ˈʃnaɪən/",
+          "meaning": "they/you (formal) snow",
+          "example": "Sie sagen, es soll schneien."
+        }
+      ],
+      "tenses": {
+        "simple_past": [
+          {
+            "form": "ich schneite",
+            "ipa": "/ˈʃnaɪtə/",
+            "example": "Ich schneite – selten benutzt."
+          },
+          {
+            "form": "du schneitest",
+            "ipa": "/ˈʃnaɪtɛst/",
+            "example": "Du schneitest gestern."
+          },
+          {
+            "form": "er/sie/es schneite",
+            "ipa": "/ˈʃnaɪtə/",
+            "example": "Es schneite gestern."
+          },
+          {
+            "form": "wir schneiten",
+            "ipa": "/ˈʃnaɪtən/",
+            "example": "Wir schneiten im Winter."
+          },
+          {
+            "form": "ihr schneitet",
+            "ipa": "/ˈʃnaɪtət/",
+            "example": "Ihr schneitet selten."
+          },
+          {
+            "form": "sie/Sie schneiten",
+            "ipa": "/ˈʃnaɪtən/",
+            "example": "Sie schneiten früher oft."
+          }
+        ],
+        "present_perfect": [
+          {
+            "form": "es hat geschneit",
+            "ipa": "/ɡəˈʃnaɪt/",
+            "example": "Es hat heute geschneit."
+          }
+        ],
+        "subjunctive_ii": [
+          {
+            "form": "es würde schneien",
+            "ipa": "/ˈvʏʁdə ʃnaɪən/",
+            "example": "Es würde morgen schneien."
+          }
+        ]
+      }
+    },
+    {
+      "word": "gehen",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich gehe",
+            "ipa": "/ˈɡeːə/",
+            "meaning": "I go",
+            "example": "Ich gehe nach Hause."
+          },
+          {
+            "form": "du gehst",
+            "ipa": "/ɡeːst/",
+            "meaning": "you go",
+            "example": "Du gehst zur Schule."
+          },
+          {
+            "form": "er/sie/es geht",
+            "ipa": "/ɡeːt/",
+            "meaning": "he/she/it goes",
+            "example": "Er geht ins Büro."
+          },
+          {
+            "form": "wir gehen",
+            "ipa": "/ˈɡeːən/",
+            "meaning": "we go",
+            "example": "Wir gehen zusammen."
+          },
+          {
+            "form": "ihr geht",
+            "ipa": "/ɡeːt/",
+            "meaning": "you (pl.) go",
+            "example": "Ihr geht schnell."
+          },
+          {
+            "form": "sie/Sie gehen",
+            "ipa": "/ˈɡeːən/",
+            "meaning": "they/you (formal) go",
+            "example": "Sie gehen jeden Tag spazieren."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich ging",
+            "ipa": "/ɡɪŋ/",
+            "meaning": "I went",
+            "example": "Ich ging nach Hause."
+          },
+          {
+            "form": "du gingst",
+            "ipa": "/ɡɪŋst/",
+            "meaning": "you went",
+            "example": "Du gingst früh weg."
+          },
+          {
+            "form": "er/sie/es ging",
+            "ipa": "/ɡɪŋ/",
+            "meaning": "he/she/it went",
+            "example": "Er ging ins Kino."
+          },
+          {
+            "form": "wir gingen",
+            "ipa": "/ˈɡɪŋən/",
+            "meaning": "we went",
+            "example": "Wir gingen zusammen."
+          },
+          {
+            "form": "ihr gingt",
+            "ipa": "/ɡɪŋt/",
+            "meaning": "you (pl.) went",
+            "example": "Ihr gingt zu Fuß."
+          },
+          {
+            "form": "sie/Sie gingen",
+            "ipa": "/ˈɡɪŋən/",
+            "meaning": "they/you (formal) went",
+            "example": "Sie gingen nach Hause."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich bin gegangen",
+            "ipa": "/ɡəˈɡaŋən/",
+            "meaning": "I have gone / I went",
+            "example": "Ich bin nach Hause gegangen."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde gehen",
+            "ipa": "/ˈvʏʁdə ɡeːən/",
+            "meaning": "I would go",
+            "example": "Ich würde gehen, wenn ich Zeit hätte."
+          },
+          {
+            "form": "du würdest gehen",
+            "ipa": "/ˈvʏʁdɛst ɡeːən/",
+            "meaning": "you would go",
+            "example": "Du würdest gehen, oder?"
+          },
+          {
+            "form": "er/sie/es würde gehen",
+            "ipa": "/ˈvʏʁdə ɡeːən/",
+            "meaning": "he/she/it would go",
+            "example": "Er würde gehen."
+          },
+          {
+            "form": "wir würden gehen",
+            "ipa": "/ˈvʏʁdən ɡeːən/",
+            "meaning": "we would go",
+            "example": "Wir würden gehen, wenn es nötig wäre."
+          },
+          {
+            "form": "ihr würdet gehen",
+            "ipa": "/ˈvʏʁdət ɡeːən/",
+            "meaning": "you (pl.) would go",
+            "example": "Ihr würdet gehen, stimmt's?"
+          },
+          {
+            "form": "sie/Sie würden gehen",
+            "ipa": "/ˈvʏʁdən ɡeːən/",
+            "meaning": "they/you (formal) would go",
+            "example": "Sie würden gehen, wenn es regnet."
+          }
+        ]
+      }
+    },
+    {
+      "word": "Liebe",
+      "type": "noun/verb",
+      "forms": [
+        {
+          "ipa": "/ˈliːbə/",
+          "meaning": "love (noun)",
+          "example": "Die Liebe ist stark."
+        }
+      ],
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich liebe",
+            "ipa": "/ˈliːbə/",
+            "meaning": "I love",
+            "example": "Ich liebe dich."
+          },
+          {
+            "form": "du liebst",
+            "ipa": "/liːpst/",
+            "meaning": "you love",
+            "example": "Du liebst Musik."
+          },
+          {
+            "form": "er/sie/es liebt",
+            "ipa": "/liːpt/",
+            "meaning": "he/she/it loves",
+            "example": "Er liebt Fußball."
+          },
+          {
+            "form": "wir lieben",
+            "ipa": "/ˈliːbən/",
+            "meaning": "we love",
+            "example": "Wir lieben Reisen."
+          },
+          {
+            "form": "ihr liebt",
+            "ipa": "/liːpt/",
+            "meaning": "you (pl.) love",
+            "example": "Ihr liebt Abenteuer."
+          },
+          {
+            "form": "sie/Sie lieben",
+            "ipa": "/ˈliːbən/",
+            "meaning": "they/you (formal) love",
+            "example": "Sie lieben Bücher."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich liebte",
+            "ipa": "/ˈliːbtə/",
+            "meaning": "I loved",
+            "example": "Ich liebte die Natur."
+          },
+          {
+            "form": "du liebtest",
+            "ipa": "/ˈliːbtəst/",
+            "meaning": "you loved",
+            "example": "Du liebtest die Musik."
+          },
+          {
+            "form": "er/sie/es liebte",
+            "ipa": "/ˈliːbtə/",
+            "meaning": "he/she/it loved",
+            "example": "Er liebte das Meer."
+          },
+          {
+            "form": "wir liebten",
+            "ipa": "/ˈliːbtn̩/",
+            "meaning": "we loved",
+            "example": "Wir liebten das Abenteuer."
+          },
+          {
+            "form": "ihr liebtet",
+            "ipa": "/ˈliːbtət/",
+            "meaning": "you (pl.) loved",
+            "example": "Ihr liebtet die Freiheit."
+          },
+          {
+            "form": "sie/Sie liebten",
+            "ipa": "/ˈliːbtn̩/",
+            "meaning": "they/you (formal) loved",
+            "example": "Sie liebten die Bücher."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich habe geliebt",
+            "ipa": "/ɡəˈliːpt/",
+            "meaning": "I have loved",
+            "example": "Ich habe das Leben geliebt."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde lieben",
+            "ipa": "/ˈvʏʁdə ˈliːbən/",
+            "meaning": "I would love",
+            "example": "Ich würde lieben, wenn ich könnte."
+          }
+        ]
+      }
+    },
+    {
+      "word": "mögen",
+      "type": "verb",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich mag",
+            "ipa": "/maːk/",
+            "meaning": "I like",
+            "example": "Ich mag Schokolade."
+          },
+          {
+            "form": "du magst",
+            "ipa": "/maːkst/",
+            "meaning": "you like",
+            "example": "Du magst Musik."
+          },
+          {
+            "form": "er/sie/es mag",
+            "ipa": "/maːk/",
+            "meaning": "he/she/it likes",
+            "example": "Er mag Kaffee."
+          },
+          {
+            "form": "wir mögen",
+            "ipa": "/ˈmøːɡn̩/",
+            "meaning": "we like",
+            "example": "Wir mögen Reisen."
+          },
+          {
+            "form": "ihr mögt",
+            "ipa": "/møːkt/",
+            "meaning": "you (pl.) like",
+            "example": "Ihr mögt Sport."
+          },
+          {
+            "form": "sie/Sie mögen",
+            "ipa": "/ˈmøːɡn̩/",
+            "meaning": "they/you (formal) like",
+            "example": "Sie mögen Bücher."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich mochte",
+            "ipa": "/ˈmɔxtə/",
+            "meaning": "I liked",
+            "example": "Ich mochte das Konzert."
+          },
+          {
+            "form": "du mochtest",
+            "ipa": "/ˈmɔxtəst/",
+            "meaning": "you liked",
+            "example": "Du mochtest den Film."
+          },
+          {
+            "form": "er/sie/es mochte",
+            "ipa": "/ˈmɔxtə/",
+            "meaning": "he/she/it liked",
+            "example": "Er mochte das Buch."
+          },
+          {
+            "form": "wir mochten",
+            "ipa": "/ˈmɔxtən/",
+            "meaning": "we liked",
+            "example": "Wir mochten das Essen."
+          },
+          {
+            "form": "ihr mochtet",
+            "ipa": "/ˈmɔxtət/",
+            "meaning": "you (pl.) liked",
+            "example": "Ihr mochtet die Musik."
+          },
+          {
+            "form": "sie/Sie mochten",
+            "ipa": "/ˈmɔxtən/",
+            "meaning": "they/you (formal) liked",
+            "example": "Sie mochten die Reise."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich habe gemocht",
+            "ipa": "/ɡəˈmɔxt/",
+            "meaning": "I have liked",
+            "example": "Ich habe das Spiel gemocht."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich möchte",
+            "ipa": "/ˈmœçtə/",
+            "meaning": "I would like",
+            "example": "Ich möchte ein Eis."
+          },
+          {
+            "form": "ich würde mögen",
+            "ipa": "/ˈvʏʁdə ˈmøːɡn̩/",
+            "meaning": "I would like (conditional)",
+            "example": "Ich würde mögen, wenn ich könnte."
+          }
+        ]
+      }
+    },
+    {
+      "word": "brauchen",
+      "type": "verb",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich brauche",
+            "ipa": "/ˈbʁaʊxə/",
+            "meaning": "I need",
+            "example": "Ich brauche Hilfe."
+          },
+          {
+            "form": "du brauchst",
+            "ipa": "/bʁaʊxts/",
+            "meaning": "you need",
+            "example": "Du brauchst Zeit."
+          },
+          {
+            "form": "er/sie/es braucht",
+            "ipa": "/bʁaʊxt/",
+            "meaning": "he/she/it needs",
+            "example": "Er braucht Ruhe."
+          },
+          {
+            "form": "wir brauchen",
+            "ipa": "/ˈbʁaʊxən/",
+            "meaning": "we need",
+            "example": "Wir brauchen Geld."
+          },
+          {
+            "form": "ihr braucht",
+            "ipa": "/bʁaʊxt/",
+            "meaning": "you (pl.) need",
+            "example": "Ihr braucht Bücher."
+          },
+          {
+            "form": "sie/Sie brauchen",
+            "ipa": "/ˈbʁaʊxən/",
+            "meaning": "they/you (formal) need",
+            "example": "Sie brauchen Informationen."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich brauchte",
+            "ipa": "/ˈbʁaʊxtə/",
+            "meaning": "I needed",
+            "example": "Ich brauchte Hilfe gestern."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich habe gebraucht",
+            "ipa": "/ɡəˈbʁaʊxt/",
+            "meaning": "I have needed",
+            "example": "Ich habe das Buch gebraucht."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde brauchen",
+            "ipa": "/ˈvʏʁdə ˈbʁaʊxən/",
+            "meaning": "I would need",
+            "example": "Ich würde Hilfe brauchen."
+          }
+        ]
+      }
+    },
+    {
+      "word": "gehen",
+      "type": "verb",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich gehe",
+            "ipa": "/ˈɡeːə/",
+            "meaning": "I go",
+            "example": "Ich gehe ins Kino."
+          },
+          {
+            "form": "du gehst",
+            "ipa": "/ɡeːst/",
+            "meaning": "you go",
+            "example": "Du gehst nach Hause."
+          },
+          {
+            "form": "er/sie/es geht",
+            "ipa": "/ɡeːt/",
+            "meaning": "he/she/it goes",
+            "example": "Er geht zur Schule."
+          },
+          {
+            "form": "wir gehen",
+            "ipa": "/ˈɡeːən/",
+            "meaning": "we go",
+            "example": "Wir gehen zusammen."
+          },
+          {
+            "form": "ihr geht",
+            "ipa": "/ɡeːt/",
+            "meaning": "you (pl.) go",
+            "example": "Ihr geht einkaufen."
+          },
+          {
+            "form": "sie/Sie gehen",
+            "ipa": "/ˈɡeːən/",
+            "meaning": "they/you (formal) go",
+            "example": "Sie gehen morgen."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich ging",
+            "ipa": "/ɡɪŋ/",
+            "meaning": "I went",
+            "example": "Ich ging gestern ins Kino."
+          },
+          {
+            "form": "du gingst",
+            "ipa": "/ɡɪŋst/",
+            "meaning": "you went",
+            "example": "Du gingst früh nach Hause."
+          },
+          {
+            "form": "er/sie/es ging",
+            "ipa": "/ɡɪŋ/",
+            "meaning": "he/she/it went",
+            "example": "Er ging zur Arbeit."
+          },
+          {
+            "form": "wir gingen",
+            "ipa": "/ˈɡɪŋən/",
+            "meaning": "we went",
+            "example": "Wir gingen zusammen."
+          },
+          {
+            "form": "ihr gingt",
+            "ipa": "/ɡɪŋt/",
+            "meaning": "you (pl.) went",
+            "example": "Ihr gingt ins Theater."
+          },
+          {
+            "form": "sie/Sie gingen",
+            "ipa": "/ˈɡɪŋən/",
+            "meaning": "they/you (formal) went",
+            "example": "Sie gingen nach Hause."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich bin gegangen",
+            "ipa": "/ɡəˈɡaŋən/",
+            "meaning": "I have gone",
+            "example": "Ich bin nach Hause gegangen."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde gehen",
+            "ipa": "/ˈvʏʁdə ˈɡeːən/",
+            "meaning": "I would go",
+            "example": "Ich würde gehen, wenn ich Zeit hätte."
+          }
+        ]
+      }
+    },
+    {
+      "word": "möchte",
+      "type": "verb (subjunctive of mögen)",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich möchte",
+            "ipa": "/ˈmœçtə/",
+            "meaning": "I would like",
+            "example": "Ich möchte ein Eis."
+          },
+          {
+            "form": "du möchtest",
+            "ipa": "/ˈmœçtəst/",
+            "meaning": "you would like",
+            "example": "Du möchtest Kaffee."
+          },
+          {
+            "form": "er/sie/es möchte",
+            "ipa": "/ˈmœçtə/",
+            "meaning": "he/she/it would like",
+            "example": "Er möchte Tee."
+          },
+          {
+            "form": "wir möchten",
+            "ipa": "/ˈmœçtən/",
+            "meaning": "we would like",
+            "example": "Wir möchten reisen."
+          },
+          {
+            "form": "ihr möchtet",
+            "ipa": "/ˈmœçtət/",
+            "meaning": "you (pl.) would like",
+            "example": "Ihr möchtet spielen."
+          },
+          {
+            "form": "sie/Sie möchten",
+            "ipa": "/ˈmœçtən/",
+            "meaning": "they/you (formal) would like",
+            "example": "Sie möchten lesen."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich möchte",
+            "ipa": "/ˈmœçtə/",
+            "meaning": "I would like (past subjunctive)",
+            "example": "Ich möchte gestern dabei gewesen sein."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich habe möchten wollen",
+            "ipa": "/ˈmœçtən ˈvɔlən/",
+            "meaning": "I have wanted to",
+            "example": "Ich habe ins Kino möchten wollen."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde möchten",
+            "ipa": "/ˈvʏʁdə ˈmœçtən/",
+            "meaning": "I would like (conditional)",
+            "example": "Ich würde möchten, wenn es möglich wäre."
+          }
+        ]
+      }
+    },
+    {
+      "word": "sich freuen",
+      "type": "verb (reflexive)",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich freue mich",
+            "ipa": "/ˈfʁɔɪə mɪç/",
+            "meaning": "I am glad / I look forward",
+            "example": "Ich freue mich auf das Konzert."
+          },
+          {
+            "form": "du freust dich",
+            "ipa": "/fʁɔɪst dɪç/",
+            "meaning": "you are glad",
+            "example": "Du freust dich über das Geschenk."
+          },
+          {
+            "form": "er/sie/es freut sich",
+            "ipa": "/fʁɔɪt zɪç/",
+            "meaning": "he/she/it is glad",
+            "example": "Er freut sich über die Nachricht."
+          },
+          {
+            "form": "wir freuen uns",
+            "ipa": "/ˈfʁɔɪən ʊns/",
+            "meaning": "we are glad",
+            "example": "Wir freuen uns auf die Reise."
+          },
+          {
+            "form": "ihr freut euch",
+            "ipa": "/fʁɔɪt ɔɪç/",
+            "meaning": "you (pl.) are glad",
+            "example": "Ihr freut euch über das Ergebnis."
+          },
+          {
+            "form": "sie/Sie freuen sich",
+            "ipa": "/ˈfʁɔɪən zɪç/",
+            "meaning": "they/you (formal) are glad",
+            "example": "Sie freuen sich über den Besuch."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich freute mich",
+            "ipa": "/ˈfʁɔɪtə mɪç/",
+            "meaning": "I was glad",
+            "example": "Ich freute mich über das Geschenk."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich habe mich gefreut",
+            "ipa": "/ɡəˈfʁɔɪt/",
+            "meaning": "I have been glad",
+            "example": "Ich habe mich über die Nachricht gefreut."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde mich freuen",
+            "ipa": "/ˈvʏʁdə mɪç ˈfʁɔɪən/",
+            "meaning": "I would be glad",
+            "example": "Ich würde mich freuen, wenn du kommst."
+          }
+        ]
+      }
+    },
+    {
+      "word": "joggen",
+      "type": "verb",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich jogge",
+            "ipa": "/ˈjɔɡə/",
+            "meaning": "I jog",
+            "example": "Ich jogge jeden Morgen."
+          },
+          {
+            "form": "du joggst",
+            "ipa": "/jɔɡst/",
+            "meaning": "you jog",
+            "example": "Du joggst im Park."
+          },
+          {
+            "form": "er/sie/es joggt",
+            "ipa": "/jɔɡt/",
+            "meaning": "he/she/it jogs",
+            "example": "Er joggt schnell."
+          },
+          {
+            "form": "wir joggen",
+            "ipa": "/ˈjɔɡən/",
+            "meaning": "we jog",
+            "example": "Wir joggen zusammen."
+          },
+          {
+            "form": "ihr joggt",
+            "ipa": "/jɔɡt/",
+            "meaning": "you (pl.) jog",
+            "example": "Ihr joggt am Fluss."
+          },
+          {
+            "form": "sie/Sie joggen",
+            "ipa": "/ˈjɔɡən/",
+            "meaning": "they/you (formal) jog",
+            "example": "Sie joggen regelmäßig."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich joggte",
+            "ipa": "/ˈjɔɡtə/",
+            "meaning": "I jogged",
+            "example": "Ich joggte gestern Abend."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich bin gejoggt",
+            "ipa": "/ɡəˈjɔɡt/",
+            "meaning": "I have jogged",
+            "example": "Ich bin im Park gejoggt."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde joggen",
+            "ipa": "/ˈvʏʁdə ˈjɔɡən/",
+            "meaning": "I would jog",
+            "example": "Ich würde joggen, wenn das Wetter schön wäre."
+          }
+        ]
+      }
+    },
+    {
+      "word": "singen",
+      "type": "verb",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich singe",
+            "ipa": "/ˈzɪŋə/",
+            "meaning": "I sing",
+            "example": "Ich singe ein Lied."
+          },
+          {
+            "form": "du singst",
+            "ipa": "/zɪŋst/",
+            "meaning": "you sing",
+            "example": "Du singst sehr schön."
+          },
+          {
+            "form": "er/sie/es singt",
+            "ipa": "/zɪŋt/",
+            "meaning": "he/she/it sings",
+            "example": "Er singt laut."
+          },
+          {
+            "form": "wir singen",
+            "ipa": "/ˈzɪŋən/",
+            "meaning": "we sing",
+            "example": "Wir singen zusammen."
+          },
+          {
+            "form": "ihr singt",
+            "ipa": "/zɪŋt/",
+            "meaning": "you (pl.) sing",
+            "example": "Ihr singt im Chor."
+          },
+          {
+            "form": "sie/Sie singen",
+            "ipa": "/ˈzɪŋən/",
+            "meaning": "they/you (formal) sing",
+            "example": "Sie singen ein Lied."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich sang",
+            "ipa": "/zaŋ/",
+            "meaning": "I sang",
+            "example": "Ich sang gestern Abend."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich habe gesungen",
+            "ipa": "/ɡəˈzʊŋən/",
+            "meaning": "I have sung",
+            "example": "Ich habe im Chor gesungen."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde singen",
+            "ipa": "/ˈvʏʁdə ˈzɪŋən/",
+            "meaning": "I would sing",
+            "example": "Ich würde singen, wenn ich könnte."
+          }
+        ]
+      }
+    },
+    {
+      "word": "fotografieren",
+      "type": "verb",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich fotografiere",
+            "ipa": "/foːtoɡʁaˈfiːʁə/",
+            "meaning": "I photograph",
+            "example": "Ich fotografiere die Landschaft."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich fotografierte",
+            "ipa": "/foːtoɡʁaˈfiːʁtə/",
+            "meaning": "I photographed",
+            "example": "Ich fotografierte gestern die Stadt."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich habe fotografiert",
+            "ipa": "/foːtoɡʁaˈfiːʁt/",
+            "meaning": "I have photographed",
+            "example": "Ich habe viele Bilder fotografiert."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde fotografieren",
+            "ipa": "/ˈvʏʁdə foːtoɡʁaˈfiːʁən/",
+            "meaning": "I would photograph",
+            "example": "Ich würde fotografieren, wenn ich eine Kamera hätte."
+          }
+        ]
+      }
+    },
+    {
+      "word": "surfen",
+      "type": "verb",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich surfe",
+            "ipa": "/ˈzœʁfə/",
+            "meaning": "I surf",
+            "example": "Ich surfe im Internet."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich surfte",
+            "ipa": "/ˈzœʁftə/",
+            "meaning": "I surfed",
+            "example": "Ich surfte gestern im Netz."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich habe gesurft",
+            "ipa": "/ɡəˈzœʁft/",
+            "meaning": "I have surfed",
+            "example": "Ich habe lange gesurft."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde surfen",
+            "ipa": "/ˈvʏʁdə ˈzœʁfən/",
+            "meaning": "I would surf",
+            "example": "Ich würde surfen, wenn ich Zeit hätte."
+          }
+        ]
+      }
+    },
+    {
+      "word": "frühstücken",
+      "type": "verb",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich frühstücke",
+            "ipa": "/ˈfʁyːʃtʏkə/",
+            "meaning": "I eat breakfast",
+            "example": "Ich frühstücke um acht Uhr."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich frühstückte",
+            "ipa": "/ˈfʁyːʃtʏktə/",
+            "meaning": "I ate breakfast",
+            "example": "Ich frühstückte gestern spät."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich habe gefrühstückt",
+            "ipa": "/ɡəˈfʁyːʃtʏkt/",
+            "meaning": "I have eaten breakfast",
+            "example": "Ich habe schon gefrühstückt."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde frühstücken",
+            "ipa": "/ˈvʏʁdə ˈfʁyːʃtʏkən/",
+            "meaning": "I would eat breakfast",
+            "example": "Ich würde frühstücken, wenn ich Zeit hätte."
+          }
+        ]
+      }
+    },
+    {
+      "word": "lernen",
+      "type": "verb",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich lerne",
+            "ipa": "/ˈlɛʁnə/",
+            "meaning": "I learn",
+            "example": "Ich lerne Deutsch."
+          },
+          {
+            "form": "du lernst",
+            "ipa": "/lɛʁnst/",
+            "meaning": "you learn",
+            "example": "Du lernst schnell."
+          },
+          {
+            "form": "er/sie/es lernt",
+            "ipa": "/lɛʁnt/",
+            "meaning": "he/she/it learns",
+            "example": "Er lernt Englisch."
+          },
+          {
+            "form": "wir lernen",
+            "ipa": "/ˈlɛʁnən/",
+            "meaning": "we learn",
+            "example": "Wir lernen zusammen."
+          },
+          {
+            "form": "ihr lernt",
+            "ipa": "/lɛʁnt/",
+            "meaning": "you (pl.) learn",
+            "example": "Ihr lernt Mathematik."
+          },
+          {
+            "form": "sie/Sie lernen",
+            "ipa": "/ˈlɛʁnən/",
+            "meaning": "they/you (formal) learn",
+            "example": "Sie lernen Französisch."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich lernte",
+            "ipa": "/ˈlɛʁntə/",
+            "meaning": "I learned",
+            "example": "Ich lernte gestern neue Wörter."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich habe gelernt",
+            "ipa": "/ɡəˈlɛʁnt/",
+            "meaning": "I have learned",
+            "example": "Ich habe viel gelernt."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde lernen",
+            "ipa": "/ˈvʏʁdə ˈlɛʁnən/",
+            "meaning": "I would learn",
+            "example": "Ich würde lernen, wenn ich Zeit hätte."
+          }
+        ]
+      }
+    },
+    {
+      "word": "machen",
+      "type": "verb",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich mache",
+            "ipa": "/ˈmaxə/",
+            "meaning": "I do/make",
+            "example": "Ich mache meine Hausaufgaben."
+          },
+          {
+            "form": "du machst",
+            "ipa": "/maxts/",
+            "meaning": "you do/make",
+            "example": "Du machst Sport."
+          },
+          {
+            "form": "er/sie/es macht",
+            "ipa": "/maxt/",
+            "meaning": "he/she/it does/makes",
+            "example": "Er macht das Fenster auf."
+          },
+          {
+            "form": "wir machen",
+            "ipa": "/ˈmaxən/",
+            "meaning": "we do/make",
+            "example": "Wir machen einen Ausflug."
+          },
+          {
+            "form": "ihr macht",
+            "ipa": "/maxt/",
+            "meaning": "you (pl.) do/make",
+            "example": "Ihr macht Musik."
+          },
+          {
+            "form": "sie/Sie machen",
+            "ipa": "/ˈmaxən/",
+            "meaning": "they/you (formal) do/make",
+            "example": "Sie machen Urlaub."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich machte",
+            "ipa": "/ˈmaxtə/",
+            "meaning": "I did/made",
+            "example": "Ich machte gestern Sport."
+          },
+          {
+            "form": "du machtest",
+            "ipa": "/ˈmaxtəst/",
+            "meaning": "you did/made",
+            "example": "Du machtest einen Fehler."
+          },
+          {
+            "form": "er/sie/es machte",
+            "ipa": "/ˈmaxtə/",
+            "meaning": "he/she/it did/made",
+            "example": "Er machte das Licht an."
+          },
+          {
+            "form": "wir machten",
+            "ipa": "/ˈmaxtən/",
+            "meaning": "we did/made",
+            "example": "Wir machten eine Pause."
+          },
+          {
+            "form": "ihr machtet",
+            "ipa": "/ˈmaxtət/",
+            "meaning": "you (pl.) did/made",
+            "example": "Ihr machtet die Hausaufgaben."
+          },
+          {
+            "form": "sie/Sie machten",
+            "ipa": "/ˈmaxtən/",
+            "meaning": "they/you (formal) did/made",
+            "example": "Sie machten einen Ausflug."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich habe gemacht",
+            "ipa": "/ɡəˈmaxt/",
+            "meaning": "I have done/made",
+            "example": "Ich habe das Essen gemacht."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde machen",
+            "ipa": "/ˈvʏʁdə ˈmaxən/",
+            "meaning": "I would do/make",
+            "example": "Ich würde Sport machen, wenn ich Zeit hätte."
+          }
+        ]
+      }
+    },
+    {
+      "word": "suchen",
+      "type": "verb",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich suche",
+            "ipa": "/ˈzuːxə/",
+            "meaning": "I search/look for",
+            "example": "Ich suche meine Schlüssel."
+          },
+          {
+            "form": "du suchst",
+            "ipa": "/zuːxst/",
+            "meaning": "you search/look for",
+            "example": "Du suchst ein Buch."
+          },
+          {
+            "form": "er/sie/es sucht",
+            "ipa": "/zuːxt/",
+            "meaning": "he/she/it searches/looks for",
+            "example": "Er sucht Arbeit."
+          },
+          {
+            "form": "wir suchen",
+            "ipa": "/ˈzuːxən/",
+            "meaning": "we search/look for",
+            "example": "Wir suchen eine Wohnung."
+          },
+          {
+            "form": "ihr sucht",
+            "ipa": "/zuːxt/",
+            "meaning": "you (pl.) search/look for",
+            "example": "Ihr sucht Informationen."
+          },
+          {
+            "form": "sie/Sie suchen",
+            "ipa": "/ˈzuːxən/",
+            "meaning": "they/you (formal) search/look for",
+            "example": "Sie suchen Hilfe."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich suchte",
+            "ipa": "/ˈzuːxtə/",
+            "meaning": "I searched/looked for",
+            "example": "Ich suchte gestern lange nach dem Hotel."
+          },
+          {
+            "form": "du suchtest",
+            "ipa": "/ˈzuːxtəst/",
+            "meaning": "you searched/looked for",
+            "example": "Du suchtest deine Tasche."
+          },
+          {
+            "form": "er/sie/es suchte",
+            "ipa": "/ˈzuːxtə/",
+            "meaning": "he/she/it searched/looked for",
+            "example": "Er suchte seine Freunde."
+          },
+          {
+            "form": "wir suchten",
+            "ipa": "/ˈzuːxtən/",
+            "meaning": "we searched/looked for",
+            "example": "Wir suchten eine Lösung."
+          },
+          {
+            "form": "ihr suchtet",
+            "ipa": "/ˈzuːxtət/",
+            "meaning": "you (pl.) searched/looked for",
+            "example": "Ihr suchtet die Adresse."
+          },
+          {
+            "form": "sie/Sie suchten",
+            "ipa": "/ˈzuːxtən/",
+            "meaning": "they/you (formal) searched/looked for",
+            "example": "Sie suchten nach dem Weg."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich habe gesucht",
+            "ipa": "/ɡəˈzuːxt/",
+            "meaning": "I have searched/looked for",
+            "example": "Ich habe lange nach dem Schlüssel gesucht."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde suchen",
+            "ipa": "/ˈvʏʁdə ˈzuːxən/",
+            "meaning": "I would search/look for",
+            "example": "Ich würde suchen, wenn ich Zeit hätte."
+          }
+        ]
+      }
+    },
+    {
+      "word": "passen",
+      "type": "verb",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich passe",
+            "ipa": "/ˈpasə/",
+            "meaning": "I fit/suit",
+            "example": "Ich passe ins Team."
+          },
+          {
+            "form": "du passt",
+            "ipa": "/past/",
+            "meaning": "you fit/suit",
+            "example": "Du passt gut zu uns."
+          },
+          {
+            "form": "er/sie/es passt",
+            "ipa": "/past/",
+            "meaning": "he/she/it fits/suits",
+            "example": "Der Pullover passt mir."
+          },
+          {
+            "form": "wir passen",
+            "ipa": "/ˈpasən/",
+            "meaning": "we fit/suit",
+            "example": "Wir passen zusammen."
+          },
+          {
+            "form": "ihr passt",
+            "ipa": "/past/",
+            "meaning": "you (pl.) fit/suit",
+            "example": "Ihr passt perfekt ins Bild."
+          },
+          {
+            "form": "sie/Sie passen",
+            "ipa": "/ˈpasən/",
+            "meaning": "they/you (formal) fit/suit",
+            "example": "Die Schuhe passen nicht."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich passte",
+            "ipa": "/ˈpastə/",
+            "meaning": "I fit/suited",
+            "example": "Der Mantel passte mir gestern nicht."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich habe gepasst",
+            "ipa": "/ɡəˈpast/",
+            "meaning": "I have fit/suited",
+            "example": "Der Pullover hat mir gepasst."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde passen",
+            "ipa": "/ˈvʏʁdə ˈpasən/",
+            "meaning": "I would fit/suit",
+            "example": "Ich würde passen, wenn es größer wäre."
+          }
+        ]
+      }
+    },
+    {
+      "word": "kosten",
+      "type": "verb",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich koste",
+            "ipa": "/ˈkɔstə/",
+            "meaning": "I cost",
+            "example": "Ich koste viel Mühe."
+          },
+          {
+            "form": "du kostest",
+            "ipa": "/ˈkɔstɛst/",
+            "meaning": "you cost",
+            "example": "Du kostest mich Zeit."
+          },
+          {
+            "form": "er/sie/es kostet",
+            "ipa": "/ˈkɔstət/",
+            "meaning": "he/she/it costs",
+            "example": "Das Buch kostet zehn Euro."
+          },
+          {
+            "form": "wir kosten",
+            "ipa": "/ˈkɔstən/",
+            "meaning": "we cost",
+            "example": "Wir kosten das Unternehmen Geld."
+          },
+          {
+            "form": "ihr kostet",
+            "ipa": "/ˈkɔstət/",
+            "meaning": "you (pl.) cost",
+            "example": "Ihr kostet viel Energie."
+          },
+          {
+            "form": "sie/Sie kosten",
+            "ipa": "/ˈkɔstən/",
+            "meaning": "they/you (formal) cost",
+            "example": "Die Schuhe kosten zwanzig Euro."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich kostete",
+            "ipa": "/ˈkɔstətə/",
+            "meaning": "I costed",
+            "example": "Ich kostete damals weniger."
+          },
+          {
+            "form": "du kostetest",
+            "ipa": "/ˈkɔstətɛst/",
+            "meaning": "you costed",
+            "example": "Du kostetest viel Geld."
+          },
+          {
+            "form": "er/sie/es kostete",
+            "ipa": "/ˈkɔstətə/",
+            "meaning": "he/she/it costed",
+            "example": "Das Ticket kostete fünf Euro."
+          },
+          {
+            "form": "wir kosteten",
+            "ipa": "/ˈkɔstətən/",
+            "meaning": "we costed",
+            "example": "Wir kosteten die Firma viel."
+          },
+          {
+            "form": "ihr kostetet",
+            "ipa": "/ˈkɔstətət/",
+            "meaning": "you (pl.) costed",
+            "example": "Ihr kostetet die Familie Nerven."
+          },
+          {
+            "form": "sie/Sie kosteten",
+            "ipa": "/ˈkɔstətən/",
+            "meaning": "they/you (formal) costed",
+            "example": "Die Reisen kosteten viel Geld."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich habe gekostet",
+            "ipa": "/ɡəˈkɔstət/",
+            "meaning": "I have costed",
+            "example": "Ich habe das Unternehmen viel gekostet."
+          },
+          {
+            "form": "es hat gekostet",
+            "ipa": "/ɡəˈkɔstət/",
+            "meaning": "it has costed",
+            "example": "Es hat zehn Euro gekostet."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde kosten",
+            "ipa": "/ˈvʏʁdə ˈkɔstən/",
+            "meaning": "I would cost",
+            "example": "Ich würde weniger kosten, wenn ich kleiner wäre."
+          },
+          {
+            "form": "du würdest kosten",
+            "ipa": "/ˈvʏʁdɛst ˈkɔstən/",
+            "meaning": "you would cost",
+            "example": "Du würdest mehr kosten mit Extras."
+          },
+          {
+            "form": "er/sie/es würde kosten",
+            "ipa": "/ˈvʏʁdə ˈkɔstən/",
+            "meaning": "he/she/it would cost",
+            "example": "Das Auto würde mehr kosten."
+          },
+          {
+            "form": "wir würden kosten",
+            "ipa": "/ˈvʏʁdən ˈkɔstən/",
+            "meaning": "we would cost",
+            "example": "Wir würden weniger kosten im Angebot."
+          },
+          {
+            "form": "ihr würdet kosten",
+            "ipa": "/ˈvʏʁdət ˈkɔstən/",
+            "meaning": "you (pl.) would cost",
+            "example": "Ihr würdet viel kosten im Unterhalt."
+          },
+          {
+            "form": "sie/Sie würden kosten",
+            "ipa": "/ˈvʏʁdən ˈkɔstən/",
+            "meaning": "they/you (formal) would cost",
+            "example": "Die Schuhe würden mehr kosten im Winter."
+          }
+        ]
+      }
+    },
+    {
+      "word": "müssen",
+      "type": "modal verb",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich muss",
+            "ipa": "/mʊs/",
+            "meaning": "I must / I have to",
+            "example": "Ich muss heute arbeiten."
+          },
+          {
+            "form": "du musst",
+            "ipa": "/mʊst/",
+            "meaning": "you must / you have to",
+            "example": "Du musst lernen."
+          },
+          {
+            "form": "er/sie/es muss",
+            "ipa": "/mʊs/",
+            "meaning": "he/she/it must / has to",
+            "example": "Er muss früh schlafen."
+          },
+          {
+            "form": "wir müssen",
+            "ipa": "/ˈmʏsn̩/",
+            "meaning": "we must / we have to",
+            "example": "Wir müssen pünktlich sein."
+          },
+          {
+            "form": "ihr müsst",
+            "ipa": "/mʏst/",
+            "meaning": "you (pl.) must / have to",
+            "example": "Ihr müsst Hausaufgaben machen."
+          },
+          {
+            "form": "sie/Sie müssen",
+            "ipa": "/ˈmʏsn̩/",
+            "meaning": "they/you (formal) must / have to",
+            "example": "Sie müssen warten."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich musste",
+            "ipa": "/ˈmʊstə/",
+            "meaning": "I had to",
+            "example": "Ich musste gestern arbeiten."
+          },
+          {
+            "form": "du musstest",
+            "ipa": "/ˈmʊstɛst/",
+            "meaning": "you had to",
+            "example": "Du musstest lange warten."
+          },
+          {
+            "form": "er/sie/es musste",
+            "ipa": "/ˈmʊstə/",
+            "meaning": "he/she/it had to",
+            "example": "Er musste früh ins Bett."
+          },
+          {
+            "form": "wir mussten",
+            "ipa": "/ˈmʊstən/",
+            "meaning": "we had to",
+            "example": "Wir mussten viel lernen."
+          },
+          {
+            "form": "ihr musstet",
+            "ipa": "/ˈmʊstət/",
+            "meaning": "you (pl.) had to",
+            "example": "Ihr musstet helfen."
+          },
+          {
+            "form": "sie/Sie mussten",
+            "ipa": "/ˈmʊstən/",
+            "meaning": "they/you (formal) had to",
+            "example": "Sie mussten bezahlen."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich habe müssen",
+            "ipa": "/ˈmʏsn̩/",
+            "meaning": "I have had to",
+            "example": "Ich habe arbeiten müssen."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich müsste",
+            "ipa": "/ˈmʏstə/",
+            "meaning": "I would have to",
+            "example": "Ich müsste mehr lernen."
+          },
+          {
+            "form": "du müsstest",
+            "ipa": "/ˈmʏstɛst/",
+            "meaning": "you would have to",
+            "example": "Du müsstest früher kommen."
+          },
+          {
+            "form": "er/sie/es müsste",
+            "ipa": "/ˈmʏstə/",
+            "meaning": "he/she/it would have to",
+            "example": "Er müsste mehr üben."
+          },
+          {
+            "form": "wir müssten",
+            "ipa": "/ˈmʏstən/",
+            "meaning": "we would have to",
+            "example": "Wir müssten sparen."
+          },
+          {
+            "form": "ihr müsstet",
+            "ipa": "/ˈmʏstət/",
+            "meaning": "you (pl.) would have to",
+            "example": "Ihr müsstet helfen."
+          },
+          {
+            "form": "sie/Sie müssten",
+            "ipa": "/ˈmʏstən/",
+            "meaning": "they/you (formal) would have to",
+            "example": "Sie müssten warten."
+          }
+        ]
+      }
+    },
+    {
+      "word": "zahlen",
+      "type": "verb",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich zahle",
+            "ipa": "/ˈtsaːlə/",
+            "meaning": "I pay",
+            "example": "Ich zahle mit Kreditkarte."
+          },
+          {
+            "form": "du zahlst",
+            "ipa": "/tsaːlst/",
+            "meaning": "you pay",
+            "example": "Du zahlst die Rechnung."
+          },
+          {
+            "form": "er/sie/es zahlt",
+            "ipa": "/tsaːlt/",
+            "meaning": "he/she/it pays",
+            "example": "Er zahlt bar."
+          },
+          {
+            "form": "wir zahlen",
+            "ipa": "/ˈtsaːlən/",
+            "meaning": "we pay",
+            "example": "Wir zahlen zusammen."
+          },
+          {
+            "form": "ihr zahlt",
+            "ipa": "/tsaːlt/",
+            "meaning": "you (pl.) pay",
+            "example": "Ihr zahlt die Tickets."
+          },
+          {
+            "form": "sie/Sie zahlen",
+            "ipa": "/ˈtsaːlən/",
+            "meaning": "they/you (formal) pay",
+            "example": "Sie zahlen die Miete."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich zahlte",
+            "ipa": "/ˈtsaːltə/",
+            "meaning": "I paid",
+            "example": "Ich zahlte gestern die Rechnung."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich habe gezahlt",
+            "ipa": "/ɡəˈtsaːlt/",
+            "meaning": "I have paid",
+            "example": "Ich habe schon gezahlt."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde zahlen",
+            "ipa": "/ˈvʏʁdə ˈtsaːlən/",
+            "meaning": "I would pay",
+            "example": "Ich würde zahlen, wenn ich Geld hätte."
+          }
+        ]
+      }
+    },
+    {
+      "word": "stornieren",
+      "type": "verb",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich storniere",
+            "ipa": "/ʃtɔʁˈniːʁə/",
+            "meaning": "I cancel",
+            "example": "Ich storniere die Bestellung."
+          },
+          {
+            "form": "du stornierst",
+            "ipa": "/ʃtɔʁˈniːʁst/",
+            "meaning": "you cancel",
+            "example": "Du stornierst das Ticket."
+          },
+          {
+            "form": "er/sie/es storniert",
+            "ipa": "/ʃtɔʁˈniːʁt/",
+            "meaning": "he/she/it cancels",
+            "example": "Er storniert die Reise."
+          },
+          {
+            "form": "wir stornieren",
+            "ipa": "/ʃtɔʁˈniːʁən/",
+            "meaning": "we cancel",
+            "example": "Wir stornieren die Reservierung."
+          },
+          {
+            "form": "ihr storniert",
+            "ipa": "/ʃtɔʁˈniːʁt/",
+            "meaning": "you (pl.) cancel",
+            "example": "Ihr storniert die Tickets."
+          },
+          {
+            "form": "sie/Sie stornieren",
+            "ipa": "/ʃtɔʁˈniːʁən/",
+            "meaning": "they/you (formal) cancel",
+            "example": "Sie stornieren die Bestellung."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich stornierte",
+            "ipa": "/ʃtɔʁˈniːʁtə/",
+            "meaning": "I canceled",
+            "example": "Ich stornierte gestern die Reise."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich habe storniert",
+            "ipa": "/ʃtɔʁˈniːʁt/",
+            "meaning": "I have canceled",
+            "example": "Ich habe die Bestellung storniert."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde stornieren",
+            "ipa": "/ˈvʏʁdə ʃtɔʁˈniːʁən/",
+            "meaning": "I would cancel",
+            "example": "Ich würde stornieren, wenn ich krank wäre."
+          }
+        ]
+      }
+    },
+    {
+      "word": "können",
+      "type": "modal verb",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich kann",
+            "ipa": "/kan/",
+            "meaning": "I can",
+            "example": "Ich kann Deutsch sprechen."
+          },
+          {
+            "form": "du kannst",
+            "ipa": "/kanst/",
+            "meaning": "you can",
+            "example": "Du kannst gut schwimmen."
+          },
+          {
+            "form": "er/sie/es kann",
+            "ipa": "/kan/",
+            "meaning": "he/she/it can",
+            "example": "Er kann Klavier spielen."
+          },
+          {
+            "form": "wir können",
+            "ipa": "/ˈkœnən/",
+            "meaning": "we can",
+            "example": "Wir können helfen."
+          },
+          {
+            "form": "ihr könnt",
+            "ipa": "/kœnt/",
+            "meaning": "you (pl.) can",
+            "example": "Ihr könnt das machen."
+          },
+          {
+            "form": "sie/Sie können",
+            "ipa": "/ˈkœnən/",
+            "meaning": "they/you (formal) can",
+            "example": "Sie können kommen."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich konnte",
+            "ipa": "/ˈkɔntə/",
+            "meaning": "I could",
+            "example": "Ich konnte gestern nicht kommen."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich habe gekonnt",
+            "ipa": "/ɡəˈkɔnt/",
+            "meaning": "I have been able to",
+            "example": "Ich habe nicht schwimmen gekonnt."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich könnte",
+            "ipa": "/ˈkœntə/",
+            "meaning": "I could (would be able to)",
+            "example": "Ich könnte helfen, wenn ich Zeit hätte."
+          }
+        ]
+      }
+    },
+    {
+      "word": "fallen",
+      "type": "verb",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich falle",
+            "ipa": "/ˈfalə/",
+            "meaning": "I fall",
+            "example": "Ich falle vom Stuhl."
+          },
+          {
+            "form": "du fällst",
+            "ipa": "/fɛlst/",
+            "meaning": "you fall",
+            "example": "Du fällst hin."
+          },
+          {
+            "form": "er/sie/es fällt",
+            "ipa": "/fɛlt/",
+            "meaning": "he/she/it falls",
+            "example": "Das Glas fällt herunter."
+          },
+          {
+            "form": "wir fallen",
+            "ipa": "/ˈfalən/",
+            "meaning": "we fall",
+            "example": "Wir fallen ins Wasser."
+          },
+          {
+            "form": "ihr fallt",
+            "ipa": "/falt/",
+            "meaning": "you (pl.) fall",
+            "example": "Ihr fallt schnell."
+          },
+          {
+            "form": "sie/Sie fallen",
+            "ipa": "/ˈfalən/",
+            "meaning": "they/you (formal) fall",
+            "example": "Sie fallen auf den Boden."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich fiel",
+            "ipa": "/fiːl/",
+            "meaning": "I fell",
+            "example": "Ich fiel gestern hin."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich bin gefallen",
+            "ipa": "/ɡəˈfalən/",
+            "meaning": "I have fallen",
+            "example": "Ich bin vom Fahrrad gefallen."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde fallen",
+            "ipa": "/ˈvʏʁdə ˈfalən/",
+            "meaning": "I would fall",
+            "example": "Ich würde fallen, wenn ich stolpere."
+          }
+        ]
+      }
+    },
+    {
+      "word": "trinken",
+      "type": "verb",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich trinke",
+            "ipa": "/ˈtʁɪŋkə/",
+            "meaning": "I drink",
+            "example": "Ich trinke Wasser."
+          },
+          {
+            "form": "du trinkst",
+            "ipa": "/tʁɪŋkst/",
+            "meaning": "you drink",
+            "example": "Du trinkst Kaffee."
+          },
+          {
+            "form": "er/sie/es trinkt",
+            "ipa": "/tʁɪŋkt/",
+            "meaning": "he/she/it drinks",
+            "example": "Er trinkt Tee."
+          },
+          {
+            "form": "wir trinken",
+            "ipa": "/ˈtʁɪŋkən/",
+            "meaning": "we drink",
+            "example": "Wir trinken Saft."
+          },
+          {
+            "form": "ihr trinkt",
+            "ipa": "/tʁɪŋkt/",
+            "meaning": "you (pl.) drink",
+            "example": "Ihr trinkt Bier."
+          },
+          {
+            "form": "sie/Sie trinken",
+            "ipa": "/ˈtʁɪŋkən/",
+            "meaning": "they/you (formal) drink",
+            "example": "Sie trinken Wein."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich trank",
+            "ipa": "/tʁaŋk/",
+            "meaning": "I drank",
+            "example": "Ich trank gestern Kaffee."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich habe getrunken",
+            "ipa": "/ɡəˈtʁʊŋkən/",
+            "meaning": "I have drunk",
+            "example": "Ich habe Wasser getrunken."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde trinken",
+            "ipa": "/ˈvʏʁdə ˈtʁɪŋkən/",
+            "meaning": "I would drink",
+            "example": "Ich würde Wein trinken, wenn ich Zeit hätte."
+          }
+        ]
+      }
+    },
+    {
+      "word": "bestellen",
+      "type": "verb",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich bestelle",
+            "ipa": "/bəˈʃtɛlə/",
+            "meaning": "I order",
+            "example": "Ich bestelle eine Suppe."
+          },
+          {
+            "form": "du bestellst",
+            "ipa": "/bəˈʃtɛlst/",
+            "meaning": "you order",
+            "example": "Du bestellst ein Glas Wasser."
+          },
+          {
+            "form": "er/sie/es bestellt",
+            "ipa": "/bəˈʃtɛlt/",
+            "meaning": "he/she/it orders",
+            "example": "Er bestellt Fleisch."
+          },
+          {
+            "form": "wir bestellen",
+            "ipa": "/bəˈʃtɛlən/",
+            "meaning": "we order",
+            "example": "Wir bestellen Getränke."
+          },
+          {
+            "form": "ihr bestellt",
+            "ipa": "/bəˈʃtɛlt/",
+            "meaning": "you (pl.) order",
+            "example": "Ihr bestellt Pizza."
+          },
+          {
+            "form": "sie/Sie bestellen",
+            "ipa": "/bəˈʃtɛlən/",
+            "meaning": "they/you (formal) order",
+            "example": "Sie bestellen Kaffee."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich bestellte",
+            "ipa": "/bəˈʃtɛltə/",
+            "meaning": "I ordered",
+            "example": "Ich bestellte gestern ein Menü."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich habe bestellt",
+            "ipa": "/bəˈʃtɛlt/",
+            "meaning": "I have ordered",
+            "example": "Ich habe schon bestellt."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde bestellen",
+            "ipa": "/ˈvʏʁdə bəˈʃtɛlən/",
+            "meaning": "I would order",
+            "example": "Ich würde bestellen, wenn ich Hunger hätte."
+          }
+        ]
+      }
+    },
+    {
+      "word": "laufen",
+      "type": "verb",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich laufe",
+            "ipa": "/ˈlaʊ̯fə/",
+            "meaning": "I run / walk",
+            "example": "Ich laufe jeden Morgen im Park."
+          },
+          {
+            "form": "du läufst",
+            "ipa": "/lɔɪ̯fst/",
+            "meaning": "you run / walk",
+            "example": "Du läufst schnell."
+          },
+          {
+            "form": "er/sie/es läuft",
+            "ipa": "/lɔɪ̯ft/",
+            "meaning": "he/she/it runs / walks",
+            "example": "Er läuft zur Schule."
+          },
+          {
+            "form": "wir laufen",
+            "ipa": "/ˈlaʊ̯fən/",
+            "meaning": "we run / walk",
+            "example": "Wir laufen zusammen."
+          },
+          {
+            "form": "ihr lauft",
+            "ipa": "/laʊ̯ft/",
+            "meaning": "you (pl.) run / walk",
+            "example": "Ihr lauft langsam."
+          },
+          {
+            "form": "sie/Sie laufen",
+            "ipa": "/ˈlaʊ̯fən/",
+            "meaning": "they/you (formal) run / walk",
+            "example": "Sie laufen jeden Tag."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich lief",
+            "ipa": "/liːf/",
+            "meaning": "I ran / walked",
+            "example": "Ich lief gestern nach Hause."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich bin gelaufen",
+            "ipa": "/ɡəˈlaʊ̯fən/",
+            "meaning": "I have run / walked",
+            "example": "Ich bin schnell gelaufen."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde laufen",
+            "ipa": "/ˈvʏʁdə ˈlaʊ̯fən/",
+            "meaning": "I would run / walk",
+            "example": "Ich würde laufen, wenn das Wetter schön wäre."
+          }
+        ]
+      }
+    },
+    {
+      "word": "lachen",
+      "type": "verb",
+      "tenses": {
+        "praesens": [
+          {
+            "form": "ich lache",
+            "ipa": "/ˈlaxə/",
+            "meaning": "I laugh",
+            "example": "Ich lache über den Witz."
+          },
+          {
+            "form": "du lachst",
+            "ipa": "/laxt/",
+            "meaning": "you laugh",
+            "example": "Du lachst laut."
+          },
+          {
+            "form": "er/sie/es lacht",
+            "ipa": "/laxt/",
+            "meaning": "he/she/it laughs",
+            "example": "Er lacht fröhlich."
+          },
+          {
+            "form": "wir lachen",
+            "ipa": "/ˈlaxən/",
+            "meaning": "we laugh",
+            "example": "Wir lachen zusammen."
+          },
+          {
+            "form": "ihr lacht",
+            "ipa": "/laxt/",
+            "meaning": "you (pl.) laugh",
+            "example": "Ihr lacht über den Film."
+          },
+          {
+            "form": "sie/Sie lachen",
+            "ipa": "/ˈlaxən/",
+            "meaning": "they/you (formal) laugh",
+            "example": "Sie lachen viel."
+          }
+        ],
+        "praeteritum": [
+          {
+            "form": "ich lachte",
+            "ipa": "/ˈlaxtə/",
+            "meaning": "I laughed",
+            "example": "Ich lachte gestern laut."
+          }
+        ],
+        "perfekt": [
+          {
+            "form": "ich habe gelacht",
+            "ipa": "/ɡəˈlaxt/",
+            "meaning": "I have laughed",
+            "example": "Ich habe über den Witz gelacht."
+          }
+        ],
+        "konjunktiv_ii": [
+          {
+            "form": "ich würde lachen",
+            "ipa": "/ˈvʏʁdə ˈlaxən/",
+            "meaning": "I would laugh",
+            "example": "Ich würde lachen, wenn ich den Film sehe."
+          }
+        ]
+      }
+    }
+  ]
+}

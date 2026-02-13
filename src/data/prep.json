@@ -1,0 +1,300 @@
+{
+  "prepositions": [
+    {
+      "word": "in",
+      "forms": [
+        {
+          "ipa": "/ɪn/",
+          "meaning": "in",
+          "example": "Ich bin in Berlin."
+        }
+      ]
+    },
+    {
+      "word": "auf",
+      "forms": [
+        {
+          "ipa": "/aʊf/",
+          "meaning": "on, onto",
+          "example": "Das Buch liegt auf dem Tisch."
+        }
+      ]
+    },
+    {
+      "word": "unter",
+      "forms": [
+        {
+          "ipa": "/ˈʊntɐ/",
+          "meaning": "under, below",
+          "example": "Die Katze sitzt unter dem Stuhl."
+        }
+      ]
+    },
+    {
+      "word": "über",
+      "forms": [
+        {
+          "ipa": "/ˈyːbɐ/",
+          "meaning": "over, above, about",
+          "example": "Das Bild hängt über dem Sofa."
+        }
+      ]
+    },
+    {
+      "word": "vor",
+      "forms": [
+        {
+          "ipa": "/foːɐ̯/",
+          "meaning": "before, in front of",
+          "example": "Der Park liegt vor dem Museum."
+        }
+      ]
+    },
+    {
+      "word": "hinter",
+      "forms": [
+        {
+          "ipa": "/ˈhɪntɐ/",
+          "meaning": "behind",
+          "example": "Das Auto steht hinter dem Haus."
+        }
+      ]
+    },
+    {
+      "word": "neben",
+      "forms": [
+        {
+          "ipa": "/ˈneːbən/",
+          "meaning": "next to, beside",
+          "example": "Die Apotheke ist neben dem Supermarkt."
+        }
+      ]
+    },
+    {
+      "word": "zwischen",
+      "forms": [
+        {
+          "ipa": "/ˈtsvɪʃən/",
+          "meaning": "between",
+          "example": "Das Kino liegt zwischen der Bank und der Post."
+        }
+      ]
+    },
+    {
+      "word": "an",
+      "forms": [
+        {
+          "ipa": "/an/",
+          "meaning": "at, on (vertical surface)",
+          "example": "Das Bild hängt an der Wand."
+        }
+      ]
+    },
+    {
+      "word": "bei",
+      "forms": [
+        {
+          "ipa": "/baɪ/",
+          "meaning": "at, near, with",
+          "example": "Ich bin bei meinen Freunden."
+        }
+      ]
+    },
+    {
+      "word": "mit",
+      "forms": [
+        {
+          "ipa": "/mɪt/",
+          "meaning": "with",
+          "example": "Ich gehe mit meiner Schwester."
+        }
+      ]
+    },
+    {
+      "word": "ohne",
+      "forms": [
+        {
+          "ipa": "/ˈoːnə/",
+          "meaning": "without",
+          "example": "Er trinkt Kaffee ohne Zucker."
+        }
+      ]
+    },
+    {
+      "word": "für",
+      "forms": [
+        {
+          "ipa": "/fyːɐ̯/",
+          "meaning": "for",
+          "example": "Das Geschenk ist für dich."
+        }
+      ]
+    },
+    {
+      "word": "gegen",
+      "forms": [
+        {
+          "ipa": "/ˈɡeːɡn̩/",
+          "meaning": "against",
+          "example": "Das Team spielt gegen Bayern."
+        }
+      ]
+    },
+    {
+      "word": "um",
+      "forms": [
+        {
+          "ipa": "/ʊm/",
+          "meaning": "around, at (time)",
+          "example": "Wir treffen uns um acht Uhr."
+        }
+      ]
+    },
+    {
+      "word": "aus",
+      "forms": [
+        {
+          "ipa": "/aʊs/",
+          "meaning": "out of, from",
+          "example": "Ich komme aus Deutschland."
+        }
+      ]
+    },
+    {
+      "word": "nach",
+      "forms": [
+        {
+          "ipa": "/naːx/",
+          "meaning": "after, to (direction)",
+          "example": "Wir fahren nach Berlin."
+        }
+      ]
+    },
+    {
+      "word": "seit",
+      "forms": [
+        {
+          "ipa": "/zaɪt/",
+          "meaning": "since, for (time)",
+          "example": "Ich wohne hier seit drei Jahren."
+        }
+      ]
+    },
+    {
+      "word": "von",
+      "forms": [
+        {
+          "ipa": "/fɔn/",
+          "meaning": "from, of",
+          "example": "Das Geschenk ist von meiner Mutter."
+        }
+      ]
+    },
+    {
+      "word": "zu",
+      "forms": [
+        {
+          "ipa": "/tsuː/",
+          "meaning": "to",
+          "example": "Ich gehe zu meinem Freund."
+        }
+      ]
+    },
+    {
+      "word": "am",
+      "type": "preposition",
+      "forms": [
+        {
+          "form": "am",
+          "ipa": "/am/",
+          "meaning": "on the/at the (an + dem)",
+          "example": "Am Samstag gehe ich einkaufen."
+        }
+      ]
+    },
+    {
+      "word": "ins",
+      "type": "preposition",
+      "forms": [
+        {
+          "form": "ins",
+          "ipa": "/ɪns/",
+          "meaning": "into the (in + das)",
+          "example": "Ich gehe ins Schwimmbad."
+        }
+      ]
+    },
+    {
+      "word": "um",
+      "type": "preposition",
+      "forms": [
+        {
+          "form": "um",
+          "ipa": "/ʊm/",
+          "meaning": "at (time), around",
+          "example": "Das Konzert beginnt um acht."
+        }
+      ]
+    },
+    {
+      "word": "den",
+      "type": "article",
+      "forms": [
+        {
+          "form": "den",
+          "ipa": "/deːn/",
+          "meaning": "the (accusative, masculine singular)",
+          "example": "Ich kaufe den Tisch."
+        }
+      ]
+    },
+    {
+      "word": "bis",
+      "type": "preposition",
+      "forms": [
+        {
+          "form": "bis",
+          "ipa": "/bɪs/",
+          "meaning": "until / by",
+          "example": "Bis später!"
+        }
+      ]
+    },
+    {
+      "word": "nach",
+      "type": "preposition",
+      "forms": [
+        {
+          "form": "nach",
+          "ipa": "/naːx/",
+          "meaning": "to/after",
+          "example": "Wir fahren nach Berlin."
+        }
+      ]
+    },
+    {
+      "word": "auf",
+      "type": "preposition",
+      "forms": [
+        {
+          "form": "auf",
+          "ipa": "/aʊf/",
+          "meaning": "on / onto / at",
+          "example": "Das Buch liegt auf dem Tisch."
+        }
+      ]
+    },
+    {
+      "word": "ohne",
+      "type": "preposition",
+      "forms": [
+        {
+          "form": "ohne",
+          "ipa": "/ˈoːnə/",
+          "meaning": "without",
+          "example": "Ich trinke Tee ohne Zucker."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2729 @@
+{
+  "type": "noun",
+  "nouns": [
+    {
+      "word": "Vater",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Vater",
+          "ipa": "/ˈfaːtɐ/",
+          "meaning": "father",
+          "example": "Mein Vater arbeitet in Berlin."
+        },
+        {
+          "form": "die Väter",
+          "ipa": "/ˈfɛːtɐ/",
+          "meaning": "fathers",
+          "example": "Die Väter gehen spazieren."
+        }
+      ]
+    },
+    {
+      "word": "Mutter",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Mutter",
+          "ipa": "/ˈmʊtɐ/",
+          "meaning": "mother",
+          "example": "Meine Mutter kocht heute Abend."
+        },
+        {
+          "form": "die Mütter",
+          "ipa": "/ˈmʏtɐ/",
+          "meaning": "mothers",
+          "example": "Die Mütter treffen sich in der Schule."
+        }
+      ]
+    },
+    {
+      "word": "Sohn",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Sohn",
+          "ipa": "/zoːn/",
+          "meaning": "son",
+          "example": "Ihr Sohn ist noch sehr jung."
+        },
+        {
+          "form": "die Söhne",
+          "ipa": "/ˈzøːnə/",
+          "meaning": "sons",
+          "example": "Ihre Söhne spielen Fußball."
+        }
+      ]
+    },
+    {
+      "word": "Tochter",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Tochter",
+          "ipa": "/ˈtɔxtɐ/",
+          "meaning": "daughter",
+          "example": "Seine Tochter studiert in München."
+        },
+        {
+          "form": "die Töchter",
+          "ipa": "/ˈtœxtɐ/",
+          "meaning": "daughters",
+          "example": "Seine Töchter sind im Urlaub."
+        }
+      ]
+    },
+    {
+      "word": "Bruder",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Bruder",
+          "ipa": "/ˈbʁuːdɐ/",
+          "meaning": "brother",
+          "example": "Mein Bruder spielt gern Fußball."
+        },
+        {
+          "form": "die Brüder",
+          "ipa": "/ˈbʁyːdɐ/",
+          "meaning": "brothers",
+          "example": "Die Brüder wohnen zusammen."
+        }
+      ]
+    },
+    {
+      "word": "Schwester",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Schwester",
+          "ipa": "/ˈʃvɛstɐ/",
+          "meaning": "sister",
+          "example": "Meine Schwester wohnt in Wien."
+        },
+        {
+          "form": "die Schwestern",
+          "ipa": "/ˈʃvɛstɐn/",
+          "meaning": "sisters",
+          "example": "Die Schwestern besuchen ihre Eltern."
+        }
+      ]
+    },
+    {
+      "word": "Opa",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Opa",
+          "ipa": "/ˈoːpa/",
+          "meaning": "grandfather",
+          "example": "Mein Opa erzählt eine Geschichte."
+        },
+        {
+          "form": "die Opas",
+          "ipa": "/ˈoːpas/",
+          "meaning": "grandfathers",
+          "example": "Die Opas spielen mit ihren Enkeln."
+        }
+      ]
+    },
+    {
+      "word": "Oma",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Oma",
+          "ipa": "/ˈoːma/",
+          "meaning": "grandmother",
+          "example": "Meine Oma backt einen Kuchen."
+        },
+        {
+          "form": "die Omas",
+          "ipa": "/ˈoːmas/",
+          "meaning": "grandmothers",
+          "example": "Die Omas sitzen im Garten."
+        }
+      ]
+    },
+    {
+      "word": "Onkel",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Onkel",
+          "ipa": "/ˈɔŋkl̩/",
+          "meaning": "uncle",
+          "example": "Mein Onkel wohnt in Berlin."
+        },
+        {
+          "form": "die Onkel",
+          "ipa": "/ˈɔŋkl̩/",
+          "meaning": "uncles",
+          "example": "Die Onkel besuchen ihre Familie."
+        }
+      ]
+    },
+    {
+      "word": "Tante",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Tante",
+          "ipa": "/ˈtantə/",
+          "meaning": "aunt",
+          "example": "Meine Tante ruft mich an."
+        },
+        {
+          "form": "die Tanten",
+          "ipa": "/ˈtantən/",
+          "meaning": "aunts",
+          "example": "Die Tanten kommen zu Besuch."
+        }
+      ]
+    },
+    {
+      "word": "Pizza",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Pizza",
+          "ipa": "/ˈpɪtsa/",
+          "meaning": "pizza",
+          "example": "Wir essen heute Abend Pizza."
+        },
+        {
+          "form": "die Pizzen",
+          "ipa": "/ˈpɪtsn̩/",
+          "meaning": "pizzas",
+          "example": "Die Pizzen sind heiß."
+        }
+      ]
+    },
+    {
+      "word": "Schnitzel",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Schnitzel",
+          "ipa": "/ˈʃnɪtsl̩/",
+          "meaning": "schnitzel",
+          "example": "Im Restaurant bestelle ich ein Schnitzel."
+        },
+        {
+          "form": "die Schnitzel",
+          "ipa": "/ˈʃnɪtsl̩/",
+          "meaning": "schnitzels",
+          "example": "Die Schnitzel schmecken gut."
+        }
+      ]
+    },
+    {
+      "word": "Milch",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Milch",
+          "ipa": "/mɪlç/",
+          "meaning": "milk",
+          "example": "Ich trinke morgens Milch."
+        }
+      ]
+    },
+    {
+      "word": "Brot",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Brot",
+          "ipa": "/bʁoːt/",
+          "meaning": "bread",
+          "example": "Zum Frühstück esse ich Brot."
+        },
+        {
+          "form": "die Brote",
+          "ipa": "/ˈbʁoːtə/",
+          "meaning": "breads",
+          "example": "Die Brote liegen in der Bäckerei."
+        }
+      ]
+    },
+    {
+      "word": "Ei",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Ei",
+          "ipa": "/aɪ/",
+          "meaning": "egg",
+          "example": "Wir brauchen noch zwei Eier."
+        },
+        {
+          "form": "die Eier",
+          "ipa": "/ˈaɪɐ/",
+          "meaning": "eggs",
+          "example": "Die Eier sind frisch."
+        }
+      ]
+    },
+    {
+      "word": "Wasser",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Wasser",
+          "ipa": "/ˈvasɐ/",
+          "meaning": "water",
+          "example": "Ich trinke ein Glas Wasser."
+        }
+      ]
+    },
+    {
+      "word": "Käse",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Käse",
+          "ipa": "/ˈkɛːzə/",
+          "meaning": "cheese",
+          "example": "Magst du Käse auf deinem Brot?"
+        }
+      ]
+    },
+    {
+      "word": "Anwältin",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Anwältin",
+          "ipa": "/ˈanvɛltɪn/",
+          "meaning": "female lawyer",
+          "example": "Sie ist Anwältin in Hamburg."
+        },
+        {
+          "form": "die Anwältinnen",
+          "ipa": "/ˈanvɛltɪnən/",
+          "meaning": "female lawyers",
+          "example": "Die Anwältinnen arbeiten in der Kanzlei."
+        }
+      ]
+    },
+    {
+      "word": "Anwalt",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Anwalt",
+          "ipa": "/ˈanvalt/",
+          "meaning": "male lawyer",
+          "example": "Mein Anwalt ruft morgen an."
+        },
+        {
+          "form": "die Anwälte",
+          "ipa": "/ˈanvɛltə/",
+          "meaning": "male lawyers",
+          "example": "Die Anwälte besprechen den Fall."
+        }
+      ]
+    },
+    {
+      "word": "Künstler",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Künstler",
+          "ipa": "/ˈkʏnstlɐ/",
+          "meaning": "artist",
+          "example": "Er ist Künstler und malt Bilder."
+        },
+        {
+          "form": "die Künstler",
+          "ipa": "/ˈkʏnstlɐ/",
+          "meaning": "artists",
+          "example": "Die Künstler stellen im Museum aus."
+        }
+      ]
+    },
+    {
+      "word": "Polizist",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Polizist",
+          "ipa": "/poliˈtsɪst/",
+          "meaning": "policeman",
+          "example": "Der Polizist hilft den Leuten."
+        },
+        {
+          "form": "die Polizisten",
+          "ipa": "/poliˈtsɪstn̩/",
+          "meaning": "policemen",
+          "example": "Die Polizisten regeln den Verkehr."
+        }
+      ]
+    },
+    {
+      "word": "Kanzler",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Kanzler",
+          "ipa": "/ˈkanʦlɐ/",
+          "meaning": "chancellor (male)",
+          "example": "Der Kanzler spricht im Parlament."
+        },
+        {
+          "form": "die Kanzler",
+          "ipa": "/ˈkanʦlɐ/",
+          "meaning": "chancellors",
+          "example": "Die Kanzler treffen sich."
+        }
+      ]
+    },
+    {
+      "word": "Kanzlerin",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Kanzlerin",
+          "ipa": "/ˈkanʦlɛʁɪn/",
+          "meaning": "chancellor (female)",
+          "example": "Die Kanzlerin besucht Frankreich."
+        },
+        {
+          "form": "die Kanzlerinnen",
+          "ipa": "/ˈkanʦlɛʁɪnən/",
+          "meaning": "chancellors (female)",
+          "example": "Die Kanzlerinnen kommen aus verschiedenen Ländern."
+        }
+      ]
+    },
+    {
+      "word": "Supermarkt",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Supermarkt",
+          "ipa": "/ˈzuːpɐˌmaʁkt/",
+          "meaning": "supermarket",
+          "example": "Der Supermarkt ist um die Ecke."
+        },
+        {
+          "form": "die Supermärkte",
+          "ipa": "/ˈzuːpɐˌmɛʁktə/",
+          "meaning": "supermarkets",
+          "example": "Die Supermärkte haben samstags geöffnet."
+        }
+      ]
+    },
+    {
+      "word": "Museum",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Museum",
+          "ipa": "/muˈzeːʊm/",
+          "meaning": "museum",
+          "example": "Wir besuchen am Sonntag ein Museum."
+        },
+        {
+          "form": "die Museen",
+          "ipa": "/muˈzeːən/",
+          "meaning": "museums",
+          "example": "Die Museen in Berlin sind berühmt."
+        }
+      ]
+    },
+    {
+      "word": "Café",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Café",
+          "ipa": "/kaˈfeː/",
+          "meaning": "café",
+          "example": "Wir treffen uns im Café."
+        },
+        {
+          "form": "die Cafés",
+          "ipa": "/kaˈfeːs/",
+          "meaning": "cafés",
+          "example": "Die Stadt hat viele schöne Cafés."
+        }
+      ]
+    },
+    {
+      "word": "Park",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Park",
+          "ipa": "/paʁk/",
+          "meaning": "park",
+          "example": "Die Kinder spielen im Park."
+        },
+        {
+          "form": "die Parks",
+          "ipa": "/paʁks/",
+          "meaning": "parks",
+          "example": "Die Parks sind im Sommer voll."
+        }
+      ]
+    },
+    {
+      "word": "Klavier",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Klavier",
+          "ipa": "/klaˈviːɐ̯/",
+          "meaning": "piano",
+          "example": "Sie spielt sehr gut Klavier."
+        },
+        {
+          "form": "die Klaviere",
+          "ipa": "/klaˈviːʁə/",
+          "meaning": "pianos",
+          "example": "In der Musikschule stehen viele Klaviere."
+        }
+      ]
+    },
+    {
+      "word": "Arbeit",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Arbeit",
+          "ipa": "/ˈaʁbaɪt/",
+          "meaning": "work, job",
+          "example": "Ich habe morgen viel Arbeit."
+        },
+        {
+          "form": "die Arbeiten",
+          "ipa": "/ˈaʁbaɪtn̩/",
+          "meaning": "works",
+          "example": "Die Arbeiten müssen fertig werden."
+        }
+      ]
+    },
+    {
+      "word": "Beruf",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Beruf",
+          "ipa": "/bəˈʁuːf/",
+          "meaning": "profession",
+          "example": "Welcher Beruf interessiert dich?"
+        },
+        {
+          "form": "die Berufe",
+          "ipa": "/bəˈʁuːfə/",
+          "meaning": "professions",
+          "example": "Es gibt viele verschiedene Berufe."
+        }
+      ]
+    },
+    {
+      "word": "Student",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Student",
+          "ipa": "/ʃtuˈdɛnt/",
+          "meaning": "student (male)",
+          "example": "Der Student liest ein Buch."
+        },
+        {
+          "form": "die Studenten",
+          "ipa": "/ʃtuˈdɛntn̩/",
+          "meaning": "students (male/mixed)",
+          "example": "Die Studenten lernen in der Bibliothek."
+        }
+      ]
+    },
+    {
+      "word": "Studentin",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Studentin",
+          "ipa": "/ʃtuˈdɛntɪn/",
+          "meaning": "student (female)",
+          "example": "Die Studentin schreibt eine Arbeit."
+        },
+        {
+          "form": "die Studentinnen",
+          "ipa": "/ʃtuˈdɛntɪnən/",
+          "meaning": "students (female)",
+          "example": "Die Studentinnen wohnen im Wohnheim."
+        }
+      ]
+    },
+    {
+      "word": "Schüler",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Schüler",
+          "ipa": "/ˈʃyːlɐ/",
+          "meaning": "pupil",
+          "example": "Der Schüler macht seine Hausaufgaben."
+        },
+        {
+          "form": "die Schüler",
+          "ipa": "/ˈʃyːlɐ/",
+          "meaning": "pupils",
+          "example": "Die Schüler sind in der Pause."
+        }
+      ]
+    },
+    {
+      "word": "Freund",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Freund",
+          "ipa": "/fʁɔʏnt/",
+          "meaning": "friend (male)",
+          "example": "Er ist mein Freund."
+        },
+        {
+          "form": "die Freunde",
+          "ipa": "/ˈfʁɔʏndə/",
+          "meaning": "friends (male/mixed)",
+          "example": "Wir sind gute Freunde."
+        }
+      ]
+    },
+    {
+      "word": "Freundin",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Freundin",
+          "ipa": "/ˈfʁɔʏndɪn/",
+          "meaning": "female friend",
+          "example": "Meine Freundin wohnt in Berlin."
+        },
+        {
+          "form": "die Freundinnen",
+          "ipa": "/ˈfʁɔʏndɪnən/",
+          "meaning": "female friends",
+          "example": "Die Freundinnen gehen ins Kino."
+        }
+      ]
+    },
+    {
+      "word": "Frankreich",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "Frankreich",
+          "ipa": "/ˈfʁaŋkʁaɪç/",
+          "meaning": "France",
+          "example": "Frankreich liegt in Europa."
+        }
+      ]
+    },
+    {
+      "word": "München",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "München",
+          "ipa": "/ˈmʏnçən/",
+          "meaning": "Munich",
+          "example": "München ist eine große Stadt."
+        }
+      ]
+    },
+    {
+      "word": "Stadt",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Stadt",
+          "ipa": "/ʃtat/",
+          "meaning": "city",
+          "example": "Berlin ist eine große Stadt."
+        },
+        {
+          "form": "die Städte",
+          "ipa": "/ˈʃtɛːtə/",
+          "meaning": "cities",
+          "example": "Deutschland hat viele schöne Städte."
+        }
+      ]
+    },
+    {
+      "word": "Wien",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "Wien",
+          "ipa": "/viːn/",
+          "meaning": "Vienna",
+          "example": "Wien ist die Hauptstadt von Österreich."
+        }
+      ]
+    },
+    {
+      "word": "Deutschland",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "Deutschland",
+          "ipa": "/ˈdɔʏtʃlant/",
+          "meaning": "Germany",
+          "example": "Deutschland liegt in Mitteleuropa."
+        }
+      ]
+    },
+    {
+      "word": "Rechnung",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Rechnung",
+          "ipa": "/ˈʁɛçnʊŋ/",
+          "meaning": "bill, invoice",
+          "example": "Die Rechnung kommt später."
+        },
+        {
+          "form": "die Rechnungen",
+          "ipa": "/ˈʁɛçnʊŋən/",
+          "meaning": "bills",
+          "example": "Ich muss die Rechnungen bezahlen."
+        }
+      ]
+    },
+    {
+      "word": "Essen",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Essen",
+          "ipa": "/ˈɛsn̩/",
+          "meaning": "food, meal",
+          "example": "Das Essen schmeckt gut."
+        },
+        {
+          "form": "die Essen",
+          "ipa": "/ˈɛsn̩/",
+          "meaning": "meals",
+          "example": "Die Essen werden serviert."
+        }
+      ]
+    },
+    {
+      "word": "Wurst",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Wurst",
+          "ipa": "/vʊʁst/",
+          "meaning": "sausage",
+          "example": "Die Wurst ist frisch."
+        },
+        {
+          "form": "die Würste",
+          "ipa": "/ˈvʏʁstə/",
+          "meaning": "sausages",
+          "example": "Die Würste liegen im Regal."
+        }
+      ]
+    },
+    {
+      "word": "Salz",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Salz",
+          "ipa": "/zalts/",
+          "meaning": "salt",
+          "example": "Bitte gib mir das Salz."
+        },
+        {
+          "form": "die Salze",
+          "ipa": "/ˈzaltsə/",
+          "meaning": "salts",
+          "example": "Verschiedene Salze stehen in der Küche."
+        }
+      ]
+    },
+    {
+      "word": "Restaurant",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Restaurant",
+          "ipa": "/ʁɛstoˈʁɑ̃ː/",
+          "meaning": "restaurant",
+          "example": "Wir gehen ins Restaurant."
+        },
+        {
+          "form": "die Restaurants",
+          "ipa": "/ʁɛstoˈʁɑ̃ːs/",
+          "meaning": "restaurants",
+          "example": "Die Restaurants sind am Abend voll."
+        }
+      ]
+    },
+    {
+      "word": "Speisekarte",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Speisekarte",
+          "ipa": "/ˈʃpaɪzəˌkaʁtə/",
+          "meaning": "menu",
+          "example": "Die Speisekarte liegt auf dem Tisch."
+        },
+        {
+          "form": "die Speisekarten",
+          "ipa": "/ˈʃpaɪzəˌkaʁtən/",
+          "meaning": "menus",
+          "example": "Die Speisekarten sind neu gedruckt."
+        }
+      ]
+    },
+    {
+      "word": "Salat",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Salat",
+          "ipa": "/zaˈlaːt/",
+          "meaning": "salad",
+          "example": "Ich esse gern Salat."
+        },
+        {
+          "form": "die Salate",
+          "ipa": "/zaˈlaːtə/",
+          "meaning": "salads",
+          "example": "Die Salate sind frisch zubereitet."
+        }
+      ]
+    },
+    {
+      "word": "Kaffee",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Kaffee",
+          "ipa": "/kaˈfeː/",
+          "meaning": "coffee",
+          "example": "Der Kaffee ist heiß."
+        },
+        {
+          "form": "die Kaffees",
+          "ipa": "/kaˈfeːs/",
+          "meaning": "coffees",
+          "example": "Wir bestellen zwei Kaffees."
+        }
+      ]
+    },
+    {
+      "word": "Tee",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Tee",
+          "ipa": "/teː/",
+          "meaning": "tea",
+          "example": "Möchtest du Tee oder Kaffee?"
+        },
+        {
+          "form": "die Tees",
+          "ipa": "/teːs/",
+          "meaning": "teas",
+          "example": "Es gibt verschiedene Tees im Haus."
+        }
+      ]
+    },
+    {
+      "word": "Eule",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Eule",
+          "ipa": "/ˈɔʏlə/",
+          "meaning": "owl",
+          "example": "Die Eule fliegt in der Nacht."
+        },
+        {
+          "form": "die Eulen",
+          "ipa": "/ˈɔʏlən/",
+          "meaning": "owls",
+          "example": "Die Eulen leben im Wald."
+        }
+      ]
+    },
+    {
+      "word": "Bär",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Bär",
+          "ipa": "/bɛːɐ̯/",
+          "meaning": "bear",
+          "example": "Der Bär lebt im Wald."
+        },
+        {
+          "form": "die Bären",
+          "ipa": "/ˈbɛːʁən/",
+          "meaning": "bears",
+          "example": "Die Bären fressen Beeren."
+        }
+      ]
+    },
+    {
+      "word": "Maus",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Maus",
+          "ipa": "/maʊs/",
+          "meaning": "mouse",
+          "example": "Die Maus frisst Käse."
+        },
+        {
+          "form": "die Mäuse",
+          "ipa": "/ˈmɔʏzə/",
+          "meaning": "mice",
+          "example": "Die Mäuse laufen durch das Haus."
+        }
+      ]
+    },
+    {
+      "word": "Elefant",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Elefant",
+          "ipa": "/eleˈfant/",
+          "meaning": "elephant",
+          "example": "Der Elefant ist groß."
+        },
+        {
+          "form": "die Elefanten",
+          "ipa": "/eleˈfantn̩/",
+          "meaning": "elephants",
+          "example": "Die Elefanten leben in Afrika."
+        }
+      ]
+    },
+    {
+      "word": "Hund",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Hund",
+          "ipa": "/hʊnt/",
+          "meaning": "dog",
+          "example": "Der Hund läuft schnell."
+        },
+        {
+          "form": "die Hunde",
+          "ipa": "/ˈhʊndə/",
+          "meaning": "dogs",
+          "example": "Die Hunde bellen im Garten."
+        }
+      ]
+    },
+    {
+      "word": "Katze",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Katze",
+          "ipa": "/ˈkat͡sə/",
+          "meaning": "cat",
+          "example": "Die Katze schläft."
+        },
+        {
+          "form": "die Katzen",
+          "ipa": "/ˈkat͡sn̩/",
+          "meaning": "cats",
+          "example": "Die Katzen spielen im Wohnzimmer."
+        }
+      ]
+    },
+    {
+      "word": "Frau",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Frau",
+          "ipa": "/fʁaʊ/",
+          "meaning": "woman",
+          "example": "Die Frau liest ein Buch."
+        },
+        {
+          "form": "die Frauen",
+          "ipa": "/ˈfʁaʊən/",
+          "meaning": "women",
+          "example": "Die Frauen unterhalten sich."
+        }
+      ]
+    },
+    {
+      "word": "Junge",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Junge",
+          "ipa": "/ˈjʊŋə/",
+          "meaning": "boy",
+          "example": "Der Junge spielt im Park."
+        },
+        {
+          "form": "die Jungen",
+          "ipa": "/ˈjʊŋən/",
+          "meaning": "boys",
+          "example": "Die Jungen laufen um die Wette."
+        }
+      ]
+    },
+    {
+      "word": "Bier",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Bier",
+          "ipa": "/biːɐ̯/",
+          "meaning": "beer",
+          "example": "Das Bier ist kalt."
+        },
+        {
+          "form": "die Biere",
+          "ipa": "/ˈbiːʁə/",
+          "meaning": "beers",
+          "example": "Wir probieren verschiedene Biere."
+        }
+      ]
+    },
+    {
+      "word": "Wein",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Wein",
+          "ipa": "/vaɪn/",
+          "meaning": "wine",
+          "example": "Der Wein kommt aus Frankreich."
+        },
+        {
+          "form": "die Weine",
+          "ipa": "/ˈvaɪnə/",
+          "meaning": "wines",
+          "example": "Die Weine sind sehr teuer."
+        }
+      ]
+    },
+    {
+      "word": "Russland",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "Russland",
+          "ipa": "/ˈʁʊslant/",
+          "meaning": "Russia",
+          "example": "Russland ist sehr groß."
+        }
+      ]
+    },
+    {
+      "word": "Schweden",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "Schweden",
+          "ipa": "/ˈʃveːdn̩/",
+          "meaning": "Sweden",
+          "example": "Schweden liegt im Norden Europas."
+        }
+      ]
+    },
+    {
+      "word": "Österreich",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "Österreich",
+          "ipa": "/ˈøːstɐʁaɪç/",
+          "meaning": "Austria",
+          "example": "Österreich hat viele Berge."
+        }
+      ]
+    },
+    {
+      "word": "Kanada",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "Kanada",
+          "ipa": "/ˈkanada/",
+          "meaning": "Canada",
+          "example": "Kanada ist sehr weit weg."
+        }
+      ]
+    },
+    {
+      "word": "Erdbeere",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Erdbeere",
+          "ipa": "/ˈeːɐ̯tˌbeːʁə/",
+          "meaning": "strawberry",
+          "example": "Die Erdbeere ist süß."
+        },
+        {
+          "form": "die Erdbeeren",
+          "ipa": "/ˈeːɐ̯tˌbeːʁən/",
+          "meaning": "strawberries",
+          "example": "Die Erdbeeren sind reif."
+        }
+      ]
+    },
+    {
+      "word": "Orange",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Orange",
+          "ipa": "/oˈʁãːʒə/",
+          "meaning": "orange",
+          "example": "Die Orange ist saftig."
+        },
+        {
+          "form": "die Orangen",
+          "ipa": "/oˈʁãːʒən/",
+          "meaning": "oranges",
+          "example": "Die Orangen liegen im Korb."
+        }
+      ]
+    },
+    {
+      "word": "Schauspieler",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Schauspieler",
+          "ipa": "/ˈʃaʊˌʃpiːlɐ/",
+          "meaning": "actor",
+          "example": "Der Schauspieler spielt im Theater."
+        },
+        {
+          "form": "die Schauspieler",
+          "ipa": "/ˈʃaʊˌʃpiːlɐ/",
+          "meaning": "actors",
+          "example": "Die Schauspieler proben für das Stück."
+        }
+      ]
+    },
+    {
+      "word": "Schauspielerin",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Schauspielerin",
+          "ipa": "/ˈʃaʊˌʃpiːlɛʁɪn/",
+          "meaning": "actress",
+          "example": "Die Schauspielerin ist berühmt."
+        },
+        {
+          "form": "die Schauspielerinnen",
+          "ipa": "/ˈʃaʊˌʃpiːlɛʁɪnən/",
+          "meaning": "actresses",
+          "example": "Die Schauspielerinnen erhalten einen Preis."
+        }
+      ]
+    },
+    {
+      "word": "Kellner",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Kellner",
+          "ipa": "/ˈkɛl.nɐ/",
+          "meaning": "waiter",
+          "example": "Der Kellner bringt das Essen."
+        },
+        {
+          "form": "die Kellner",
+          "ipa": "/ˈkɛl.nɐ/",
+          "meaning": "waiters",
+          "example": "Die Kellner sind sehr aufmerksam."
+        }
+      ]
+    },
+    {
+      "word": "Kellnerin",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Kellnerin",
+          "ipa": "/ˈkɛl.nɛʁɪn/",
+          "meaning": "waitress",
+          "example": "Die Kellnerin nimmt die Bestellung."
+        },
+        {
+          "form": "die Kellnerinnen",
+          "ipa": "/ˈkɛl.nɛʁɪnən/",
+          "meaning": "waitresses",
+          "example": "Die Kellnerinnen tragen eine Uniform."
+        }
+      ]
+    },
+    {
+      "word": "Lehrer",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Lehrer",
+          "ipa": "/ˈleːʁɐ/",
+          "meaning": "teacher (male)",
+          "example": "Der Lehrer erklärt die Grammatik."
+        },
+        {
+          "form": "die Lehrer",
+          "ipa": "/ˈleːʁɐ/",
+          "meaning": "teachers (male/mixed)",
+          "example": "Die Lehrer treffen sich im Lehrerzimmer."
+        }
+      ]
+    },
+    {
+      "word": "Lehrerin",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Lehrerin",
+          "ipa": "/ˈleːʁɛʁɪn/",
+          "meaning": "teacher (female)",
+          "example": "Die Lehrerin ist freundlich."
+        },
+        {
+          "form": "die Lehrerinnen",
+          "ipa": "/ˈleːʁɛʁɪnən/",
+          "meaning": "teachers (female)",
+          "example": "Die Lehrerinnen planen den Ausflug."
+        }
+      ]
+    },
+    {
+      "word": "Professor",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Professor",
+          "ipa": "/pʁoˈfɛsɔʁ/",
+          "meaning": "professor (male)",
+          "example": "Der Professor hält eine Vorlesung."
+        },
+        {
+          "form": "die Professoren",
+          "ipa": "/pʁoˈfɛsɔʁən/",
+          "meaning": "professors (male/mixed)",
+          "example": "Die Professoren lehren an der Universität."
+        }
+      ]
+    },
+    {
+      "word": "Professorin",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Professorin",
+          "ipa": "/pʁoˈfɛsɔʁɪn/",
+          "meaning": "professor (female)",
+          "example": "Die Professorin schreibt ein Buch."
+        },
+        {
+          "form": "die Professorinnen",
+          "ipa": "/pʁoˈfɛsɔʁɪnən/",
+          "meaning": "professors (female)",
+          "example": "Die Professorinnen forschen im Labor."
+        }
+      ]
+    },
+    {
+      "word": "Doktor",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Doktor",
+          "ipa": "/ˈdɔktoːɐ̯/",
+          "meaning": "doctor (male)",
+          "example": "Der Doktor untersucht den Patienten."
+        },
+        {
+          "form": "die Doktoren",
+          "ipa": "/ˈdɔktoːʁən/",
+          "meaning": "doctors (male/mixed)",
+          "example": "Die Doktoren besprechen die Ergebnisse."
+        }
+      ]
+    },
+    {
+      "word": "Doktorin",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Doktorin",
+          "ipa": "/ˈdɔktoːʁɪn/",
+          "meaning": "doctor (female)",
+          "example": "Die Doktorin arbeitet im Krankenhaus."
+        },
+        {
+          "form": "die Doktorinnen",
+          "ipa": "/ˈdɔktoːʁɪnən/",
+          "meaning": "doctors (female)",
+          "example": "Die Doktorinnen operieren den Patienten."
+        }
+      ]
+    },
+    {
+      "word": "Schach",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Schach",
+          "ipa": "/ʃax/",
+          "meaning": "chess",
+          "example": "Schach ist ein schwieriges Spiel."
+        }
+      ]
+    },
+    {
+      "word": "Bibliothek",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Bibliothek",
+          "ipa": "/bɪbli.oˈteːk/",
+          "meaning": "library",
+          "example": "Die Bibliothek ist groß."
+        },
+        {
+          "form": "die Bibliotheken",
+          "ipa": "/bɪbli.oˈteːkən/",
+          "meaning": "libraries",
+          "example": "Die Bibliotheken haben viele Bücher."
+        }
+      ]
+    },
+    {
+      "word": "Apotheke",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Apotheke",
+          "ipa": "/apoˈteːkə/",
+          "meaning": "pharmacy",
+          "example": "Die Apotheke ist neben dem Supermarkt."
+        },
+        {
+          "form": "die Apotheken",
+          "ipa": "/apoˈteːkən/",
+          "meaning": "pharmacies",
+          "example": "Die Apotheken sind im Notdienst."
+        }
+      ]
+    },
+    {
+      "word": "Bahnhof",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Bahnhof",
+          "ipa": "/ˈbaːnhoːf/",
+          "meaning": "train station",
+          "example": "Der Bahnhof ist weit weg."
+        },
+        {
+          "form": "die Bahnhöfe",
+          "ipa": "/ˈbaːnˌhøːfə/",
+          "meaning": "train stations",
+          "example": "Die Bahnhöfe werden modernisiert."
+        }
+      ]
+    },
+    {
+      "word": "Bäckerei",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Bäckerei",
+          "ipa": "/bɛkəˈʁaɪ/",
+          "meaning": "bakery",
+          "example": "Die Bäckerei verkauft frisches Brot."
+        },
+        {
+          "form": "die Bäckereien",
+          "ipa": "/bɛkəˈʁaɪən/",
+          "meaning": "bakeries",
+          "example": "Die Bäckereien öffnen früh am Morgen."
+        }
+      ]
+    },
+    {
+      "word": "Kirche",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Kirche",
+          "ipa": "/ˈkɪʁçə/",
+          "meaning": "church",
+          "example": "Die Kirche ist alt."
+        },
+        {
+          "form": "die Kirchen",
+          "ipa": "/ˈkɪʁçən/",
+          "meaning": "churches",
+          "example": "Die Kirchen prägen das Stadtbild."
+        }
+      ]
+    },
+    {
+      "word": "Universität",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Universität",
+          "ipa": "/univɛʁziˈtɛːt/",
+          "meaning": "university",
+          "example": "Die Universität ist bekannt."
+        },
+        {
+          "form": "die Universitäten",
+          "ipa": "/univɛʁziˈtɛːtn̩/",
+          "meaning": "universities",
+          "example": "Die Universitäten fördern die Forschung."
+        }
+      ]
+    },
+    {
+      "word": "Kino",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Kino",
+          "ipa": "/ˈkiːno/",
+          "meaning": "cinema",
+          "example": "Wir gehen ins Kino."
+        },
+        {
+          "form": "die Kinos",
+          "ipa": "/ˈkiːnos/",
+          "meaning": "cinemas",
+          "example": "In den Kinos laufen neue Filme."
+        }
+      ]
+    },
+    {
+      "word": "Geldautomat",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Geldautomat",
+          "ipa": "/ˈɡɛltˌʔaʊtoːmat/",
+          "meaning": "ATM",
+          "example": "Der Geldautomat ist kaputt."
+        },
+        {
+          "form": "die Geldautomaten",
+          "ipa": "/ˈɡɛltˌʔaʊtoːmaːtn̩/",
+          "meaning": "ATMs",
+          "example": "Es gibt viele Geldautomaten in der Stadt."
+        }
+      ]
+    },
+    {
+      "word": "U-Bahnstation",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die U-Bahnstation",
+          "ipa": "/ˈuːbaːnʃtaˌtsi̯oːn/",
+          "meaning": "subway station",
+          "example": "Die U-Bahnstation ist sehr nah."
+        },
+        {
+          "form": "die U-Bahnstationen",
+          "ipa": "/ˈuːbaːnʃtaˌtsi̯oːnən/",
+          "meaning": "subway stations",
+          "example": "Die U-Bahnstationen sind sauber."
+        }
+      ]
+    },
+    {
+      "word": "Herr Max",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "Herr Max",
+          "ipa": "/hɛʁ maks/",
+          "meaning": "Mr. Max",
+          "example": "Herr Max ist mein Lehrer."
+        }
+      ]
+    },
+    {
+      "word": "Frau Merkel",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "Frau Merkel",
+          "ipa": "/fʁaʊ ˈmɛʁkl̩/",
+          "meaning": "Mrs. Merkel",
+          "example": "Frau Merkel ist die Kanzlerin."
+        }
+      ]
+    },
+    {
+      "word": "Jacke",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Jacke",
+          "ipa": "/ˈjakə/",
+          "meaning": "jacket",
+          "example": "Die Jacke ist warm."
+        },
+        {
+          "form": "die Jacken",
+          "ipa": "/ˈjakən/",
+          "meaning": "jackets",
+          "example": "Die Jacken hängen an der Garderobe."
+        }
+      ]
+    },
+    {
+      "word": "Ahnung",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Ahnung",
+          "ipa": "/ˈaːnʊŋ/",
+          "meaning": "idea, clue",
+          "example": "Ich habe keine Ahnung."
+        },
+        {
+          "form": "die Ahnungen",
+          "ipa": "/ˈaːnʊŋən/",
+          "meaning": "ideas",
+          "example": "Er hat verschiedene Ahnungen."
+        }
+      ]
+    },
+    {
+      "word": "Kasse",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Kasse",
+          "ipa": "/ˈkasə/",
+          "meaning": "cash register, checkout",
+          "example": "Die Kasse ist dort drüben."
+        },
+        {
+          "form": "die Kassen",
+          "ipa": "/ˈkasən/",
+          "meaning": "cash registers",
+          "example": "Die Kassen sind besetzt."
+        }
+      ]
+    },
+    {
+      "word": "Winter",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Winter",
+          "ipa": "/ˈvɪntɐ/",
+          "meaning": "winter",
+          "example": "Der Winter ist kalt."
+        },
+        {
+          "form": "die Winter",
+          "ipa": "/ˈvɪntɐ/",
+          "meaning": "winters",
+          "example": "Die Winter sind hier oft lang."
+        }
+      ]
+    },
+    {
+      "word": "Sommer",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Sommer",
+          "ipa": "/ˈzɔmɐ/",
+          "meaning": "summer",
+          "example": "Der Sommer ist heiß."
+        },
+        {
+          "form": "die Sommer",
+          "ipa": "/ˈzɔmɐ/",
+          "meaning": "summers",
+          "example": "Die Sommer werden immer wärmer."
+        }
+      ]
+    },
+    {
+      "word": "Herbst",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Herbst",
+          "ipa": "/hɛʁpst/",
+          "meaning": "fall, autumn",
+          "example": "Der Herbst ist windig."
+        },
+        {
+          "form": "die Herbste",
+          "ipa": "/ˈhɛʁpstə/",
+          "meaning": "autumns",
+          "example": "Die Herbste sind oft regnerisch."
+        }
+      ]
+    },
+    {
+      "word": "Frühling",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Frühling",
+          "ipa": "/ˈfʁyːlɪŋ/",
+          "meaning": "spring",
+          "example": "Der Frühling ist schön."
+        },
+        {
+          "form": "die Frühlinge",
+          "ipa": "/ˈfʁyːlɪŋə/",
+          "meaning": "springs",
+          "example": "Die Frühlinge kommen jedes Jahr früher."
+        }
+      ]
+    },
+    {
+      "word": "Wolke",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Wolke",
+          "ipa": "/ˈvɔlkə/",
+          "meaning": "cloud",
+          "example": "Die Wolke ist grau."
+        },
+        {
+          "form": "die Wolken",
+          "ipa": "/ˈvɔlkən/",
+          "meaning": "clouds",
+          "example": "Die Wolken ziehen am Himmel."
+        }
+      ]
+    },
+    {
+      "word": "Schnee",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Schnee",
+          "ipa": "/ʃneː/",
+          "meaning": "snow",
+          "example": "Der Schnee ist weiß."
+        }
+      ]
+    },
+    {
+      "word": "Sonnencreme",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Sonnencreme",
+          "ipa": "/ˈzɔnənkʁeːmə/",
+          "meaning": "sunscreen",
+          "example": "Ich brauche Sonnencreme."
+        }
+      ]
+    },
+    {
+      "word": "Wasserflasche",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Wasserflasche",
+          "ipa": "/ˈvasɐˌflaʃə/",
+          "meaning": "water bottle",
+          "example": "Ich habe eine Wasserflasche."
+        },
+        {
+          "form": "die Wasserflaschen",
+          "ipa": "/ˈvasɐˌflaʃən/",
+          "meaning": "water bottles",
+          "example": "Die Wasserflaschen sind leer."
+        }
+      ]
+    },
+    {
+      "word": "Schal",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Schal",
+          "ipa": "/ʃaːl/",
+          "meaning": "scarf",
+          "example": "Ich trage einen Schal."
+        },
+        {
+          "form": "die Schals",
+          "ipa": "/ʃaːls/",
+          "meaning": "scarves",
+          "example": "Die Schals liegen im Schrank."
+        }
+      ]
+    },
+    {
+      "word": "Wetter",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Wetter",
+          "ipa": "/ˈvɛtɐ/",
+          "meaning": "weather",
+          "example": "Das Wetter ist heute schön."
+        }
+      ]
+    },
+    {
+      "word": "Regenschirm",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Regenschirm",
+          "ipa": "/ˈʁeːɡn̩ʃɪʁm/",
+          "meaning": "umbrella",
+          "example": "Ich nehme einen Regenschirm mit."
+        },
+        {
+          "form": "die Regenschirme",
+          "ipa": "/ˈʁeːɡn̩ʃɪʁmə/",
+          "meaning": "umbrellas",
+          "example": "Die Regenschirme stehen im Flur."
+        }
+      ]
+    },
+    {
+      "word": "Kartoffeln",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Kartoffel",
+          "ipa": "/kaʁˈtɔfl̩/",
+          "meaning": "potato",
+          "example": "Ich kaufe eine Kartoffel."
+        },
+        {
+          "form": "die Kartoffeln",
+          "ipa": "/kaʁˈtɔfl̩n/",
+          "meaning": "potatoes",
+          "example": "Ich kaufe Kartoffeln."
+        }
+      ]
+    },
+    {
+      "word": "Tomaten",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Tomate",
+          "ipa": "/toˈmaːtə/",
+          "meaning": "tomato",
+          "example": "Ich esse eine Tomate."
+        },
+        {
+          "form": "die Tomaten",
+          "ipa": "/toˈmaːtn̩/",
+          "meaning": "tomatoes",
+          "example": "Tomaten sind gesund."
+        }
+      ]
+    },
+    {
+      "word": "Schnecke",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Schnecke",
+          "ipa": "/ˈʃnɛkə/",
+          "meaning": "the snail",
+          "example": "Die Schnecke ist langsam."
+        },
+        {
+          "form": "die Schnecken",
+          "ipa": "/ˈʃnɛkən/",
+          "meaning": "the snails",
+          "example": "Schnecken kriechen im Garten."
+        }
+      ]
+    },
+    {
+      "word": "Fisch",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Fisch",
+          "ipa": "/fɪʃ/",
+          "meaning": "the fish",
+          "example": "Der Fisch schwimmt im Wasser."
+        },
+        {
+          "form": "die Fische",
+          "ipa": "/ˈfɪʃə/",
+          "meaning": "the fishes",
+          "example": "Die Fische leben im See."
+        }
+      ]
+    },
+    {
+      "word": "Mitbewohner",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Mitbewohner",
+          "ipa": "/ˈmɪtbəˌvoːnɐ/",
+          "meaning": "the male roommate",
+          "example": "Mein Mitbewohner kocht heute Abend."
+        },
+        {
+          "form": "die Mitbewohner",
+          "ipa": "/ˈmɪtbəˌvoːnɐ/",
+          "meaning": "the male roommates",
+          "example": "Die Mitbewohner teilen sich die Küche."
+        }
+      ]
+    },
+    {
+      "word": "Mitbewohnerin",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Mitbewohnerin",
+          "ipa": "/ˈmɪtbəˌvoːnərɪn/",
+          "meaning": "the female roommate",
+          "example": "Meine Mitbewohnerin liest ein Buch."
+        },
+        {
+          "form": "die Mitbewohnerinnen",
+          "ipa": "/ˈmɪtbəˌvoːnərɪnən/",
+          "meaning": "the female roommates",
+          "example": "Die Mitbewohnerinnen gehen zusammen einkaufen."
+        }
+      ]
+    },
+    {
+      "word": "Bett",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Bett",
+          "ipa": "/bɛt/",
+          "meaning": "bed",
+          "example": "Das Bett ist bequem."
+        },
+        {
+          "form": "die Betten",
+          "ipa": "/ˈbɛtən/",
+          "meaning": "beds",
+          "example": "Die Betten sind neu."
+        }
+      ]
+    },
+    {
+      "word": "Badezimmer",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Badezimmer",
+          "ipa": "/ˈbaːdətsɪmɐ/",
+          "meaning": "bathroom",
+          "example": "Das Badezimmer ist sauber."
+        }
+      ]
+    },
+    {
+      "word": "Schlafzimmer",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Schlafzimmer",
+          "ipa": "/ˈʃlaːfˌtsɪmɐ/",
+          "meaning": "bedroom",
+          "example": "Im Schlafzimmer steht ein Schrank."
+        }
+      ]
+    },
+    {
+      "word": "Bücherregal",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Bücherregal",
+          "ipa": "/ˈbyːçɐʁeˌɡaːl/",
+          "meaning": "bookshelf",
+          "example": "Das Bücherregal ist voll."
+        }
+      ]
+    },
+    {
+      "word": "Lampe",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Lampe",
+          "ipa": "/ˈlampə/",
+          "meaning": "lamp",
+          "example": "Die Lampe steht auf dem Tisch."
+        },
+        {
+          "form": "die Lampen",
+          "ipa": "/ˈlampən/",
+          "meaning": "lamps",
+          "example": "Die Lampen sind modern."
+        }
+      ]
+    },
+    {
+      "word": "Wohnung",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Wohnung",
+          "ipa": "/ˈvoːnʊŋ/",
+          "meaning": "apartment",
+          "example": "Die Wohnung ist groß."
+        },
+        {
+          "form": "die Wohnungen",
+          "ipa": "/ˈvoːnʊŋən/",
+          "meaning": "apartments",
+          "example": "Die Wohnungen sind teuer."
+        }
+      ]
+    },
+    {
+      "word": "Schreibtisch",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Schreibtisch",
+          "ipa": "/ˈʃʁaɪpˌtɪʃ/",
+          "meaning": "desk",
+          "example": "Der Schreibtisch ist groß."
+        }
+      ]
+    },
+    {
+      "word": "Couch",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Couch",
+          "ipa": "/kaʊtʃ/",
+          "meaning": "couch",
+          "example": "Die Couch ist bequem."
+        }
+      ]
+    },
+    {
+      "word": "Schrank",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Schrank",
+          "ipa": "/ʃʁaŋk/",
+          "meaning": "cupboard/wardrobe",
+          "example": "Der Schrank ist voll."
+        }
+      ]
+    },
+    {
+      "word": "Teppich",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Teppich",
+          "ipa": "/ˈtɛpɪç/",
+          "meaning": "carpet",
+          "example": "Der Teppich ist neu."
+        }
+      ]
+    },
+    {
+      "word": "Stuhl",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Stuhl",
+          "ipa": "/ʃtuːl/",
+          "meaning": "chair",
+          "example": "Der Stuhl ist alt."
+        }
+      ]
+    },
+    {
+      "word": "Tisch",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Tisch",
+          "ipa": "/tɪʃ/",
+          "meaning": "table",
+          "example": "Der Tisch ist groß."
+        }
+      ]
+    },
+    {
+      "word": "Eintrittskarte",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Eintrittskarte",
+          "ipa": "/ˈaɪntrɪtsˌkaʁtə/",
+          "meaning": "ticket",
+          "example": "Die Eintrittskarte kostet zehn Euro."
+        }
+      ]
+    },
+    {
+      "word": "Nachmittag",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Nachmittag",
+          "ipa": "/ˈnaχmɪtaːk/",
+          "meaning": "afternoon",
+          "example": "Am Nachmittag gehe ich spazieren."
+        }
+      ]
+    },
+    {
+      "word": "Spiel",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Spiel",
+          "ipa": "/ʃpiːl/",
+          "meaning": "game",
+          "example": "Das Spiel beginnt um acht."
+        }
+      ]
+    },
+    {
+      "word": "Konzert",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Konzert",
+          "ipa": "/kɔnˈtsɛʁt/",
+          "meaning": "concert",
+          "example": "Das Konzert war fantastisch."
+        }
+      ]
+    },
+    {
+      "word": "Sonntag",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Sonntag",
+          "ipa": "/ˈzɔntaːk/",
+          "meaning": "Sunday",
+          "example": "Am Sonntag besuchen wir Freunde."
+        }
+      ]
+    },
+    {
+      "word": "Samstag",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Samstag",
+          "ipa": "/ˈzamstaːk/",
+          "meaning": "Saturday",
+          "example": "Am Samstag gehe ich einkaufen."
+        }
+      ]
+    },
+    {
+      "word": "Zeit",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Zeit",
+          "ipa": "/tsaɪt/",
+          "meaning": "time",
+          "example": "Ich habe keine Zeit."
+        }
+      ]
+    },
+    {
+      "word": "Geld",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Geld",
+          "ipa": "/ɡɛlt/",
+          "meaning": "money",
+          "example": "Das Geld liegt auf dem Tisch."
+        }
+      ]
+    },
+    {
+      "word": "Schwimmbad",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Schwimmbad",
+          "ipa": "/ˈʃvɪmbaːt/",
+          "meaning": "swimming pool",
+          "example": "Das Schwimmbad ist geöffnet."
+        }
+      ]
+    },
+    {
+      "word": "Fußball",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Fußball",
+          "ipa": "/ˈfuːsbal/",
+          "meaning": "football/soccer",
+          "example": "Der Fußball liegt im Garten."
+        },
+        {
+          "form": "die Fußbälle",
+          "ipa": "/ˈfuːsbɛlə/",
+          "meaning": "footballs/soccer balls",
+          "example": "Die Fußbälle sind neu."
+        }
+      ]
+    },
+    {
+      "word": "Urlaub",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Urlaub",
+          "ipa": "/ˈuːʁlaʊp/",
+          "meaning": "vacation/holiday",
+          "example": "Der Urlaub beginnt nächste Woche."
+        },
+        {
+          "form": "die Urlaube",
+          "ipa": "/ˈuːʁlaʊbə/",
+          "meaning": "vacations/holidays",
+          "example": "Die Urlaube sind geplant."
+        }
+      ]
+    },
+    {
+      "word": "Fahrkarte",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Fahrkarte",
+          "ipa": "/ˈfaːɐ̯ˌkaʁtə/",
+          "meaning": "ticket (transport)",
+          "example": "Die Fahrkarte kostet zehn Euro."
+        },
+        {
+          "form": "die Fahrkarten",
+          "ipa": "/ˈfaːɐ̯ˌkaʁtn̩/",
+          "meaning": "tickets",
+          "example": "Die Fahrkarten sind teuer."
+        }
+      ]
+    },
+    {
+      "word": "Schuhe",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Schuh",
+          "ipa": "/ʃuː/",
+          "meaning": "shoe",
+          "example": "Der Schuh ist neu."
+        },
+        {
+          "form": "die Schuhe",
+          "ipa": "/ˈʃuːə/",
+          "meaning": "shoes",
+          "example": "Die Schuhe sind bequem."
+        }
+      ]
+    },
+    {
+      "word": "Aufzug",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Aufzug",
+          "ipa": "/ˈaʊfˌtsuːk/",
+          "meaning": "elevator/lift",
+          "example": "Der Aufzug ist kaputt."
+        },
+        {
+          "form": "die Aufzüge",
+          "ipa": "/ˈaʊfˌtsyːɡə/",
+          "meaning": "elevators/lifts",
+          "example": "Die Aufzüge sind modern."
+        }
+      ]
+    },
+    {
+      "word": "Pullover",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Pullover",
+          "ipa": "/pʊˈloːvɐ/",
+          "meaning": "pullover/sweater",
+          "example": "Der Pullover ist warm."
+        },
+        {
+          "form": "die Pullover",
+          "ipa": "/pʊˈloːvɐ/",
+          "meaning": "pullovers/sweaters",
+          "example": "Die Pullover sind bunt."
+        }
+      ]
+    },
+    {
+      "word": "Jeans",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Jeans",
+          "ipa": "/dʒiːns/",
+          "meaning": "jeans",
+          "example": "Die Jeans passt perfekt."
+        }
+      ]
+    },
+    {
+      "word": "Größe",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Größe",
+          "ipa": "/ˈɡʁøːsə/",
+          "meaning": "size",
+          "example": "Die Größe passt perfekt."
+        },
+        {
+          "form": "die Größen",
+          "ipa": "/ˈɡʁøːsən/",
+          "meaning": "sizes",
+          "example": "Die Größen sind unterschiedlich."
+        }
+      ]
+    },
+    {
+      "word": "Hemd",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Hemd",
+          "ipa": "/hɛmt/",
+          "meaning": "shirt",
+          "example": "Das Hemd ist weiß."
+        },
+        {
+          "form": "die Hemden",
+          "ipa": "/ˈhɛmdn̩/",
+          "meaning": "shirts",
+          "example": "Die Hemden hängen im Schrank."
+        }
+      ]
+    },
+    {
+      "word": "Kleid",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Kleid",
+          "ipa": "/klaɪ̯t/",
+          "meaning": "dress",
+          "example": "Das Kleid ist schick."
+        },
+        {
+          "form": "die Kleider",
+          "ipa": "/ˈklaɪ̯dɐ/",
+          "meaning": "dresses/clothes",
+          "example": "Die Kleider sind bunt."
+        }
+      ]
+    },
+    {
+      "word": "Bluse",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Bluse",
+          "ipa": "/ˈbluːzə/",
+          "meaning": "blouse",
+          "example": "Die Bluse ist elegant."
+        },
+        {
+          "form": "die Blusen",
+          "ipa": "/ˈbluːzn̩/",
+          "meaning": "blouses",
+          "example": "Die Blusen hängen im Schrank."
+        }
+      ]
+    },
+    {
+      "word": "Sakko",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Sakko",
+          "ipa": "/ˈzak.oː/",
+          "meaning": "sports jacket/blazer",
+          "example": "Das Sakko ist elegant."
+        },
+        {
+          "form": "die Sakkos",
+          "ipa": "/ˈzak.oːs/",
+          "meaning": "sports jackets/blazers",
+          "example": "Die Sakkos sind teuer."
+        }
+      ]
+    },
+    {
+      "word": "Kaufhaus",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Kaufhaus",
+          "ipa": "/ˈkaʊfˌhaʊs/",
+          "meaning": "department store",
+          "example": "Das Kaufhaus ist groß."
+        },
+        {
+          "form": "die Kaufhäuser",
+          "ipa": "/ˈkaʊfˌhɔɪ̯zɐ/",
+          "meaning": "department stores",
+          "example": "Die Kaufhäuser sind modern."
+        }
+      ]
+    },
+    {
+      "word": "Zug",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Zug",
+          "ipa": "/tsuːk/",
+          "meaning": "train",
+          "example": "Der Zug fährt um acht Uhr."
+        },
+        {
+          "form": "die Züge",
+          "ipa": "/ˈtsyːɡə/",
+          "meaning": "trains",
+          "example": "Die Züge sind pünktlich."
+        }
+      ]
+    },
+    {
+      "word": "Uhr",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Uhr",
+          "ipa": "/uːɐ̯/",
+          "meaning": "clock / watch",
+          "example": "Die Uhr zeigt zehn Uhr."
+        },
+        {
+          "form": "die Uhren",
+          "ipa": "/ˈuːʁən/",
+          "meaning": "clocks / watches",
+          "example": "Die Uhren sind teuer."
+        }
+      ]
+    },
+    {
+      "word": "Minute",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Minute",
+          "ipa": "/miˈnuːtə/",
+          "meaning": "minute",
+          "example": "Die Pause dauert eine Minute."
+        },
+        {
+          "form": "die Minuten",
+          "ipa": "/miˈnuːtn̩/",
+          "meaning": "minutes",
+          "example": "Die Minuten vergehen schnell."
+        }
+      ]
+    },
+    {
+      "word": "Abfahrt",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Abfahrt",
+          "ipa": "/ˈapfaʁt/",
+          "meaning": "departure",
+          "example": "Die Abfahrt ist um zehn Uhr."
+        },
+        {
+          "form": "die Abfahrten",
+          "ipa": "/ˈapfaʁtn̩/",
+          "meaning": "departures",
+          "example": "Die Abfahrten sind pünktlich."
+        }
+      ]
+    },
+    {
+      "word": "Achtung",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Achtung",
+          "ipa": "/ˈaxtʊŋ/",
+          "meaning": "attention / respect",
+          "example": "Achtung! Der Zug fährt gleich ab."
+        },
+        {
+          "form": "die Achtungen",
+          "ipa": "/ˈaxtʊŋən/",
+          "meaning": "attentions / respects",
+          "example": "Die Achtungen vor den Regeln sind wichtig."
+        }
+      ]
+    },
+    {
+      "word": "Verspätung",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Verspätung",
+          "ipa": "/fɛʁˈʃpɛːtʊŋ/",
+          "meaning": "delay",
+          "example": "Der Zug hat Verspätung."
+        },
+        {
+          "form": "die Verspätungen",
+          "ipa": "/fɛʁˈʃpɛːtʊŋən/",
+          "meaning": "delays",
+          "example": "Die Verspätungen sind ärgerlich."
+        }
+      ]
+    },
+    {
+      "word": "Gleis",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Gleis",
+          "ipa": "/ɡlaɪ̯s/",
+          "meaning": "track / platform",
+          "example": "Der Zug fährt von Gleis 5 ab."
+        },
+        {
+          "form": "die Gleise",
+          "ipa": "/ˈɡlaɪ̯zə/",
+          "meaning": "tracks / platforms",
+          "example": "Die Gleise sind voll."
+        }
+      ]
+    },
+    {
+      "word": "Kreditkarte",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Kreditkarte",
+          "ipa": "/kʁeˈdiːtˌkaʁtə/",
+          "meaning": "credit card",
+          "example": "Ich bezahle mit der Kreditkarte."
+        },
+        {
+          "form": "die Kreditkarten",
+          "ipa": "/kʁeˈdiːtˌkaʁtn̩/",
+          "meaning": "credit cards",
+          "example": "Die Kreditkarten sind gültig."
+        }
+      ]
+    },
+    {
+      "word": "Reisezentrum",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Reisezentrum",
+          "ipa": "/ˈʁaɪ̯zəˌtsɛntʁʊm/",
+          "meaning": "travel center",
+          "example": "Das Reisezentrum ist geöffnet."
+        },
+        {
+          "form": "die Reisezentren",
+          "ipa": "/ˈʁaɪ̯zəˌtsɛntʁən/",
+          "meaning": "travel centers",
+          "example": "Die Reisezentren helfen den Kunden."
+        }
+      ]
+    },
+    {
+      "word": "Sitz",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Sitz",
+          "ipa": "/zɪts/",
+          "meaning": "seat",
+          "example": "Der Sitz ist bequem."
+        },
+        {
+          "form": "die Sitze",
+          "ipa": "/ˈzɪtsə/",
+          "meaning": "seats",
+          "example": "Die Sitze sind reserviert."
+        }
+      ]
+    },
+    {
+      "word": "Speisewagen",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Speisewagen",
+          "ipa": "/ˈʃpaɪ̯zəˌvaːɡn̩/",
+          "meaning": "dining car",
+          "example": "Der Speisewagen ist voll."
+        },
+        {
+          "form": "die Speisewagen",
+          "ipa": "/ˈʃpaɪ̯zəˌvaːɡn̩/",
+          "meaning": "dining cars",
+          "example": "Die Speisewagen sind modern."
+        }
+      ]
+    },
+    {
+      "word": "Zugtür",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Zugtür",
+          "ipa": "/ˈtsuːktyːɐ̯/",
+          "meaning": "train door",
+          "example": "Die Zugtür ist geschlossen."
+        },
+        {
+          "form": "die Zugtüren",
+          "ipa": "/ˈtsuːktyːʁən/",
+          "meaning": "train doors",
+          "example": "Die Zugtüren öffnen sich automatisch."
+        }
+      ]
+    },
+    {
+      "word": "Hunger",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Hunger",
+          "ipa": "/ˈhʊŋɐ/",
+          "meaning": "hunger",
+          "example": "Ich habe großen Hunger."
+        }
+      ]
+    },
+    {
+      "word": "Apfelschorle",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Apfelschorle",
+          "ipa": "/ˈapfəlˌʃɔʁlə/",
+          "meaning": "apple spritzer (apple juice + sparkling water)",
+          "example": "Die Apfelschorle ist erfrischend."
+        },
+        {
+          "form": "die Apfelschorlen",
+          "ipa": "/ˈapfəlˌʃɔʁlən/",
+          "meaning": "apple spritzers",
+          "example": "Die Apfelschorlen sind beliebt."
+        }
+      ]
+    },
+    {
+      "word": "Rotwein",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Rotwein",
+          "ipa": "/ˈʁoːtvaɪ̯n/",
+          "meaning": "red wine",
+          "example": "Der Rotwein schmeckt gut."
+        },
+        {
+          "form": "die Rotweine",
+          "ipa": "/ˈʁoːtvaɪ̯nə/",
+          "meaning": "red wines",
+          "example": "Die Rotweine sind teuer."
+        }
+      ]
+    },
+    {
+      "word": "Glas",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Glas",
+          "ipa": "/ɡlaːs/",
+          "meaning": "glass",
+          "example": "Das Glas ist voll."
+        },
+        {
+          "form": "die Gläser",
+          "ipa": "/ˈɡlɛːzɐ/",
+          "meaning": "glasses",
+          "example": "Die Gläser stehen auf dem Tisch."
+        }
+      ]
+    },
+    {
+      "word": "Suppe",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "die Suppe",
+          "ipa": "/ˈzʊpə/",
+          "meaning": "soup",
+          "example": "Die Suppe ist heiß."
+        },
+        {
+          "form": "die Suppen",
+          "ipa": "/ˈzʊpn̩/",
+          "meaning": "soups",
+          "example": "Die Suppen schmecken unterschiedlich."
+        }
+      ]
+    },
+    {
+      "word": "Fleisch",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Fleisch",
+          "ipa": "/flaɪ̯ʃ/",
+          "meaning": "meat",
+          "example": "Das Fleisch ist frisch."
+        }
+      ]
+    },
+    {
+      "word": "Nachtisch",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Nachtisch",
+          "ipa": "/ˈnaxtɪʃ/",
+          "meaning": "dessert",
+          "example": "Der Nachtisch ist lecker."
+        },
+        {
+          "form": "die Nachtische",
+          "ipa": "/ˈnaxtɪʃə/",
+          "meaning": "desserts",
+          "example": "Die Nachtische sind vielfältig."
+        }
+      ]
+    },
+    {
+      "word": "Apfelkuchen",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Apfelkuchen",
+          "ipa": "/ˈapfəlˌkuːxən/",
+          "meaning": "apple cake",
+          "example": "Der Apfelkuchen schmeckt süß."
+        },
+        {
+          "form": "die Apfelkuchen",
+          "ipa": "/ˈapfəlˌkuːxən/",
+          "meaning": "apple cakes",
+          "example": "Die Apfelkuchen sind frisch gebacken."
+        }
+      ]
+    },
+    {
+      "word": "Eis",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "das Eis",
+          "ipa": "/aɪ̯s/",
+          "meaning": "ice cream / ice",
+          "example": "Das Eis ist kalt."
+        },
+        {
+          "form": "die Eissorten",
+          "ipa": "/ˈaɪ̯sˌzɔʁtn̩/",
+          "meaning": "ice cream varieties",
+          "example": "Die Eissorten sind beliebt."
+        }
+      ]
+    },
+    {
+      "word": "Zucker",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Zucker",
+          "ipa": "/ˈtsʊkɐ/",
+          "meaning": "sugar",
+          "example": "Der Zucker ist süß."
+        },
+        {
+          "form": "die Zuckerarten",
+          "ipa": "/ˈtsʊkɐˌʔaʁtn̩/",
+          "meaning": "types of sugar",
+          "example": "Die Zuckerarten sind unterschiedlich."
+        }
+      ]
+    },
+    {
+      "word": "Obstsalat",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Obstsalat",
+          "ipa": "/ˈoːpstzaˌlaːt/",
+          "meaning": "fruit salad",
+          "example": "Der Obstsalat ist frisch."
+        },
+        {
+          "form": "die Obstsalate",
+          "ipa": "/ˈoːpstzaˌlaːtə/",
+          "meaning": "fruit salads",
+          "example": "Die Obstsalate sind gesund."
+        }
+      ]
+    }
+  ]
+}

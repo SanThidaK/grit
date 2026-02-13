@@ -1,0 +1,292 @@
+{
+  "adverbs": [
+    {
+      "word": "sehr",
+      "forms": [
+        {
+          "ipa": "/zeːɐ̯/",
+          "meaning": "very",
+          "example": "Das ist sehr gut."
+        }
+      ]
+    },
+    {
+      "word": "zu",
+      "forms": [
+        {
+          "ipa": "/tsuː/",
+          "meaning": "too",
+          "example": "Das ist zu teuer."
+        }
+      ]
+    },
+    {
+      "word": "auch",
+      "forms": [
+        {
+          "ipa": "/aʊx/",
+          "meaning": "also, too",
+          "example": "Ich komme auch."
+        }
+      ]
+    },
+    {
+      "word": "nur",
+      "forms": [
+        {
+          "ipa": "/nuːɐ̯/",
+          "meaning": "only",
+          "example": "Das ist nur ein Beispiel."
+        }
+      ]
+    },
+    {
+      "word": "immer",
+      "forms": [
+        {
+          "ipa": "/ˈɪmɐ/",
+          "meaning": "always",
+          "example": "Sie ist immer pünktlich."
+        }
+      ]
+    },
+    {
+      "word": "nie",
+      "forms": [
+        {
+          "ipa": "/niː/",
+          "meaning": "never",
+          "example": "Er kommt nie zu spät."
+        }
+      ]
+    },
+    {
+      "word": "oft",
+      "forms": [
+        {
+          "ipa": "/ɔft/",
+          "meaning": "often",
+          "example": "Wir gehen oft ins Kino."
+        }
+      ]
+    },
+    {
+      "word": "manchmal",
+      "forms": [
+        {
+          "ipa": "/ˈmançmaːl/",
+          "meaning": "sometimes",
+          "example": "Manchmal regnet es."
+        }
+      ]
+    },
+    {
+      "word": "gestern",
+      "forms": [
+        {
+          "ipa": "/ˈɡɛstɐn/",
+          "meaning": "yesterday",
+          "example": "Gestern war ich krank."
+        }
+      ]
+    },
+    {
+      "word": "heute",
+      "forms": [
+        {
+          "ipa": "/ˈhɔʏtə/",
+          "meaning": "today",
+          "example": "Heute ist das Wetter schön."
+        }
+      ]
+    },
+    {
+      "word": "morgen",
+      "forms": [
+        {
+          "ipa": "/ˈmɔʁɡn̩/",
+          "meaning": "tomorrow",
+          "example": "Morgen fahren wir nach Berlin."
+        }
+      ]
+    },
+    {
+      "word": "jetzt",
+      "forms": [
+        {
+          "ipa": "/jɛtst/",
+          "meaning": "now",
+          "example": "Ich gehe jetzt nach Hause."
+        }
+      ]
+    },
+    {
+      "word": "dann",
+      "forms": [
+        {
+          "ipa": "/dan/",
+          "meaning": "then",
+          "example": "Dann gehen wir essen."
+        }
+      ]
+    },
+    {
+      "word": "später",
+      "forms": [
+        {
+          "ipa": "/ˈʃpɛːtɐ/",
+          "meaning": "later",
+          "example": "Wir sehen uns später."
+        }
+      ]
+    },
+    {
+      "word": "früh",
+      "forms": [
+        {
+          "ipa": "/fʁyː/",
+          "meaning": "early",
+          "example": "Ich stehe früh auf."
+        }
+      ]
+    },
+    {
+      "word": "langsam",
+      "forms": [
+        {
+          "ipa": "/ˈlaŋzaːm/",
+          "meaning": "slowly",
+          "example": "Bitte fahr langsam."
+        }
+      ]
+    },
+    {
+      "word": "schnell",
+      "forms": [
+        {
+          "ipa": "/ʃnɛl/",
+          "meaning": "quickly, fast",
+          "example": "Der Zug fährt schnell."
+        }
+      ]
+    },
+    {
+      "word": "wirklich",
+      "forms": [
+        {
+          "ipa": "/ˈvɪʁklɪç/",
+          "meaning": "really, truly",
+          "example": "Das ist wirklich gut."
+        }
+      ]
+    },
+    {
+      "word": "gern",
+      "type": "adverb",
+      "forms": [
+        {
+          "form": "gern",
+          "ipa": "/ɡɛʁn/",
+          "meaning": "gladly / with pleasure",
+          "example": "Ich helfe dir gern."
+        }
+      ]
+    },
+    {
+      "word": "jeden",
+      "type": "adverb/determiner",
+      "forms": [
+        {
+          "form": "jeden",
+          "ipa": "/ˈjeːdən/",
+          "meaning": "every (accusative singular)",
+          "example": "Ich jogge jeden Tag."
+        }
+      ]
+    },
+    {
+      "word": "so",
+      "type": "adverb",
+      "forms": [
+        {
+          "form": "so",
+          "ipa": "/zoː/",
+          "meaning": "so / like this",
+          "example": "Mach es so wie ich."
+        }
+      ]
+    },
+    {
+      "word": "genau",
+      "type": "adverb",
+      "forms": [
+        {
+          "form": "genau",
+          "ipa": "/ɡəˈnaʊ̯/",
+          "meaning": "exactly / precise",
+          "example": "Das ist genau richtig."
+        }
+      ]
+    },
+    {
+      "word": "halb",
+      "type": "adverb",
+      "forms": [
+        {
+          "form": "halb",
+          "ipa": "/halp/",
+          "meaning": "half",
+          "example": "Wir treffen uns um halb acht."
+        }
+      ]
+    },
+    {
+      "word": "hinten",
+      "type": "adverb",
+      "forms": [
+        {
+          "form": "hinten",
+          "ipa": "/ˈhɪntn̩/",
+          "meaning": "behind / at the back",
+          "example": "Die Tasche liegt hinten im Auto."
+        }
+      ]
+    },
+    {
+      "word": "nächste",
+      "type": "adjective/determiner",
+      "forms": [
+        {
+          "form": "nächste",
+          "ipa": "/ˈnɛːçstə/",
+          "meaning": "next",
+          "example": "Der nächste Zug kommt in fünf Minuten."
+        }
+      ]
+    },
+    {
+      "word": "getrennt",
+      "type": "adverb/adjective",
+      "forms": [
+        {
+          "form": "getrennt",
+          "ipa": "/ɡəˈtʁɛnt/",
+          "meaning": "separate / separately",
+          "example": "Wir bezahlen getrennt."
+        }
+      ]
+    },
+    {
+      "word": "zusammen",
+      "type": "adverb",
+      "forms": [
+        {
+          "form": "zusammen",
+          "ipa": "/tsuˈzamən/",
+          "meaning": "together",
+          "example": "Wir essen zusammen."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "numbers": [
+    {
+      "word": "eins",
+      "forms": [
+        {
+          "ipa": "/aɪns/",
+          "meaning": "one",
+          "example": "Ich habe eins."
+        }
+      ]
+    },
+    {
+      "word": "zwei",
+      "forms": [
+        {
+          "ipa": "/tsvaɪ/",
+          "meaning": "two",
+          "example": "Wir sind zwei Freunde."
+        }
+      ]
+    },
+    {
+      "word": "drei",
+      "forms": [
+        {
+          "ipa": "/dʁaɪ/",
+          "meaning": "three",
+          "example": "Drei Katzen schlafen."
+        }
+      ]
+    },
+    {
+      "word": "vier",
+      "forms": [
+        {
+          "ipa": "/fiːɐ̯/",
+          "meaning": "four",
+          "example": "Vier Bücher liegen auf dem Tisch."
+        }
+      ]
+    },
+    {
+      "word": "fünf",
+      "forms": [
+        {
+          "ipa": "/fʏnf/",
+          "meaning": "five",
+          "example": "Fünf Kinder spielen im Park."
+        }
+      ]
+    },
+    {
+      "word": "sechs",
+      "forms": [
+        {
+          "ipa": "/zɛks/",
+          "meaning": "six",
+          "example": "Sechs Hunde laufen schnell."
+        }
+      ]
+    },
+    {
+      "word": "sieben",
+      "forms": [
+        {
+          "ipa": "/ˈziːbn̩/",
+          "meaning": "seven",
+          "example": "Sieben Tage hat die Woche."
+        }
+      ]
+    },
+    {
+      "word": "acht",
+      "forms": [
+        {
+          "ipa": "/axt/",
+          "meaning": "eight",
+          "example": "Acht Stunden schlafe ich."
+        }
+      ]
+    },
+    {
+      "word": "neun",
+      "forms": [
+        {
+          "ipa": "/nɔʏn/",
+          "meaning": "nine",
+          "example": "Neun Schüler sind hier."
+        }
+      ]
+    },
+    {
+      "word": "zehn",
+      "forms": [
+        {
+          "ipa": "/tseːn/",
+          "meaning": "ten",
+          "example": "Zehn Häuser stehen in der Straße."
+        }
+      ]
+    },
+    {
+      "word": "elf",
+      "forms": [
+        {
+          "ipa": "/ɛlf/",
+          "meaning": "eleven",
+          "example": "Elf Freunde feiern zusammen."
+        }
+      ]
+    },
+    {
+      "word": "zwölf",
+      "forms": [
+        {
+          "ipa": "/tsvœlf/",
+          "meaning": "twelve",
+          "example": "Zwölf Monate hat das Jahr."
+        }
+      ]
+    },
+    {
+      "word": "dreizehn",
+      "forms": [
+        {
+          "ipa": "/ˈdʁaɪtseːn/",
+          "meaning": "thirteen",
+          "example": "Dreizehn Schüler sind in der Klasse."
+        }
+      ]
+    },
+    {
+      "word": "vierzehn",
+      "forms": [
+        {
+          "ipa": "/ˈfiːɐ̯tseːn/",
+          "meaning": "fourteen",
+          "example": "Vierzehn Tage sind zwei Wochen."
+        }
+      ]
+    },
+    {
+      "word": "fünfzehn",
+      "forms": [
+        {
+          "ipa": "/ˈfʏnftseːn/",
+          "meaning": "fifteen",
+          "example": "Fünfzehn Minuten Pause."
+        }
+      ]
+    },
+    {
+      "word": "sechzehn",
+      "forms": [
+        {
+          "ipa": "/ˈzɛçtseːn/",
+          "meaning": "sixteen",
+          "example": "Sechzehn Jahre alt."
+        }
+      ]
+    },
+    {
+      "word": "siebzehn",
+      "forms": [
+        {
+          "ipa": "/ˈziːptseːn/",
+          "meaning": "seventeen",
+          "example": "Siebzehn Schüler lernen Deutsch."
+        }
+      ]
+    },
+    {
+      "word": "achtzehn",
+      "forms": [
+        {
+          "ipa": "/ˈaxtseːn/",
+          "meaning": "eighteen",
+          "example": "Mit achtzehn ist man volljährig."
+        }
+      ]
+    },
+    {
+      "word": "neunzehn",
+      "forms": [
+        {
+          "ipa": "/ˈnɔʏntseːn/",
+          "meaning": "nineteen",
+          "example": "Neunzehn Bücher stehen im Regal."
+        }
+      ]
+    },
+    {
+      "word": "zwanzig",
+      "forms": [
+        {
+          "ipa": "/ˈtsvantsɪç/",
+          "meaning": "twenty",
+          "example": "Zwanzig Euro kosten die Schuhe."
+        }
+      ]
+    },
+    {
+      "word": "dreißig",
+      "type": "number",
+      "forms": [
+        {
+          "form": "dreißig",
+          "ipa": "/ˈdʁaɪ̯sɪç/",
+          "meaning": "thirty",
+          "example": "Dreißig Studenten sind im Kurs."
+        }
+      ]
+    },
+    {
+      "word": "fünfundzwanzig",
+      "type": "number",
+      "forms": [
+        {
+          "form": "fünfundzwanzig",
+          "ipa": "/ˈfʏnʊnt͡sˌvantsɪç/",
+          "meaning": "twenty-five",
+          "example": "Das Buch kostet fünfundzwanzig Euro."
+        }
+      ]
+    },
+    {
+      "word": "fünfunddreißig",
+      "type": "number",
+      "forms": [
+        {
+          "form": "fünfunddreißig",
+          "ipa": "/ˈfʏnʊntˌdʁaɪ̯sɪç/",
+          "meaning": "thirty-five",
+          "example": "Der Zug fährt um fünfunddreißig Minuten nach acht."
+        }
+      ]
+    },
+    {
+      "word": "siebenundzwanzig",
+      "type": "number",
+      "forms": [
+        {
+          "form": "siebenundzwanzig",
+          "ipa": "/ˈziːbənʊnt͡sˌvantsɪç/",
+          "meaning": "twenty-seven",
+          "example": "Heute ist der siebenundzwanzigste Mai."
+        }
+      ]
+    },
+    {
+      "word": "achtunddreißig",
+      "type": "number",
+      "forms": [
+        {
+          "form": "achtunddreißig",
+          "ipa": "/ˈaxtʊntˌdʁaɪ̯sɪç/",
+          "meaning": "thirty-eight",
+          "example": "Die Temperatur beträgt achtunddreißig Grad Celsius."
+        }
+      ]
+    }
+  ]
+}

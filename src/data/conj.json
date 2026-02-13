@@ -1,0 +1,152 @@
+{
+  "conjunctions": [
+    {
+      "word": "und",
+      "forms": [
+        {
+          "ipa": "/ʊnt/",
+          "meaning": "and",
+          "example": "Ich mag Brot und Käse."
+        }
+      ]
+    },
+    {
+      "word": "oder",
+      "forms": [
+        {
+          "ipa": "/ˈoːdɐ/",
+          "meaning": "or",
+          "example": "Möchtest du Tee oder Kaffee?"
+        }
+      ]
+    },
+    {
+      "word": "aber",
+      "type": "conjunction",
+      "forms": [
+        {
+          "form": "aber",
+          "ipa": "/ˈaːbɐ/",
+          "meaning": "but",
+          "example": "Ich wollte kommen, aber ich war krank."
+        },
+        {
+          "form": "aber",
+          "ipa": "/ˈaːbɐ/",
+          "meaning": "however",
+          "example": "Es ist schwierig, aber möglich."
+        }
+      ]
+    },
+    {
+      "word": "denn",
+      "forms": [
+        {
+          "ipa": "/dɛn/",
+          "meaning": "because, for",
+          "example": "Ich gehe, denn es ist spät."
+        }
+      ]
+    },
+    {
+      "word": "weil",
+      "forms": [
+        {
+          "ipa": "/vaɪl/",
+          "meaning": "because",
+          "example": "Ich bleibe zu Hause, weil es regnet."
+        }
+      ]
+    },
+    {
+      "word": "dass",
+      "forms": [
+        {
+          "ipa": "/das/",
+          "meaning": "that (conjunction)",
+          "example": "Ich weiß, dass du kommst."
+        }
+      ]
+    },
+    {
+      "word": "wenn",
+      "forms": [
+        {
+          "ipa": "/vɛn/",
+          "meaning": "if, when",
+          "example": "Wenn es regnet, bleibe ich zu Hause."
+        }
+      ]
+    },
+    {
+      "word": "falls",
+      "forms": [
+        {
+          "ipa": "/falʃ/",
+          "meaning": "in case, if",
+          "example": "Ruf mich an, falls du Hilfe brauchst."
+        }
+      ]
+    },
+    {
+      "word": "obwohl",
+      "forms": [
+        {
+          "ipa": "/ɔpˈvoːl/",
+          "meaning": "although",
+          "example": "Obwohl es kalt ist, gehe ich spazieren."
+        }
+      ]
+    },
+    {
+      "word": "sobald",
+      "forms": [
+        {
+          "ipa": "/zoˈbalt/",
+          "meaning": "as soon as",
+          "example": "Ich rufe dich an, sobald ich Zeit habe."
+        }
+      ]
+    },
+    {
+      "word": "solange",
+      "forms": [
+        {
+          "ipa": "/zoˈlaŋə/",
+          "meaning": "as long as",
+          "example": "Du kannst bleiben, solange du willst."
+        }
+      ]
+    },
+    {
+      "word": "damit",
+      "forms": [
+        {
+          "ipa": "/daˈmɪt/",
+          "meaning": "so that, in order that",
+          "example": "Ich schreibe es auf, damit ich es nicht vergesse."
+        }
+      ]
+    },
+    {
+      "word": "deshalb",
+      "forms": [
+        {
+          "ipa": "/ˈdɛshaɪ̯p/",
+          "meaning": "therefore",
+          "example": "Es regnet, deshalb bleibe ich zu Hause."
+        }
+      ]
+    },
+    {
+      "word": "trotzdem",
+      "forms": [
+        {
+          "ipa": "/ˈtʁɔt͡sdeːm/",
+          "meaning": "nevertheless, still",
+          "example": "Es ist kalt, trotzdem gehe ich raus."
+        }
+      ]
+    }
+  ]
+}

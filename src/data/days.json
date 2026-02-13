@@ -1,0 +1,130 @@
+{
+  "days": [
+    {
+      "word": "Montag",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Montag",
+          "ipa": "/ˈmoːntaːk/",
+          "meaning": "Monday",
+          "example": "Am Montag gehe ich ins Büro."
+        },
+        {
+          "form": "die Montage",
+          "ipa": "/ˈmoːntaːɡə/",
+          "meaning": "Mondays",
+          "example": "Die Montage sind oft stressig."
+        }
+      ]
+    },
+    {
+      "word": "Dienstag",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Dienstag",
+          "ipa": "/ˈdiːnstaːk/",
+          "meaning": "Tuesday",
+          "example": "Am Dienstag habe ich frei."
+        },
+        {
+          "form": "die Dienstage",
+          "ipa": "/ˈdiːnstaːɡə/",
+          "meaning": "Tuesdays",
+          "example": "Die Dienstage sind lang."
+        }
+      ]
+    },
+    {
+      "word": "Mittwoch",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Mittwoch",
+          "ipa": "/ˈmɪtvɔx/",
+          "meaning": "Wednesday",
+          "example": "Am Mittwoch treffe ich Freunde."
+        },
+        {
+          "form": "die Mittwoche",
+          "ipa": "/ˈmɪtvɔxə/",
+          "meaning": "Wednesdays",
+          "example": "Die Mittwoche sind anstrengend."
+        }
+      ]
+    },
+    {
+      "word": "Donnerstag",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Donnerstag",
+          "ipa": "/ˈdɔnɐstaːk/",
+          "meaning": "Thursday",
+          "example": "Am Donnerstag gehe ich einkaufen."
+        },
+        {
+          "form": "die Donnerstage",
+          "ipa": "/ˈdɔnɐstaːɡə/",
+          "meaning": "Thursdays",
+          "example": "Die Donnerstage sind ruhig."
+        }
+      ]
+    },
+    {
+      "word": "Freitag",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Freitag",
+          "ipa": "/ˈfʁaɪ̯taːk/",
+          "meaning": "Friday",
+          "example": "Am Freitag beginnt das Wochenende."
+        },
+        {
+          "form": "die Freitage",
+          "ipa": "/ˈfʁaɪ̯taːɡə/",
+          "meaning": "Fridays",
+          "example": "Die Freitage sind kurz."
+        }
+      ]
+    },
+    {
+      "word": "Samstag",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Samstag",
+          "ipa": "/ˈzamstaːk/",
+          "meaning": "Saturday",
+          "example": "Am Samstag gehe ich ins Kino."
+        },
+        {
+          "form": "die Samstage",
+          "ipa": "/ˈzamstaːɡə/",
+          "meaning": "Saturdays",
+          "example": "Die Samstage sind frei."
+        }
+      ]
+    },
+    {
+      "word": "Sonntag",
+      "type": "noun",
+      "forms": [
+        {
+          "form": "der Sonntag",
+          "ipa": "/ˈzɔntaːk/",
+          "meaning": "Sunday",
+          "example": "Am Sonntag ruhe ich mich aus."
+        },
+        {
+          "form": "die Sonntage",
+          "ipa": "/ˈzɔntaːɡə/",
+          "meaning": "Sundays",
+          "example": "Die Sonntage sind gemütlich."
+        }
+      ]
+    }
+  ]
+}
